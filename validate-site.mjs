@@ -5,7 +5,7 @@ import assert from 'node:assert/strict';
 const dir=path.resolve('dist');
 const ctx={window:{}};vm.runInNewContext(fs.readFileSync(path.join(dir,'catalog-data.js'),'utf8'),ctx);
 const products=ctx.window.FLOWER_PRODUCTS,categories=ctx.window.FLOWER_CATEGORIES;
-assert.equal(products.length,475);assert.equal(new Set(products.map(p=>p.id)).size,products.length);
+assert.equal(products.length,517);assert.equal(new Set(products.map(p=>p.id)).size,products.length);
 const osteospermumAlbum='https://ok.ru/profile/211714658759/album/939579002311';
 function articleParts(value){const match=String(value||'').trim().match(/^(\d+)(?:\/(\d+))?/);return match?[Number(match[1]),Number(match[2]||0)]:[Infinity,Infinity];}
 for(const category of categories){
@@ -24,7 +24,7 @@ for(const p of products){
  for(const image of p.images)assert(fs.existsSync(path.join(dir,'assets',image+'.webp')));
  if(p.price!==null){const body=p.description;const prices=[...body.matchAll(/(\d+(?:[.,]\d+)?)\s*(?:руб(?:лей|ля|ль)?\.?|р\.?)(?=\s|[),.;]|$)/gi)].map(m=>Number(m[1].replace(',','.')));assert(prices.includes(p.price),`Price not in source for ${p.id}`);}
 }
-const dipladenia=products.find(p=>p.sku==='301');assert.equal(dipladenia.price,200);assert.equal(dipladenia.category,'other');
+const dipladenia=products.find(p=>p.photoId==='973460856263');assert.equal(dipladenia.price,250);assert.equal(dipladenia.category,'other');
 assert.equal(products.filter(p=>p.category==='calibrachoa').length,63);
 const calibrachoa=products.filter(p=>p.category==='calibrachoa');
 const calibrachoaAlbum=path.resolve('source-data/albums/952972831943/photos.json');

@@ -2321,79 +2321,124 @@ window.FLOWER_PRODUCTS = [
     "preserveSourceDescription": true
   },
   {
-    "id": "ok-954668792519",
+    "id": "ok-978700494535",
     "category": "petunia",
-    "name": "Петуния Аmore purple",
+    "images": [
+      "products/978700494535"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "978700494535",
+        "image": "products/978700494535",
+        "description": "1 Тумбелина Черри Риппл ",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/978700494535"
+      }
+    ],
+    "name": "Петуния Тумбелина Черри Риппл",
+    "photoId": "978700494535",
+    "image": "products/978700494535",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/978700494535",
+    "description": "1 Тумбелина Черри Риппл ",
     "sku": "1",
     "price": null,
     "size": "",
-    "image": "products/954668792519",
-    "description": "1 Аmore purple . Эта сортосерия отличается тем, что во всех сортах есть рисунок в виде сердца. Высота куста 25-30 см, площадь 40-45 см. Форма куста полуампельная, шаровидная. Лучше садить 1 на 7-8 литров.",
-    "source": "https://ok.ru/profile/211714658759/album/965733811399/954668792519",
-    "photoId": "954668792519",
-    "images": [
-      "products/954668792519"
-    ]
+    "preserveSourceDescription": true
   },
   {
-    "id": "ok-965770135239",
+    "id": "ok-978700494279",
     "category": "petunia",
-    "name": "Петуния Amore Heart and Soul",
+    "images": [
+      "products/978700494279"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "978700494279",
+        "image": "products/978700494279",
+        "description": "2 Тумбелина Джулиана ",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/978700494279"
+      }
+    ],
+    "name": "Петуния Тумбелина Джулиана",
+    "photoId": "978700494279",
+    "image": "products/978700494279",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/978700494279",
+    "description": "2 Тумбелина Джулиана ",
     "sku": "2",
     "price": null,
     "size": "",
-    "image": "products/965770135239",
-    "description": "2 Amore Heart and Soul",
-    "source": "https://ok.ru/profile/211714658759/album/965733811399/965770135239",
-    "photoId": "965770135239",
-    "images": [
-      "products/965770135239"
-    ]
+    "preserveSourceDescription": true
   },
   {
-    "id": "ok-972810236359",
+    "id": "ok-978700494023",
     "category": "petunia",
-    "name": "Петуния Amore Fiesta",
+    "images": [
+      "products/978700494023"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "978700494023",
+        "image": "products/978700494023",
+        "description": "3 Тумбелина Скарлет Риппл ",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/978700494023"
+      }
+    ],
+    "name": "Петуния Тумбелина Скарлет Риппл",
+    "photoId": "978700494023",
+    "image": "products/978700494023",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/978700494023",
+    "description": "3 Тумбелина Скарлет Риппл ",
     "sku": "3",
     "price": null,
     "size": "",
-    "image": "products/972810236359",
-    "description": "3 Amore Fiesta",
-    "source": "https://ok.ru/profile/211714658759/album/965733811399/972810236359",
-    "photoId": "972810236359",
-    "images": [
-      "products/972810236359"
-    ]
+    "preserveSourceDescription": true
   },
   {
-    "id": "ok-972810391239",
+    "id": "ok-978700493767",
     "category": "petunia",
-    "name": "Петуния Amore Queen of Hearts",
+    "images": [
+      "products/978700493767"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "978700493767",
+        "image": "products/978700493767",
+        "description": "4 Тумбелина София ",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/978700493767"
+      }
+    ],
+    "name": "Петуния Тумбелина София",
+    "photoId": "978700493767",
+    "image": "products/978700493767",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/978700493767",
+    "description": "4 Тумбелина София ",
     "sku": "4",
     "price": null,
     "size": "",
-    "image": "products/972810391239",
-    "description": "4 Amore Queen of Hearts",
-    "source": "https://ok.ru/profile/211714658759/album/965733811399/972810391239",
-    "photoId": "972810391239",
-    "images": [
-      "products/972810391239"
-    ]
+    "preserveSourceDescription": true
   },
   {
-    "id": "ok-972810778055",
+    "id": "ok-978700496071",
     "category": "petunia",
-    "name": "Петуния Amore Pink of Hearts",
+    "images": [
+      "products/978700496071"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "978700496071",
+        "image": "products/978700496071",
+        "description": "5 Тумбелина Superstar ",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/978700496071"
+      }
+    ],
+    "name": "Петуния Тумбелина Superstar",
+    "photoId": "978700496071",
+    "image": "products/978700496071",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/978700496071",
+    "description": "5 Тумбелина Superstar ",
     "sku": "5",
     "price": null,
     "size": "",
-    "image": "products/972810778055",
-    "description": "5 Amore Pink of Hearts",
-    "source": "https://ok.ru/profile/211714658759/album/965733811399/972810778055",
-    "photoId": "972810778055",
-    "images": [
-      "products/972810778055"
-    ]
+    "preserveSourceDescription": true
   },
   {
     "id": "ok-954667410631",
@@ -2403,11 +2448,20 @@ window.FLOWER_PRODUCTS = [
     "price": null,
     "size": "",
     "image": "products/954667410631",
-    "description": "6 Capella Purple Vein. Некрупные полуампельные петунии для кашпо и балконных ящиков. Форма куста полушаровидная ,практически не требует формировки.",
+    "description": "6  Capella Purple Vein. Некрупные полуампельные петунии для кашпо и балконных ящиков. Форма куста полушаровидная ,практически не требует формировки. ",
     "source": "https://ok.ru/profile/211714658759/album/965733811399/954667410631",
     "photoId": "954667410631",
     "images": [
       "products/954667410631"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "954667410631",
+        "image": "products/954667410631",
+        "description": "6  Capella Purple Vein. Некрупные полуампельные петунии для кашпо и балконных ящиков. Форма куста полушаровидная ,практически не требует формировки. ",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/954667410631"
+      }
     ]
   },
   {
@@ -2418,11 +2472,20 @@ window.FLOWER_PRODUCTS = [
     "price": null,
     "size": "",
     "image": "products/972810625991",
-    "description": "7 Capella Rim Fuchsia",
+    "description": "7  Capella Rim Fuchsia ",
     "source": "https://ok.ru/profile/211714658759/album/965733811399/972810625991",
     "photoId": "972810625991",
     "images": [
       "products/972810625991"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "972810625991",
+        "image": "products/972810625991",
+        "description": "7  Capella Rim Fuchsia ",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/972810625991"
+      }
     ]
   },
   {
@@ -2433,11 +2496,20 @@ window.FLOWER_PRODUCTS = [
     "price": null,
     "size": "",
     "image": "products/954667897287",
-    "description": "8 Сплэш Дэнс Маджента мамба - это пятнистая серия полуампельной гибридной петунии (Petunia hybrida). Рост очень мощный – формирует огромные густые кусты с плотным цветением. Цветки крупные, очень оригинальной окраски.",
+    "description": "8  Сплэш Дэнс Маджента мамба - это пятнистая серия полуампельной гибридной петунии (Petunia hybrida). Рост очень мощный – формирует огромные густые кусты с плотным цветением. Цветки крупные, очень оригинальной окраски. ",
     "source": "https://ok.ru/profile/211714658759/album/965733811399/954667897287",
     "photoId": "954667897287",
     "images": [
       "products/954667897287"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "954667897287",
+        "image": "products/954667897287",
+        "description": "8  Сплэш Дэнс Маджента мамба - это пятнистая серия полуампельной гибридной петунии (Petunia hybrida). Рост очень мощный – формирует огромные густые кусты с плотным цветением. Цветки крупные, очень оригинальной окраски. ",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/954667897287"
+      }
     ]
   },
   {
@@ -2448,11 +2520,20 @@ window.FLOWER_PRODUCTS = [
     "price": null,
     "size": "",
     "image": "products/954668018887",
-    "description": "9 Сплэш Дэнс пурпл полка - это пятнистая серия полуампельной гибридной петунии (Petunia hybrida). Рост очень мощный – формирует огромные густые кусты с плотным цветением. Цветки крупные, очень оригинальной окраски.",
+    "description": "9  Сплэш Дэнс пурпл полка - это пятнистая серия полуампельной гибридной петунии (Petunia hybrida). Рост очень мощный – формирует огромные густые кусты с плотным цветением. Цветки крупные, очень оригинальной окраски. ",
     "source": "https://ok.ru/profile/211714658759/album/965733811399/954668018887",
     "photoId": "954668018887",
     "images": [
       "products/954668018887"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "954668018887",
+        "image": "products/954668018887",
+        "description": "9  Сплэш Дэнс пурпл полка - это пятнистая серия полуампельной гибридной петунии (Petunia hybrida). Рост очень мощный – формирует огромные густые кусты с плотным цветением. Цветки крупные, очень оригинальной окраски. ",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/954668018887"
+      }
     ]
   },
   {
@@ -2471,6 +2552,30 @@ window.FLOWER_PRODUCTS = [
     ]
   },
   {
+    "id": "ok-978700494791",
+    "category": "petunia",
+    "images": [
+      "products/978700494791"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "978700494791",
+        "image": "products/978700494791",
+        "description": "10 Designer Bridal Blush ",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/978700494791"
+      }
+    ],
+    "name": "Петуния Designer Bridal Blush",
+    "photoId": "978700494791",
+    "image": "products/978700494791",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/978700494791",
+    "description": "10 Designer Bridal Blush ",
+    "sku": "10",
+    "price": null,
+    "size": "",
+    "preserveSourceDescription": true
+  },
+  {
     "id": "ok-972811026119",
     "category": "petunia",
     "name": "Петуния Splash Dance Moonwalk",
@@ -2478,11 +2583,20 @@ window.FLOWER_PRODUCTS = [
     "price": null,
     "size": "",
     "image": "products/972811026119",
-    "description": "11 Splash Dance Moonwalk",
+    "description": "11  Splash Dance Moonwalk ",
     "source": "https://ok.ru/profile/211714658759/album/965733811399/972811026119",
     "photoId": "972811026119",
     "images": [
       "products/972811026119"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "972811026119",
+        "image": "products/972811026119",
+        "description": "11  Splash Dance Moonwalk ",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/972811026119"
+      }
     ]
   },
   {
@@ -2501,6 +2615,30 @@ window.FLOWER_PRODUCTS = [
     ]
   },
   {
+    "id": "ok-978700539591",
+    "category": "petunia",
+    "images": [
+      "products/978700539591"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "978700539591",
+        "image": "products/978700539591",
+        "description": "12 Ray Sunshine ",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/978700539591"
+      }
+    ],
+    "name": "Петуния Ray Sunshine",
+    "photoId": "978700539591",
+    "image": "products/978700539591",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/978700539591",
+    "description": "12 Ray Sunshine ",
+    "sku": "12",
+    "price": null,
+    "size": "",
+    "preserveSourceDescription": true
+  },
+  {
     "id": "ok-955488577479",
     "category": "petunia",
     "name": "Петуния Ray Black",
@@ -2508,11 +2646,20 @@ window.FLOWER_PRODUCTS = [
     "price": null,
     "size": "",
     "image": "products/955488577479",
-    "description": "13 Ray Black Очень ранняя и компактная серия, с яркими крупными цветами. Лучший выбор для горшков",
+    "description": "13  Ray Black Очень ранняя и компактная серия, с яркими крупными цветами. Лучший выбор для горшков",
     "source": "https://ok.ru/profile/211714658759/album/965733811399/955488577479",
     "photoId": "955488577479",
     "images": [
       "products/955488577479"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "955488577479",
+        "image": "products/955488577479",
+        "description": "13  Ray Black Очень ранняя и компактная серия, с яркими крупными цветами. Лучший выбор для горшков",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/955488577479"
+      }
     ]
   },
   {
@@ -2531,6 +2678,30 @@ window.FLOWER_PRODUCTS = [
     ]
   },
   {
+    "id": "ok-978700539335",
+    "category": "petunia",
+    "images": [
+      "products/978700539335"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "978700539335",
+        "image": "products/978700539335",
+        "description": "14 Ray Sunflower ",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/978700539335"
+      }
+    ],
+    "name": "Петуния Ray Sunflower",
+    "photoId": "978700539335",
+    "image": "products/978700539335",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/978700539335",
+    "description": "14 Ray Sunflower ",
+    "sku": "14",
+    "price": null,
+    "size": "",
+    "preserveSourceDescription": true
+  },
+  {
     "id": "ok-972811342535",
     "category": "petunia",
     "name": "Петуния Каскадиас Indian Summer",
@@ -2546,6 +2717,30 @@ window.FLOWER_PRODUCTS = [
     ]
   },
   {
+    "id": "ok-978700539847",
+    "category": "petunia",
+    "images": [
+      "products/978700539847"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "978700539847",
+        "image": "products/978700539847",
+        "description": "15 Литлтуния Purple blue ",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/978700539847"
+      }
+    ],
+    "name": "Петуния Литлтуния Purple blue",
+    "photoId": "978700539847",
+    "image": "products/978700539847",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/978700539847",
+    "description": "15 Литлтуния Purple blue ",
+    "sku": "15",
+    "price": null,
+    "size": "",
+    "preserveSourceDescription": true
+  },
+  {
     "id": "ok-972811411399",
     "category": "petunia",
     "name": "Петуния Каскадиас Lavander Ice",
@@ -2558,6 +2753,15 @@ window.FLOWER_PRODUCTS = [
     "photoId": "972811411399",
     "images": [
       "products/972811411399"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "972811411399",
+        "image": "products/972811411399",
+        "description": "16 Каскадиас Lavander Ice",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/972811411399"
+      }
     ]
   },
   {
@@ -2576,6 +2780,30 @@ window.FLOWER_PRODUCTS = [
     ]
   },
   {
+    "id": "ok-978700540359",
+    "category": "petunia",
+    "images": [
+      "products/978700540359"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "978700540359",
+        "image": "products/978700540359",
+        "description": "17 Каскадиас Индиго ",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/978700540359"
+      }
+    ],
+    "name": "Петуния Каскадиас Индиго",
+    "photoId": "978700540359",
+    "image": "products/978700540359",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/978700540359",
+    "description": "17 Каскадиас Индиго ",
+    "sku": "17",
+    "price": null,
+    "size": "",
+    "preserveSourceDescription": true
+  },
+  {
     "id": "ok-972811561671",
     "category": "petunia",
     "name": "Петуния Каскадиас Rim Cherry",
@@ -2583,11 +2811,20 @@ window.FLOWER_PRODUCTS = [
     "price": null,
     "size": "",
     "image": "products/972811561671",
-    "description": "18 Каскадиас Rim Cherry",
+    "description": "18  Каскадиас Rim Cherry",
     "source": "https://ok.ru/profile/211714658759/album/965733811399/972811561671",
     "photoId": "972811561671",
     "images": [
       "products/972811561671"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "972811561671",
+        "image": "products/972811561671",
+        "description": "18  Каскадиас Rim Cherry",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/972811561671"
+      }
     ]
   },
   {
@@ -2603,6 +2840,15 @@ window.FLOWER_PRODUCTS = [
     "photoId": "972811630279",
     "images": [
       "products/972811630279"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "972811630279",
+        "image": "products/972811630279",
+        "description": "19 Каскадиас Romancero",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/972811630279"
+      }
     ]
   },
   {
@@ -2613,11 +2859,20 @@ window.FLOWER_PRODUCTS = [
     "price": null,
     "size": "",
     "image": "products/972811720391",
-    "description": "20 Литлтуния Pink Splash",
+    "description": "20  Литлтуния Pink Splash ",
     "source": "https://ok.ru/profile/211714658759/album/965733811399/972811720391",
     "photoId": "972811720391",
     "images": [
       "products/972811720391"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "972811720391",
+        "image": "products/972811720391",
+        "description": "20  Литлтуния Pink Splash ",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/972811720391"
+      }
     ]
   },
   {
@@ -2633,6 +2888,15 @@ window.FLOWER_PRODUCTS = [
     "photoId": "972921554631",
     "images": [
       "products/972921554631"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "972921554631",
+        "image": "products/972921554631",
+        "description": "21 Bonnie Blueberry Sky",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/972921554631"
+      }
     ]
   },
   {
@@ -2651,6 +2915,30 @@ window.FLOWER_PRODUCTS = [
     ]
   },
   {
+    "id": "ok-978700538823",
+    "category": "petunia",
+    "images": [
+      "products/978700538823"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "978700538823",
+        "image": "products/978700538823",
+        "description": " 22 Constellation Magenta Comet ",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/978700538823"
+      }
+    ],
+    "name": "Петуния Constellation Magenta Comet",
+    "photoId": "978700538823",
+    "image": "products/978700538823",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/978700538823",
+    "description": " 22 Constellation Magenta Comet ",
+    "sku": "22",
+    "price": null,
+    "size": "",
+    "preserveSourceDescription": true
+  },
+  {
     "id": "ok-972921740743",
     "category": "petunia",
     "name": "Петуния Famous Lavander Blush",
@@ -2664,6 +2952,30 @@ window.FLOWER_PRODUCTS = [
     "images": [
       "products/972921740743"
     ]
+  },
+  {
+    "id": "ok-978700539079",
+    "category": "petunia",
+    "images": [
+      "products/978700539079"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "978700539079",
+        "image": "products/978700539079",
+        "description": "23 Constellation Virgo ",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/978700539079"
+      }
+    ],
+    "name": "Петуния Constellation Virgo",
+    "photoId": "978700539079",
+    "image": "products/978700539079",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/978700539079",
+    "description": "23 Constellation Virgo ",
+    "sku": "23",
+    "price": null,
+    "size": "",
+    "preserveSourceDescription": true
   },
   {
     "id": "ok-972921791687",
@@ -2681,6 +2993,37 @@ window.FLOWER_PRODUCTS = [
     ]
   },
   {
+    "id": "ok-974143832007",
+    "category": "petunia",
+    "name": "Петуния Каскадиас Лилак фрост",
+    "sku": "24",
+    "price": null,
+    "size": "",
+    "image": "products/978700540103",
+    "description": "24 Каскадиас Лилак фрост ",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/978700540103",
+    "photoId": "978700540103",
+    "images": [
+      "products/978700540103",
+      "products/974143832007"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "978700540103",
+        "image": "products/978700540103",
+        "description": "24 Каскадиас Лилак фрост ",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/978700540103"
+      },
+      {
+        "photoId": "974143832007",
+        "image": "products/974143832007",
+        "description": "96 Каскадиас лилак фрост",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/974143832007"
+      }
+    ],
+    "preserveSourceDescription": true
+  },
+  {
     "id": "ok-972922079431",
     "category": "petunia",
     "name": "Петуния Circus Sky",
@@ -2696,6 +3039,30 @@ window.FLOWER_PRODUCTS = [
     ]
   },
   {
+    "id": "ok-978700540871",
+    "category": "petunia",
+    "images": [
+      "products/978700540871"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "978700540871",
+        "image": "products/978700540871",
+        "description": "25 Капелла Руби Ред ",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/978700540871"
+      }
+    ],
+    "name": "Петуния Капелла Руби Ред",
+    "photoId": "978700540871",
+    "image": "products/978700540871",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/978700540871",
+    "description": "25 Капелла Руби Ред ",
+    "sku": "25",
+    "price": null,
+    "size": "",
+    "preserveSourceDescription": true
+  },
+  {
     "id": "ok-954664337863",
     "category": "petunia",
     "name": "Петуния Фанфара белая",
@@ -2703,7 +3070,7 @@ window.FLOWER_PRODUCTS = [
     "price": null,
     "size": "",
     "image": "products/954664337863",
-    "description": "26 Фанфара белая ( в начале лета)Одна из самых популярных серия среди крупноцветковой петунии. Яркие и привлекательные цветки диаметром 7-8 см. Высота 25-30 см. Растения полуампельное.",
+    "description": "26  Фанфара белая ( в начале лета)Одна из самых популярных серия среди крупноцветковой петунии. Яркие и привлекательные цветки диаметром 7-8 см. Высота 25-30 см. Растения полуампельное.",
     "source": "https://ok.ru/profile/211714658759/album/965733811399/954664337863",
     "photoId": "954664337863",
     "images": [
@@ -2714,7 +3081,7 @@ window.FLOWER_PRODUCTS = [
       {
         "photoId": "954664337863",
         "image": "products/954664337863",
-        "description": "26 Фанфара белая ( в начале лета)Одна из самых популярных серия среди крупноцветковой петунии. Яркие и привлекательные цветки диаметром 7-8 см. Высота 25-30 см. Растения полуампельное.",
+        "description": "26  Фанфара белая ( в начале лета)Одна из самых популярных серия среди крупноцветковой петунии. Яркие и привлекательные цветки диаметром 7-8 см. Высота 25-30 см. Растения полуампельное.",
         "source": "https://ok.ru/profile/211714658759/album/965733811399/954664337863"
       },
       {
@@ -2723,7 +3090,8 @@ window.FLOWER_PRODUCTS = [
         "description": "Фанфара белая ( в конце июля)",
         "source": "https://ok.ru/profile/211714658759/album/965733811399/954663920583"
       }
-    ]
+    ],
+    "preserveSourceDescription": true
   },
   {
     "id": "ok-972922206663",
@@ -2741,6 +3109,30 @@ window.FLOWER_PRODUCTS = [
     ]
   },
   {
+    "id": "ok-978712282055",
+    "category": "petunia",
+    "images": [
+      "products/978712282055"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "978712282055",
+        "image": "products/978712282055",
+        "description": "27 Капелла Рим Расбери ",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/978712282055"
+      }
+    ],
+    "name": "Петуния Капелла Рим Расбери",
+    "photoId": "978712282055",
+    "image": "products/978712282055",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/978712282055",
+    "description": "27 Капелла Рим Расбери ",
+    "sku": "27",
+    "price": null,
+    "size": "",
+    "preserveSourceDescription": true
+  },
+  {
     "id": "ok-972922267335",
     "category": "petunia",
     "name": "Петуния Фанфара Hot Rose",
@@ -2754,6 +3146,37 @@ window.FLOWER_PRODUCTS = [
     "images": [
       "products/972922267335"
     ]
+  },
+  {
+    "id": "ok-973394334919",
+    "category": "petunia",
+    "name": "Петуния Капелла Hello Sunshine",
+    "sku": "28",
+    "price": null,
+    "size": "",
+    "image": "products/978700541383",
+    "description": "28 Капелла Hello Sunshine ",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/978700541383",
+    "photoId": "978700541383",
+    "images": [
+      "products/978700541383",
+      "products/973394334919"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "978700541383",
+        "image": "products/978700541383",
+        "description": "28 Капелла Hello Sunshine ",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/978700541383"
+      },
+      {
+        "photoId": "973394334919",
+        "image": "products/973394334919",
+        "description": "54 Капелла Helo Sanshine ( новинка 2026 г.)",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/973394334919"
+      }
+    ],
+    "preserveSourceDescription": true
   },
   {
     "id": "ok-972922339527",
@@ -2771,6 +3194,30 @@ window.FLOWER_PRODUCTS = [
     ]
   },
   {
+    "id": "ok-978700541127",
+    "category": "petunia",
+    "images": [
+      "products/978700541127"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "978700541127",
+        "image": "products/978700541127",
+        "description": "29 Капелла Hello Yellow ",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/978700541127"
+      }
+    ],
+    "name": "Петуния Капелла Hello Yellow",
+    "photoId": "978700541127",
+    "image": "products/978700541127",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/978700541127",
+    "description": "29 Капелла Hello Yellow ",
+    "sku": "29",
+    "price": null,
+    "size": "",
+    "preserveSourceDescription": true
+  },
+  {
     "id": "ok-972922442439",
     "category": "petunia",
     "name": "Петуния Фанфара Sky Blue",
@@ -2786,6 +3233,30 @@ window.FLOWER_PRODUCTS = [
     ]
   },
   {
+    "id": "ok-978713419975",
+    "category": "petunia",
+    "images": [
+      "products/978713419975"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "978713419975",
+        "image": "products/978713419975",
+        "description": "30 Виста Расбери стар ",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/978713419975"
+      }
+    ],
+    "name": "Петуния Виста Расбери стар",
+    "photoId": "978713419975",
+    "image": "products/978713419975",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/978713419975",
+    "description": "30 Виста Расбери стар ",
+    "sku": "30",
+    "price": null,
+    "size": "",
+    "preserveSourceDescription": true
+  },
+  {
     "id": "ok-954673363399",
     "category": "petunia",
     "name": "Петуния Мини Виста виолет",
@@ -2793,11 +3264,20 @@ window.FLOWER_PRODUCTS = [
     "price": null,
     "size": "",
     "image": "products/954673363399",
-    "description": "31 Мини Виста виолет .Очень быстро растущая серия , достигает до 1м в высоту и ширину, образует красивый купол. Отлично выдерживает дождь. Прищипки почти не требует.",
+    "description": "31 Мини Виста виолет .Очень быстро растущая серия , достигает до 1м в высоту и ширину, образует красивый купол. Отлично выдерживает дождь. Прищипки почти не требует. ",
     "source": "https://ok.ru/profile/211714658759/album/965733811399/954673363399",
     "photoId": "954673363399",
     "images": [
       "products/954673363399"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "954673363399",
+        "image": "products/954673363399",
+        "description": "31 Мини Виста виолет .Очень быстро растущая серия , достигает до 1м в высоту и ширину, образует красивый купол. Отлично выдерживает дождь. Прищипки почти не требует. ",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/954673363399"
+      }
     ]
   },
   {
@@ -2808,11 +3288,20 @@ window.FLOWER_PRODUCTS = [
     "price": null,
     "size": "",
     "image": "products/954392279751",
-    "description": "32 Мини Виста Виолет стар . Очень быстро растущая серия , достигает до 1м в высоту и ширину, образует красивый купол. Отлично выдерживает дождь. Прищипки почти не требует.",
+    "description": "32  Мини Виста Виолет стар . Очень быстро растущая серия , достигает до 1м в высоту и ширину, образует красивый купол. Отлично выдерживает дождь. Прищипки почти не требует. ",
     "source": "https://ok.ru/profile/211714658759/album/965733811399/954392279751",
     "photoId": "954392279751",
     "images": [
       "products/954392279751"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "954392279751",
+        "image": "products/954392279751",
+        "description": "32  Мини Виста Виолет стар . Очень быстро растущая серия , достигает до 1м в высоту и ширину, образует красивый купол. Отлично выдерживает дождь. Прищипки почти не требует. ",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/954392279751"
+      }
     ]
   },
   {
@@ -2823,11 +3312,20 @@ window.FLOWER_PRODUCTS = [
     "price": null,
     "size": "",
     "image": "products/954392270535",
-    "description": "33 Мини Виста хот пинк . Очень быстро растущая серия , достигает до 1м в высоту и ширину, образует красивый купол. Отлично выдерживает дождь. Прищипки почти не требует.",
+    "description": " 33  Мини Виста хот пинк . Очень быстро растущая серия , достигает до 1м в высоту и ширину, образует красивый купол. Отлично выдерживает дождь. Прищипки почти не требует. ",
     "source": "https://ok.ru/profile/211714658759/album/965733811399/954392270535",
     "photoId": "954392270535",
     "images": [
       "products/954392270535"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "954392270535",
+        "image": "products/954392270535",
+        "description": " 33  Мини Виста хот пинк . Очень быстро растущая серия , достигает до 1м в высоту и ширину, образует красивый купол. Отлично выдерживает дождь. Прищипки почти не требует. ",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/954392270535"
+      }
     ]
   },
   {
@@ -2838,11 +3336,20 @@ window.FLOWER_PRODUCTS = [
     "price": null,
     "size": "",
     "image": "products/954661801927",
-    "description": "34 Мини Виста Пинк стар.Очень быстро растущая серия , достигает до 1м в высоту и ширину, образует красивый купол. Отлично выдерживает дождь. Прищипки почти не требует.",
+    "description": "34 Мини Виста Пинк стар.Очень быстро растущая серия , достигает до 1м в высоту и ширину, образует красивый купол. Отлично выдерживает дождь. Прищипки почти не требует. ",
     "source": "https://ok.ru/profile/211714658759/album/965733811399/954661801927",
     "photoId": "954661801927",
     "images": [
       "products/954661801927"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "954661801927",
+        "image": "products/954661801927",
+        "description": "34 Мини Виста Пинк стар.Очень быстро растущая серия , достигает до 1м в высоту и ширину, образует красивый купол. Отлично выдерживает дождь. Прищипки почти не требует. ",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/954661801927"
+      }
     ]
   },
   {
@@ -2853,11 +3360,20 @@ window.FLOWER_PRODUCTS = [
     "price": null,
     "size": "",
     "image": "products/955503430855",
-    "description": "36 Виста Сильверберри . Вид супертунии, которая соединила в себе все лучшие черты растения. Высота куста около 50 см, длина побегов от 60 см до 1,2 м, в зависимости от условий произрастания.",
+    "description": "36 Виста Сильверберри . Вид супертунии, которая соединила в себе все лучшие черты растения. Высота куста около 50 см, длина побегов от 60 см до 1,2 м, в зависимости от условий произрастания. ",
     "source": "https://ok.ru/profile/211714658759/album/965733811399/955503430855",
     "photoId": "955503430855",
     "images": [
       "products/955503430855"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "955503430855",
+        "image": "products/955503430855",
+        "description": "36 Виста Сильверберри . Вид супертунии, которая соединила в себе все лучшие черты растения. Высота куста около 50 см, длина побегов от 60 см до 1,2 м, в зависимости от условий произрастания. ",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/955503430855"
+      }
     ]
   },
   {
@@ -2883,11 +3399,20 @@ window.FLOWER_PRODUCTS = [
     "price": null,
     "size": "",
     "image": "products/973388340679",
-    "description": "38 Капелла Mangenta diamond",
+    "description": "38 Капелла Mangenta diamond ",
     "source": "https://ok.ru/profile/211714658759/album/965733811399/973388340679",
     "photoId": "973388340679",
     "images": [
       "products/973388340679"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "973388340679",
+        "image": "products/973388340679",
+        "description": "38 Капелла Mangenta diamond ",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/973388340679"
+      }
     ]
   },
   {
@@ -2898,11 +3423,20 @@ window.FLOWER_PRODUCTS = [
     "price": null,
     "size": "",
     "image": "products/973388373703",
-    "description": "39 Каскадис Chili red",
+    "description": "39 Каскадис Chili red ",
     "source": "https://ok.ru/profile/211714658759/album/965733811399/973388373703",
     "photoId": "973388373703",
     "images": [
       "products/973388373703"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "973388373703",
+        "image": "products/973388373703",
+        "description": "39 Каскадис Chili red ",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/973388373703"
+      }
     ]
   },
   {
@@ -2913,11 +3447,20 @@ window.FLOWER_PRODUCTS = [
     "price": null,
     "size": "",
     "image": "products/973393568199",
-    "description": "40 Каскадиас Fantasy Hot pink",
+    "description": "40  Каскадиас Fantasy Hot pink ",
     "source": "https://ok.ru/profile/211714658759/album/965733811399/973393568199",
     "photoId": "973393568199",
     "images": [
       "products/973393568199"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "973393568199",
+        "image": "products/973393568199",
+        "description": "40  Каскадиас Fantasy Hot pink ",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/973393568199"
+      }
     ]
   },
   {
@@ -2943,11 +3486,20 @@ window.FLOWER_PRODUCTS = [
     "price": null,
     "size": "",
     "image": "products/973393724615",
-    "description": "42 Каскадиас Purple Gem",
+    "description": "42 Каскадиас Purple Gem ",
     "source": "https://ok.ru/profile/211714658759/album/965733811399/973393724615",
     "photoId": "973393724615",
     "images": [
       "products/973393724615"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "973393724615",
+        "image": "products/973393724615",
+        "description": "42 Каскадиас Purple Gem ",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/973393724615"
+      }
     ]
   },
   {
@@ -2958,11 +3510,20 @@ window.FLOWER_PRODUCTS = [
     "price": null,
     "size": "",
     "image": "products/973393760455",
-    "description": "43 Каскадиас Purple Ice",
+    "description": "43 Каскадиас Purple Ice ",
     "source": "https://ok.ru/profile/211714658759/album/965733811399/973393760455",
     "photoId": "973393760455",
     "images": [
       "products/973393760455"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "973393760455",
+        "image": "products/973393760455",
+        "description": "43 Каскадиас Purple Ice ",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/973393760455"
+      }
     ]
   },
   {
@@ -2973,11 +3534,20 @@ window.FLOWER_PRODUCTS = [
     "price": null,
     "size": "",
     "image": "products/973393806535",
-    "description": "44 Литлтуния Bright red",
+    "description": "44  Литлтуния Bright red ",
     "source": "https://ok.ru/profile/211714658759/album/965733811399/973393806535",
     "photoId": "973393806535",
     "images": [
       "products/973393806535"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "973393806535",
+        "image": "products/973393806535",
+        "description": "44  Литлтуния Bright red ",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/973393806535"
+      }
     ]
   },
   {
@@ -2993,6 +3563,15 @@ window.FLOWER_PRODUCTS = [
     "photoId": "973393842375",
     "images": [
       "products/973393842375"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "973393842375",
+        "image": "products/973393842375",
+        "description": "45 Литлтуния Rose",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/973393842375"
+      }
     ]
   },
   {
@@ -3018,11 +3597,20 @@ window.FLOWER_PRODUCTS = [
     "price": null,
     "size": "",
     "image": "products/973393950663",
-    "description": "47 Литлтуния",
+    "description": "47 Литлтуния White Grace",
     "source": "https://ok.ru/profile/211714658759/album/965733811399/973393950663",
     "photoId": "973393950663",
     "images": [
       "products/973393950663"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "973393950663",
+        "image": "products/973393950663",
+        "description": "47 Литлтуния White Grace",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/973393950663"
+      }
     ]
   },
   {
@@ -3041,6 +3629,30 @@ window.FLOWER_PRODUCTS = [
     ]
   },
   {
+    "id": "ok-978727122631",
+    "category": "petunia",
+    "images": [
+      "products/978727122631"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "978727122631",
+        "image": "products/978727122631",
+        "description": "48 Петхоа Power Sister Red Tuna ",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/978727122631"
+      }
+    ],
+    "name": "Петхоа Power Sister Red Tuna",
+    "photoId": "978727122631",
+    "image": "products/978727122631",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/978727122631",
+    "description": "48 Петхоа Power Sister Red Tuna ",
+    "sku": "48",
+    "price": null,
+    "size": "",
+    "preserveSourceDescription": true
+  },
+  {
     "id": "ok-973394115783",
     "category": "petunia",
     "name": "Петуния Ray Shadow",
@@ -3054,6 +3666,30 @@ window.FLOWER_PRODUCTS = [
     "images": [
       "products/973394115783"
     ]
+  },
+  {
+    "id": "ok-978727324871",
+    "category": "petunia",
+    "images": [
+      "products/978727324871"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "978727324871",
+        "image": "products/978727324871",
+        "description": "49 Петхоа Power Sisters Violet Vicky ",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/978727324871"
+      }
+    ],
+    "name": "Петхоа Power Sisters Violet Vicky",
+    "photoId": "978727324871",
+    "image": "products/978727324871",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/978727324871",
+    "description": "49 Петхоа Power Sisters Violet Vicky ",
+    "sku": "49",
+    "price": null,
+    "size": "",
+    "preserveSourceDescription": true
   },
   {
     "id": "ok-973394159303",
@@ -3071,6 +3707,30 @@ window.FLOWER_PRODUCTS = [
     ]
   },
   {
+    "id": "ok-978700495559",
+    "category": "petunia",
+    "images": [
+      "products/978700495559"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "978700495559",
+        "image": "products/978700495559",
+        "description": "50 Крейзитуния Блэк Мамба ",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/978700495559"
+      }
+    ],
+    "name": "Петуния Крейзитуния Блэк Мамба",
+    "photoId": "978700495559",
+    "image": "products/978700495559",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/978700495559",
+    "description": "50 Крейзитуния Блэк Мамба ",
+    "sku": "50",
+    "price": null,
+    "size": "",
+    "preserveSourceDescription": true
+  },
+  {
     "id": "ok-973394202823",
     "category": "petunia",
     "name": "Петуния Sweetsunshine Light pink",
@@ -3078,11 +3738,20 @@ window.FLOWER_PRODUCTS = [
     "price": null,
     "size": "",
     "image": "products/973394202823",
-    "description": "51 Sweetsunshine Light pink",
+    "description": "51 Sweetsunshine Light pink ",
     "source": "https://ok.ru/profile/211714658759/album/965733811399/973394202823",
     "photoId": "973394202823",
     "images": [
       "products/973394202823"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "973394202823",
+        "image": "products/973394202823",
+        "description": "51 Sweetsunshine Light pink ",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/973394202823"
+      }
     ]
   },
   {
@@ -3108,26 +3777,20 @@ window.FLOWER_PRODUCTS = [
     "price": null,
     "size": "",
     "image": "products/973394284999",
-    "description": "53 Blue Diamond",
+    "description": "53  Blue Diamond ",
     "source": "https://ok.ru/profile/211714658759/album/965733811399/973394284999",
     "photoId": "973394284999",
     "images": [
       "products/973394284999"
-    ]
-  },
-  {
-    "id": "ok-973394334919",
-    "category": "petunia",
-    "name": "Петуния Капелла Helo Sanshine",
-    "sku": "54",
-    "price": null,
-    "size": "",
-    "image": "products/973394334919",
-    "description": "54 Капелла Helo Sanshine ( новинка 2026 г.)",
-    "source": "https://ok.ru/profile/211714658759/album/965733811399/973394334919",
-    "photoId": "973394334919",
-    "images": [
-      "products/973394334919"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "973394284999",
+        "image": "products/973394284999",
+        "description": "53  Blue Diamond ",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/973394284999"
+      }
     ]
   },
   {
@@ -3138,11 +3801,20 @@ window.FLOWER_PRODUCTS = [
     "price": null,
     "size": "",
     "image": "products/973394355911",
-    "description": "55 Каскадиас Rose",
+    "description": "55 Каскадиас Rose ",
     "source": "https://ok.ru/profile/211714658759/album/965733811399/973394355911",
     "photoId": "973394355911",
     "images": [
       "products/973394355911"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "973394355911",
+        "image": "products/973394355911",
+        "description": "55 Каскадиас Rose ",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/973394355911"
+      }
     ]
   },
   {
@@ -3158,6 +3830,15 @@ window.FLOWER_PRODUCTS = [
     "photoId": "973394384071",
     "images": [
       "products/973394384071"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "973394384071",
+        "image": "products/973394384071",
+        "description": "56 Sparkling Bee ( новинка 2026 г)",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/973394384071"
+      }
     ]
   },
   {
@@ -3168,11 +3849,20 @@ window.FLOWER_PRODUCTS = [
     "price": null,
     "size": "",
     "image": "products/973394423751",
-    "description": "57 Sparkling Night (новинка 2026 г.)",
+    "description": "57  Sparkling Night (новинка 2026 г.)",
     "source": "https://ok.ru/profile/211714658759/album/965733811399/973394423751",
     "photoId": "973394423751",
     "images": [
       "products/973394423751"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "973394423751",
+        "image": "products/973394423751",
+        "description": "57  Sparkling Night (новинка 2026 г.)",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/973394423751"
+      }
     ]
   },
   {
@@ -3183,11 +3873,20 @@ window.FLOWER_PRODUCTS = [
     "price": null,
     "size": "",
     "image": "products/973453377991",
-    "description": "58 Виста Blue moon",
+    "description": "58 Виста Blue moon ",
     "source": "https://ok.ru/profile/211714658759/album/965733811399/973453377991",
     "photoId": "973453377991",
     "images": [
       "products/973453377991"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "973453377991",
+        "image": "products/973453377991",
+        "description": "58 Виста Blue moon ",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/973453377991"
+      }
     ]
   },
   {
@@ -3198,12 +3897,52 @@ window.FLOWER_PRODUCTS = [
     "price": null,
     "size": "",
     "image": "products/973459822023",
-    "description": "59 Виста Bubblegum",
+    "description": "59  Виста Bubblegum ",
     "source": "https://ok.ru/profile/211714658759/album/965733811399/973459822023",
     "photoId": "973459822023",
     "images": [
       "products/973459822023"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "973459822023",
+        "image": "products/973459822023",
+        "description": "59  Виста Bubblegum ",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/973459822023"
+      }
     ]
+  },
+  {
+    "id": "ok-972810391239",
+    "category": "petunia",
+    "name": "Петуния Amore Queen of Hearts",
+    "sku": "60",
+    "price": null,
+    "size": "",
+    "image": "products/978712436935",
+    "description": "60 Amore Queen of Hearts ",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/978712436935",
+    "photoId": "978712436935",
+    "images": [
+      "products/978712436935",
+      "products/972810391239"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "978712436935",
+        "image": "products/978712436935",
+        "description": "60 Amore Queen of Hearts ",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/978712436935"
+      },
+      {
+        "photoId": "972810391239",
+        "image": "products/972810391239",
+        "description": "4 Amore Queen of Hearts",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/972810391239"
+      }
+    ],
+    "preserveSourceDescription": true
   },
   {
     "id": "ok-973459892167",
@@ -3221,6 +3960,68 @@ window.FLOWER_PRODUCTS = [
     ]
   },
   {
+    "id": "ok-972810778055",
+    "category": "petunia",
+    "name": "Петуния Amore Pink of Hearts",
+    "sku": "61",
+    "price": null,
+    "size": "",
+    "image": "products/978712442567",
+    "description": "61 Amore Pink of Hearts ",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/978712442567",
+    "photoId": "978712442567",
+    "images": [
+      "products/978712442567",
+      "products/972810778055"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "978712442567",
+        "image": "products/978712442567",
+        "description": "61 Amore Pink of Hearts ",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/978712442567"
+      },
+      {
+        "photoId": "972810778055",
+        "image": "products/972810778055",
+        "description": "5 Amore Pink of Hearts",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/972810778055"
+      }
+    ],
+    "preserveSourceDescription": true
+  },
+  {
+    "id": "ok-972810236359",
+    "category": "petunia",
+    "name": "Петуния Amore Fiesta",
+    "sku": "62",
+    "price": null,
+    "size": "",
+    "image": "products/978712452807",
+    "description": "62 Amore Fiesta ",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/978712452807",
+    "photoId": "978712452807",
+    "images": [
+      "products/978712452807",
+      "products/972810236359"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "978712452807",
+        "image": "products/978712452807",
+        "description": "62 Amore Fiesta ",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/978712452807"
+      },
+      {
+        "photoId": "972810236359",
+        "image": "products/972810236359",
+        "description": "3 Amore Fiesta",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/972810236359"
+      }
+    ],
+    "preserveSourceDescription": true
+  },
+  {
     "id": "ok-973512050375",
     "category": "petunia",
     "name": "Альпетуния еллоу дарк центр",
@@ -3234,6 +4035,37 @@ window.FLOWER_PRODUCTS = [
     "images": [
       "products/973512050375"
     ]
+  },
+  {
+    "id": "ok-965770135239",
+    "category": "petunia",
+    "name": "Петуния Amore Hearts and Soul",
+    "sku": "63",
+    "price": null,
+    "size": "",
+    "image": "products/978712463815",
+    "description": "63 Amore Hearts and Soul ",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/978712463815",
+    "photoId": "978712463815",
+    "images": [
+      "products/978712463815",
+      "products/965770135239"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "978712463815",
+        "image": "products/978712463815",
+        "description": "63 Amore Hearts and Soul ",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/978712463815"
+      },
+      {
+        "photoId": "965770135239",
+        "image": "products/965770135239",
+        "description": "2 Amore Heart and Soul",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/965770135239"
+      }
+    ],
+    "preserveSourceDescription": true
   },
   {
     "id": "ok-973512097991",
@@ -3266,6 +4098,30 @@ window.FLOWER_PRODUCTS = [
     ]
   },
   {
+    "id": "ok-978712483015",
+    "category": "petunia",
+    "images": [
+      "products/978712483015"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "978712483015",
+        "image": "products/978712483015",
+        "description": "64 Amore King of Hearts ",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/978712483015"
+      }
+    ],
+    "name": "Петуния Amore King of Hearts",
+    "photoId": "978712483015",
+    "image": "products/978712483015",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/978712483015",
+    "description": "64 Amore King of Hearts ",
+    "sku": "64",
+    "price": null,
+    "size": "",
+    "preserveSourceDescription": true
+  },
+  {
     "id": "ok-973534124999",
     "category": "petunia",
     "name": "Петуния Bubbles Vista Butterfly",
@@ -3273,11 +4129,20 @@ window.FLOWER_PRODUCTS = [
     "price": null,
     "size": "",
     "image": "products/973534124999",
-    "description": "65 Bubbles Vista Butterfly",
+    "description": "65  Bubbles Vista Butterfly ",
     "source": "https://ok.ru/profile/211714658759/album/965733811399/973534124999",
     "photoId": "973534124999",
     "images": [
       "products/973534124999"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "973534124999",
+        "image": "products/973534124999",
+        "description": "65  Bubbles Vista Butterfly ",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/973534124999"
+      }
     ]
   },
   {
@@ -3288,11 +4153,20 @@ window.FLOWER_PRODUCTS = [
     "price": null,
     "size": "",
     "image": "products/973534268871",
-    "description": "66 Bubbles Vista Lavander Twist ( новинка 2026 г)",
+    "description": "66  Bubbles Vista Lavander Twist ( новинка 2026 г)",
     "source": "https://ok.ru/profile/211714658759/album/965733811399/973534268871",
     "photoId": "973534268871",
     "images": [
       "products/973534268871"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "973534268871",
+        "image": "products/973534268871",
+        "description": "66  Bubbles Vista Lavander Twist ( новинка 2026 г)",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/973534268871"
+      }
     ]
   },
   {
@@ -3303,11 +4177,20 @@ window.FLOWER_PRODUCTS = [
     "price": null,
     "size": "",
     "image": "products/973534366151",
-    "description": "67 Bubbles Vista Purple",
+    "description": "67  Bubbles Vista Purple ",
     "source": "https://ok.ru/profile/211714658759/album/965733811399/973534366151",
     "photoId": "973534366151",
     "images": [
       "products/973534366151"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "973534366151",
+        "image": "products/973534366151",
+        "description": "67  Bubbles Vista Purple ",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/973534366151"
+      }
     ]
   },
   {
@@ -3318,11 +4201,20 @@ window.FLOWER_PRODUCTS = [
     "price": null,
     "size": "",
     "image": "products/973534447815",
-    "description": "68 Bubbles Vista White",
+    "description": "68  Bubbles Vista White ",
     "source": "https://ok.ru/profile/211714658759/album/965733811399/973534447815",
     "photoId": "973534447815",
     "images": [
       "products/973534447815"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "973534447815",
+        "image": "products/973534447815",
+        "description": "68  Bubbles Vista White ",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/973534447815"
+      }
     ]
   },
   {
@@ -3333,11 +4225,20 @@ window.FLOWER_PRODUCTS = [
     "price": null,
     "size": "",
     "image": "products/973534509255",
-    "description": "69 Петхоа BEAUTICAL Bordeaux",
+    "description": "69  Петхоа BEAUTICAL Bordeaux ",
     "source": "https://ok.ru/profile/211714658759/album/965733811399/973534509255",
     "photoId": "973534509255",
     "images": [
       "products/973534509255"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "973534509255",
+        "image": "products/973534509255",
+        "description": "69  Петхоа BEAUTICAL Bordeaux ",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/973534509255"
+      }
     ]
   },
   {
@@ -3348,11 +4249,20 @@ window.FLOWER_PRODUCTS = [
     "price": null,
     "size": "",
     "image": "products/973534550215",
-    "description": "70 Петхоа BEAUTICAL Caramel Yellow",
+    "description": "70 Петхоа BEAUTICAL Caramel Yellow ",
     "source": "https://ok.ru/profile/211714658759/album/965733811399/973534550215",
     "photoId": "973534550215",
     "images": [
       "products/973534550215"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "973534550215",
+        "image": "products/973534550215",
+        "description": "70 Петхоа BEAUTICAL Caramel Yellow ",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/973534550215"
+      }
     ]
   },
   {
@@ -3363,11 +4273,20 @@ window.FLOWER_PRODUCTS = [
     "price": null,
     "size": "",
     "image": "products/973534649287",
-    "description": "71 Петхоа BEAUTICAL Cinnamon",
+    "description": "71 Петхоа BEAUTICAL Cinnamon ",
     "source": "https://ok.ru/profile/211714658759/album/965733811399/973534649287",
     "photoId": "973534649287",
     "images": [
       "products/973534649287"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "973534649287",
+        "image": "products/973534649287",
+        "description": "71 Петхоа BEAUTICAL Cinnamon ",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/973534649287"
+      }
     ]
   },
   {
@@ -3378,11 +4297,20 @@ window.FLOWER_PRODUCTS = [
     "price": null,
     "size": "",
     "image": "products/973534991047",
-    "description": "72 Петхоа BEAUTICAL French Vanilla",
+    "description": "72 Петхоа BEAUTICAL French Vanilla ",
     "source": "https://ok.ru/profile/211714658759/album/965733811399/973534991047",
     "photoId": "973534991047",
     "images": [
       "products/973534991047"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "973534991047",
+        "image": "products/973534991047",
+        "description": "72 Петхоа BEAUTICAL French Vanilla ",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/973534991047"
+      }
     ]
   },
   {
@@ -3393,11 +4321,20 @@ window.FLOWER_PRODUCTS = [
     "price": null,
     "size": "",
     "image": "products/973535047367",
-    "description": "73 Петхоа BEAUTICAL Pearl White",
+    "description": "73  Петхоа BEAUTICAL Pearl White ",
     "source": "https://ok.ru/profile/211714658759/album/965733811399/973535047367",
     "photoId": "973535047367",
     "images": [
       "products/973535047367"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "973535047367",
+        "image": "products/973535047367",
+        "description": "73  Петхоа BEAUTICAL Pearl White ",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/973535047367"
+      }
     ]
   },
   {
@@ -3408,11 +4345,20 @@ window.FLOWER_PRODUCTS = [
     "price": null,
     "size": "",
     "image": "products/973535096263",
-    "description": "74 Петхоа BEAUTICAL Purple",
+    "description": "74 Петхоа BEAUTICAL Purple ",
     "source": "https://ok.ru/profile/211714658759/album/965733811399/973535096263",
     "photoId": "973535096263",
     "images": [
       "products/973535096263"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "973535096263",
+        "image": "products/973535096263",
+        "description": "74 Петхоа BEAUTICAL Purple ",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/973535096263"
+      }
     ]
   },
   {
@@ -3423,11 +4369,20 @@ window.FLOWER_PRODUCTS = [
     "price": null,
     "size": "",
     "image": "products/973535157703",
-    "description": "75 Петхоа BEAUTICAL Sunray Pink",
+    "description": "75 Петхоа BEAUTICAL Sunray Pink ",
     "source": "https://ok.ru/profile/211714658759/album/965733811399/973535157703",
     "photoId": "973535157703",
     "images": [
       "products/973535157703"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "973535157703",
+        "image": "products/973535157703",
+        "description": "75 Петхоа BEAUTICAL Sunray Pink ",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/973535157703"
+      }
     ]
   },
   {
@@ -3438,11 +4393,20 @@ window.FLOWER_PRODUCTS = [
     "price": null,
     "size": "",
     "image": "products/973535215559",
-    "description": "76 Петхоа BEAUTICAL Sunset Orange",
+    "description": "76 Петхоа BEAUTICAL Sunset Orange ",
     "source": "https://ok.ru/profile/211714658759/album/965733811399/973535215559",
     "photoId": "973535215559",
     "images": [
       "products/973535215559"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "973535215559",
+        "image": "products/973535215559",
+        "description": "76 Петхоа BEAUTICAL Sunset Orange ",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/973535215559"
+      }
     ]
   },
   {
@@ -3453,11 +4417,20 @@ window.FLOWER_PRODUCTS = [
     "price": null,
     "size": "",
     "image": "products/973535269831",
-    "description": "77 Крейзитуния Black and white",
+    "description": "77 Крейзитуния Black and white ",
     "source": "https://ok.ru/profile/211714658759/album/965733811399/973535269831",
     "photoId": "973535269831",
     "images": [
       "products/973535269831"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "973535269831",
+        "image": "products/973535269831",
+        "description": "77 Крейзитуния Black and white ",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/973535269831"
+      }
     ]
   },
   {
@@ -3468,11 +4441,20 @@ window.FLOWER_PRODUCTS = [
     "price": null,
     "size": "",
     "image": "products/973535313095",
-    "description": "78 Крейзитуния Cosmic purple",
+    "description": "78 Крейзитуния Cosmic purple ",
     "source": "https://ok.ru/profile/211714658759/album/965733811399/973535313095",
     "photoId": "973535313095",
     "images": [
       "products/973535313095"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "973535313095",
+        "image": "products/973535313095",
+        "description": "78 Крейзитуния Cosmic purple ",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/973535313095"
+      }
     ]
   },
   {
@@ -3483,11 +4465,20 @@ window.FLOWER_PRODUCTS = [
     "price": null,
     "size": "",
     "image": "products/973535364039",
-    "description": "79 Крейзитуния Cosmic Pink",
+    "description": "79 Крейзитуния Cosmic Pink ",
     "source": "https://ok.ru/profile/211714658759/album/965733811399/973535364039",
     "photoId": "973535364039",
     "images": [
       "products/973535364039"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "973535364039",
+        "image": "products/973535364039",
+        "description": "79 Крейзитуния Cosmic Pink ",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/973535364039"
+      }
     ]
   },
   {
@@ -3498,11 +4489,20 @@ window.FLOWER_PRODUCTS = [
     "price": null,
     "size": "",
     "image": "products/973535383495",
-    "description": "80 Крейзитуния Cosmic Violet",
+    "description": "80 Крейзитуния Cosmic Violet ",
     "source": "https://ok.ru/profile/211714658759/album/965733811399/973535383495",
     "photoId": "973535383495",
     "images": [
       "products/973535383495"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "973535383495",
+        "image": "products/973535383495",
+        "description": "80 Крейзитуния Cosmic Violet ",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/973535383495"
+      }
     ]
   },
   {
@@ -3521,6 +4521,30 @@ window.FLOWER_PRODUCTS = [
     ]
   },
   {
+    "id": "ok-978700542919",
+    "category": "petunia",
+    "images": [
+      "products/978700542919"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "978700542919",
+        "image": "products/978700542919",
+        "description": "81Петхоа BEAUTICAL Red Marle ",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/978700542919"
+      }
+    ],
+    "name": "Петхоа BEAUTICAL Red Marle",
+    "photoId": "978700542919",
+    "image": "products/978700542919",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/978700542919",
+    "description": "81Петхоа BEAUTICAL Red Marle ",
+    "sku": "81",
+    "price": null,
+    "size": "",
+    "preserveSourceDescription": true
+  },
+  {
     "id": "ok-973535445703",
     "category": "petunia",
     "name": "Петуния Сурфиния Burgundy Yellow Picotee",
@@ -3534,6 +4558,61 @@ window.FLOWER_PRODUCTS = [
     "images": [
       "products/973535445703"
     ]
+  },
+  {
+    "id": "ok-978700542663",
+    "category": "petunia",
+    "images": [
+      "products/978700542663"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "978700542663",
+        "image": "products/978700542663",
+        "description": "82 Петхоа BEAUTICAL Pretty Pink ",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/978700542663"
+      }
+    ],
+    "name": "Петхоа BEAUTICAL Pretty Pink",
+    "photoId": "978700542663",
+    "image": "products/978700542663",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/978700542663",
+    "description": "82 Петхоа BEAUTICAL Pretty Pink ",
+    "sku": "82",
+    "price": null,
+    "size": "",
+    "preserveSourceDescription": true
+  },
+  {
+    "id": "ok-954668792519",
+    "category": "petunia",
+    "name": "Петуния Amore Purple",
+    "sku": "83",
+    "price": null,
+    "size": "",
+    "image": "products/978712472263",
+    "description": "83 Amore Purple ",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/978712472263",
+    "photoId": "978712472263",
+    "images": [
+      "products/978712472263",
+      "products/954668792519"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "978712472263",
+        "image": "products/978712472263",
+        "description": "83 Amore Purple ",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/978712472263"
+      },
+      {
+        "photoId": "954668792519",
+        "image": "products/954668792519",
+        "description": "1 Аmore purple . Эта сортосерия отличается тем, что во всех сортах есть рисунок в виде сердца. Высота куста 25-30 см, площадь 40-45 см. Форма куста полуампельная, шаровидная. Лучше садить 1 на 7-8 литров.",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/954668792519"
+      }
+    ],
+    "preserveSourceDescription": true
   },
   {
     "id": "ok-973535474375",
@@ -3566,6 +4645,30 @@ window.FLOWER_PRODUCTS = [
     ]
   },
   {
+    "id": "ok-978712501191",
+    "category": "petunia",
+    "images": [
+      "products/978712501191"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "978712501191",
+        "image": "products/978712501191",
+        "description": "84 Amore Princess Pink ",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/978712501191"
+      }
+    ],
+    "name": "Петуния Amore Princess Pink",
+    "photoId": "978712501191",
+    "image": "products/978712501191",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/978712501191",
+    "description": "84 Amore Princess Pink ",
+    "sku": "84",
+    "price": null,
+    "size": "",
+    "preserveSourceDescription": true
+  },
+  {
     "id": "ok-973535532999",
     "category": "petunia",
     "name": "Петуния Сурфиния Table White",
@@ -3573,11 +4676,20 @@ window.FLOWER_PRODUCTS = [
     "price": null,
     "size": "",
     "image": "products/973535532999",
-    "description": "85 Сурфиния Table White",
+    "description": "85 Сурфиния Table White ",
     "source": "https://ok.ru/profile/211714658759/album/965733811399/973535532999",
     "photoId": "973535532999",
     "images": [
       "products/973535532999"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "973535532999",
+        "image": "products/973535532999",
+        "description": "85 Сурфиния Table White ",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/973535532999"
+      }
     ]
   },
   {
@@ -3596,6 +4708,30 @@ window.FLOWER_PRODUCTS = [
     ]
   },
   {
+    "id": "ok-978700542407",
+    "category": "petunia",
+    "images": [
+      "products/978700542407"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "978700542407",
+        "image": "products/978700542407",
+        "description": "86 Amazonas Plum Cockatoo",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/978700542407"
+      }
+    ],
+    "name": "Петуния Amazonas Plum Cockatoo",
+    "photoId": "978700542407",
+    "image": "products/978700542407",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/978700542407",
+    "description": "86 Amazonas Plum Cockatoo",
+    "sku": "86",
+    "price": null,
+    "size": "",
+    "preserveSourceDescription": true
+  },
+  {
     "id": "ok-973535787975",
     "category": "petunia",
     "name": "Петуния Тумбелина Диана",
@@ -3608,6 +4744,15 @@ window.FLOWER_PRODUCTS = [
     "photoId": "973535787975",
     "images": [
       "products/973535787975"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "973535787975",
+        "image": "products/973535787975",
+        "description": "87 Тумбелина Диана",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/973535787975"
+      }
     ]
   },
   {
@@ -3623,6 +4768,15 @@ window.FLOWER_PRODUCTS = [
     "photoId": "973535890375",
     "images": [
       "products/973535890375"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "973535890375",
+        "image": "products/973535890375",
+        "description": "88 Тумбелина Priscilla Pro",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/973535890375"
+      }
     ]
   },
   {
@@ -3641,6 +4795,30 @@ window.FLOWER_PRODUCTS = [
     ]
   },
   {
+    "id": "ok-973536120775",
+    "category": "petunia",
+    "name": "Петуния Тумбелина Compact Chartreuse",
+    "sku": "89",
+    "price": null,
+    "size": "",
+    "image": "products/973536120775",
+    "description": "89 Тумбелина Compact Chartreuse ( новинка 2026 г)",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/973536120775",
+    "photoId": "973536120775",
+    "images": [
+      "products/973536120775"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "973536120775",
+        "image": "products/973536120775",
+        "description": "89 Тумбелина Compact Chartreuse ( новинка 2026 г)",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/973536120775"
+      }
+    ]
+  },
+  {
     "id": "ok-973536001479",
     "category": "petunia",
     "name": "Петуния Тумбелина Compact Nikola",
@@ -3653,6 +4831,30 @@ window.FLOWER_PRODUCTS = [
     "photoId": "973536001479",
     "images": [
       "products/973536001479"
+    ]
+  },
+  {
+    "id": "ok-973536192711",
+    "category": "petunia",
+    "name": "Петуния Крейзетуния Moonstruck",
+    "sku": "90",
+    "price": null,
+    "size": "",
+    "image": "products/973536192711",
+    "description": "90 Крейзетуния Moonstruck",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/973536192711",
+    "photoId": "973536192711",
+    "images": [
+      "products/973536192711"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "973536192711",
+        "image": "products/973536192711",
+        "description": "90 Крейзетуния Moonstruck",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/973536192711"
+      }
     ]
   },
   {
@@ -3671,18 +4873,51 @@ window.FLOWER_PRODUCTS = [
     ]
   },
   {
-    "id": "ok-973536120775",
+    "id": "ok-974142585799",
     "category": "petunia",
-    "name": "Петуния Тумбелина Compact Chartreuse",
+    "name": "Петуния Фанфара Эклипс",
+    "sku": "91",
+    "price": null,
+    "size": "",
+    "image": "products/974142585799",
+    "description": "91 Фанфара Эклипс",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/974142585799",
+    "photoId": "974142585799",
+    "images": [
+      "products/974142585799"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "974142585799",
+        "image": "products/974142585799",
+        "description": "91 Фанфара Эклипс",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/974142585799"
+      }
+    ]
+  },
+  {
+    "id": "ok-974144052423",
+    "category": "petunia",
+    "name": "Петуния Каскадиас Rim Magenta",
     "sku": "92",
     "price": null,
     "size": "",
-    "image": "products/973536120775",
-    "description": "92 Тумбелина Compact Chartreuse ( новинка 2026 г)",
-    "source": "https://ok.ru/profile/211714658759/album/965733811399/973536120775",
-    "photoId": "973536120775",
+    "image": "products/974144052423",
+    "description": "92  Каскадиас Rim Magenta",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/974144052423",
+    "photoId": "974144052423",
     "images": [
-      "products/973536120775"
+      "products/974144052423"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "974144052423",
+        "image": "products/974144052423",
+        "description": "92  Каскадиас Rim Magenta",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/974144052423"
+      }
     ]
   },
   {
@@ -3701,64 +4936,100 @@ window.FLOWER_PRODUCTS = [
     ]
   },
   {
-    "id": "ok-973536192711",
+    "id": "ok-978712941767",
     "category": "petunia",
-    "name": "Петуния Крейзетуния Moonstruck",
+    "images": [
+      "products/978712941767"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "978712941767",
+        "image": "products/978712941767",
+        "description": "93 Мини Виста пинк ",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/978712941767"
+      }
+    ],
+    "name": "Петуния Мини Виста пинк",
+    "photoId": "978712941767",
+    "image": "products/978712941767",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/978712941767",
+    "description": "93 Мини Виста пинк ",
+    "sku": "93",
+    "price": null,
+    "size": "",
+    "preserveSourceDescription": true
+  },
+  {
+    "id": "ok-978712952519",
+    "category": "petunia",
+    "images": [
+      "products/978712952519"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "978712952519",
+        "image": "products/978712952519",
+        "description": "94 Мини Виста Пурп веин ",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/978712952519"
+      }
+    ],
+    "name": "Петуния Мини Виста Пурп веин",
+    "photoId": "978712952519",
+    "image": "products/978712952519",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/978712952519",
+    "description": "94 Мини Виста Пурп веин ",
     "sku": "94",
     "price": null,
     "size": "",
-    "image": "products/973536192711",
-    "description": "94 Крейзетуния Moonstruck",
-    "source": "https://ok.ru/profile/211714658759/album/965733811399/973536192711",
-    "photoId": "973536192711",
-    "images": [
-      "products/973536192711"
-    ]
+    "preserveSourceDescription": true
   },
   {
-    "id": "ok-974142585799",
+    "id": "ok-978712968903",
     "category": "petunia",
-    "name": "Петуния Фанфара Эклипс",
+    "images": [
+      "products/978712968903"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "978712968903",
+        "image": "products/978712968903",
+        "description": "95 Мини Виста белая ",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/978712968903"
+      }
+    ],
+    "name": "Петуния Мини Виста белая",
+    "photoId": "978712968903",
+    "image": "products/978712968903",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/978712968903",
+    "description": "95 Мини Виста белая ",
     "sku": "95",
     "price": null,
     "size": "",
-    "image": "products/974142585799",
-    "description": "95 Фанфара Эклипс",
-    "source": "https://ok.ru/profile/211714658759/album/965733811399/974142585799",
-    "photoId": "974142585799",
-    "images": [
-      "products/974142585799"
-    ]
+    "preserveSourceDescription": true
   },
   {
-    "id": "ok-974143832007",
+    "id": "ok-978712960711",
     "category": "petunia",
-    "name": "Петуния Каскадиас лилак фрост",
+    "images": [
+      "products/978712960711"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "978712960711",
+        "image": "products/978712960711",
+        "description": "96 Мини Виста Виолет вейн ",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/978712960711"
+      }
+    ],
+    "name": "Петуния Мини Виста Виолет вейн",
+    "photoId": "978712960711",
+    "image": "products/978712960711",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/978712960711",
+    "description": "96 Мини Виста Виолет вейн ",
     "sku": "96",
     "price": null,
     "size": "",
-    "image": "products/974143832007",
-    "description": "96 Каскадиас лилак фрост",
-    "source": "https://ok.ru/profile/211714658759/album/965733811399/974143832007",
-    "photoId": "974143832007",
-    "images": [
-      "products/974143832007"
-    ]
-  },
-  {
-    "id": "ok-974144052423",
-    "category": "petunia",
-    "name": "Петуния Каскадиас Rim Magenta",
-    "sku": "97",
-    "price": null,
-    "size": "",
-    "image": "products/974144052423",
-    "description": "97 Каскадиас Rim Magenta",
-    "source": "https://ok.ru/profile/211714658759/album/965733811399/974144052423",
-    "photoId": "974144052423",
-    "images": [
-      "products/974144052423"
-    ]
+    "preserveSourceDescription": true
   },
   {
     "id": "ok-936595348679",
@@ -8451,390 +9722,48 @@ window.FLOWER_PRODUCTS = [
     "id": "ok-920486567623",
     "category": "coleus",
     "name": "Традесканция коллизия",
-    "sku": "101",
-    "price": 100,
+    "sku": "201",
+    "price": 100.0,
     "size": "Укоренённый черенок",
     "image": "products/920486567623",
-    "description": "101 Традесканция коллизия,укорененные черенки 100гр- 100 рублей.",
+    "description": "201 Традесканция коллизия,укорененные черенки 100гр- 100 рублей.",
     "source": "https://ok.ru/profile/211714658759/album/965733811399/920486567623",
     "photoId": "920486567623",
     "images": [
       "products/920486567623"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "920486567623",
+        "image": "products/920486567623",
+        "description": "201 Традесканция коллизия,укорененные черенки 100гр- 100 рублей.",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/920486567623"
+      }
     ]
   },
   {
     "id": "ok-920486567111",
     "category": "coleus",
     "name": "бегония Грифон",
-    "sku": "102",
-    "price": 150,
+    "sku": "203",
+    "price": 150.0,
     "size": "в 200гр стаканчике",
     "image": "products/920486567111",
-    "description": "102 бегония Грифон,укорененные черенки в 200гр стаканчике 150р.",
+    "description": "203 бегония Грифон,укорененные черенки в 200гр стаканчике 150р.",
     "source": "https://ok.ru/profile/211714658759/album/965733811399/920486567111",
     "photoId": "920486567111",
     "images": [
       "products/920486567111"
-    ]
-  },
-  {
-    "id": "ok-920485740231",
-    "category": "coleus",
-    "name": "Традесканция Приречная (миртолистная)",
-    "sku": "104",
-    "price": 120,
-    "size": "в 200гр стаканчике",
-    "image": "products/920485740231",
-    "description": "104 Традесканция Приречная (миртолистная),укорененные черенки в 200гр стаканчике 120р",
-    "source": "https://ok.ru/profile/211714658759/album/965733811399/920485740231",
-    "photoId": "920485740231",
-    "images": [
-      "products/920485740231"
-    ]
-  },
-  {
-    "id": "ok-966511184327",
-    "category": "coleus",
-    "name": "Традесканция Пинк Хилл( розовый холм)",
-    "sku": "104/1",
-    "price": null,
-    "size": "",
-    "image": "products/966511184327",
-    "description": "104/1 Традесканция Пинк Хилл( розовый холм)",
-    "source": "https://ok.ru/profile/211714658759/album/965733811399/966511184327",
-    "photoId": "966511184327",
-    "images": [
-      "products/966511184327"
-    ]
-  },
-  {
-    "id": "ok-936514874055",
-    "category": "coleus",
-    "name": "Плектрантус колеусовидный вариегатный",
-    "sku": "105",
-    "price": 150,
-    "size": "Укоренённый черенок",
-    "image": "products/936514874055",
-    "description": "105 Плектрантус колеусовидный вариегатный, укорененные черенки 150р",
-    "source": "https://ok.ru/profile/211714658759/album/965733811399/936514874055",
-    "photoId": "936514874055",
-    "images": [
-      "products/936514874055"
-    ]
-  },
-  {
-    "id": "ok-965757879495",
-    "category": "coleus",
-    "name": "Плектрантус Золото трои",
-    "sku": "105/1",
-    "price": null,
-    "size": "",
-    "image": "products/965757879495",
-    "description": "105/1Плектрантус Золото трои",
-    "source": "https://ok.ru/profile/211714658759/album/965733811399/965757879495",
-    "photoId": "965757879495",
-    "images": [
-      "products/965757879495"
-    ]
-  },
-  {
-    "id": "ok-966917319623",
-    "category": "coleus",
-    "name": "Плектрантус Маргинатус",
-    "sku": "105/3",
-    "price": null,
-    "size": "",
-    "image": "products/966917319623",
-    "description": "105/3 Плектрантус Маргинатус",
-    "source": "https://ok.ru/profile/211714658759/album/965733811399/966917319623",
-    "photoId": "966917319623",
-    "images": [
-      "products/966917319623"
-    ]
-  },
-  {
-    "id": "ok-966917388231",
-    "category": "coleus",
-    "name": "Плектрантус Эртендаля ( арбузный)",
-    "sku": "105/4",
-    "price": null,
-    "size": "",
-    "image": "products/966917388231",
-    "description": "105/4 Плектрантус Эртендаля ( арбузный)",
-    "source": "https://ok.ru/profile/211714658759/album/965733811399/966917388231",
-    "photoId": "966917388231",
-    "images": [
-      "products/966917388231"
-    ]
-  },
-  {
-    "id": "ok-966917503175",
-    "category": "coleus",
-    "name": "Плектрантус Мона Лавандер, домашняя сирень",
-    "sku": "105/5",
-    "price": null,
-    "size": "",
-    "image": "products/966917503175",
-    "description": "105/5 Плектрантус Мона Лавандер, домашняя сирень.",
-    "source": "https://ok.ru/profile/211714658759/album/965733811399/966917503175",
-    "photoId": "966917503175",
-    "images": [
-      "products/966917503175"
-    ]
-  },
-  {
-    "id": "ok-966917728199",
-    "category": "coleus",
-    "name": "Плектрантус Silver",
-    "sku": "105/7",
-    "price": null,
-    "size": "",
-    "image": "products/966917728199",
-    "description": "105/7 Плектрантус Silver",
-    "source": "https://ok.ru/profile/211714658759/album/965733811399/966917728199",
-    "photoId": "966917728199",
-    "images": [
-      "products/966917728199"
-    ]
-  },
-  {
-    "id": "ok-920485645511",
-    "category": "coleus",
-    "name": "Крестовник Роули",
-    "sku": "106",
-    "price": 100,
-    "size": "в 100гр стаканчике",
-    "image": "products/920485645511",
-    "description": "106 Крестовник Роули, укорененные черенки в 100гр стаканчике 100р.",
-    "source": "https://ok.ru/profile/211714658759/album/965733811399/920485645511",
-    "photoId": "920485645511",
-    "images": [
-      "products/920485645511"
-    ]
-  },
-  {
-    "id": "ok-936467008455",
-    "category": "coleus",
-    "name": "Крестовник Радиканс",
-    "sku": "107",
-    "price": 120,
-    "size": "",
-    "image": "products/936467008455",
-    "description": "107 Крестовник Радиканс, 120р",
-    "source": "https://ok.ru/profile/211714658759/album/965733811399/936467008455",
-    "photoId": "936467008455",
-    "images": [
-      "products/936467008455"
-    ]
-  },
-  {
-    "id": "ok-920485644231",
-    "category": "coleus",
-    "name": "Пилея гибридная мелколистная",
-    "sku": "108",
-    "price": 120,
-    "size": "в 100гр стаканчике",
-    "image": "products/920485644231",
-    "description": "108 Пилея гибридная мелколистная,укорененные черенки в 100гр стаканчике 120р",
-    "source": "https://ok.ru/profile/211714658759/album/965733811399/920485644231",
-    "photoId": "920485644231",
-    "images": [
-      "products/920485644231"
-    ]
-  },
-  {
-    "id": "ok-920486562759",
-    "category": "coleus",
-    "name": "Ипомея",
-    "sku": "112",
-    "price": 150,
-    "size": "в 200гр стаканчике",
-    "image": "products/920486562759",
-    "description": "112 Ипомея,укорененные черенки в 200гр стаканчике 150р",
-    "source": "https://ok.ru/profile/211714658759/album/965733811399/920486562759",
-    "photoId": "920486562759",
-    "images": [
-      "products/920486562759"
-    ]
-  },
-  {
-    "id": "ok-920486561479",
-    "category": "coleus",
-    "name": "Ипомея",
-    "sku": "113",
-    "price": 150,
-    "size": "в 200гр стаканчике",
-    "image": "products/920486561479",
-    "description": "113 Ипомея,укорененные черенки в 200гр стаканчике 150р",
-    "source": "https://ok.ru/profile/211714658759/album/965733811399/920486561479",
-    "photoId": "920486561479",
-    "images": [
-      "products/920486561479"
-    ]
-  },
-  {
-    "id": "ok-920486560711",
-    "category": "coleus",
-    "name": "Ипомея",
-    "sku": "114",
-    "price": 150,
-    "size": "в 200гр стаканчике",
-    "image": "products/920486560711",
-    "description": "114 Ипомея,укорененные черенки в 200гр стаканчике 150р",
-    "source": "https://ok.ru/profile/211714658759/album/965733811399/920486560711",
-    "photoId": "920486560711",
-    "images": [
-      "products/920486560711"
-    ]
-  },
-  {
-    "id": "ok-923898581191",
-    "category": "coleus",
-    "name": "Будра вариегатная, в 200гр стаканчике",
-    "sku": "146",
-    "price": 100,
-    "size": "в 200гр стаканчике",
-    "image": "products/923898581191",
-    "description": "146 Будра вариегатная, в 200гр стаканчике 100 рублей",
-    "source": "https://ok.ru/profile/211714658759/album/965733811399/923898581191",
-    "photoId": "923898581191",
-    "images": [
-      "products/923898581191"
-    ]
-  },
-  {
-    "id": "ok-954765047239",
-    "category": "coleus",
-    "name": "Будра Depplet Light",
-    "sku": "146/1",
-    "price": null,
-    "size": "",
-    "image": "products/954765047239",
-    "description": "146/1 Будра Depplet Light",
-    "source": "https://ok.ru/profile/211714658759/album/965733811399/954765047239",
-    "photoId": "954765047239",
-    "images": [
-      "products/954765047239"
-    ]
-  },
-  {
-    "id": "ok-936565094599",
-    "category": "coleus",
-    "name": "Крестовник Геррейна",
-    "sku": "147",
-    "price": 150,
-    "size": "Укоренённый черенок",
-    "image": "products/936565094599",
-    "description": "147 Крестовник Геррейна, укорененные черенки 150р",
-    "source": "https://ok.ru/profile/211714658759/album/965733811399/936565094599",
-    "photoId": "936565094599",
-    "images": [
-      "products/936565094599"
-    ]
-  },
-  {
-    "id": "ok-936515411399",
-    "category": "coleus",
-    "name": "Плектрантус Golden Ruffles",
-    "sku": "153",
-    "price": 150,
-    "size": "Укоренённый черенок",
-    "image": "products/936515411399",
-    "description": "153 Плектрантус Golden Ruffles, укорененные черенки 150р",
-    "source": "https://ok.ru/profile/211714658759/album/965733811399/936515411399",
-    "photoId": "936515411399",
-    "images": [
-      "products/936515411399"
-    ]
-  },
-  {
-    "id": "ok-936564858311",
-    "category": "coleus",
-    "name": "Плектрантус fruticosus Nikki",
-    "sku": "153/1",
-    "price": 150,
-    "size": "Укоренённый черенок",
-    "image": "products/936564858311",
-    "description": "153/1 Плектрантус fruticosus Nikki ,. Укорененные черенки 150р",
-    "source": "https://ok.ru/profile/211714658759/album/965733811399/936564858311",
-    "photoId": "936564858311",
-    "images": [
-      "products/936564858311"
-    ]
-  },
-  {
-    "id": "ok-954390984647",
-    "category": "coleus",
-    "name": "Плектрантус ампельный южный",
-    "sku": "153/2",
-    "price": null,
-    "size": "",
-    "image": "products/954390984647",
-    "description": "153/2 Плектрантус ампельный южный",
-    "source": "https://ok.ru/profile/211714658759/album/965733811399/954390984647",
-    "photoId": "954390984647",
-    "images": [
-      "products/954390984647"
-    ]
-  },
-  {
-    "id": "ok-936514488775",
-    "category": "coleus",
-    "name": "Агростис, ампельный бамбук",
-    "sku": "156",
-    "price": 120,
-    "size": "Укоренённый черенок",
-    "image": "products/936514488775",
-    "description": "156 Агростис, ампельный бамбук, укорененные черенки 120р",
-    "source": "https://ok.ru/profile/211714658759/album/965733811399/936514488775",
-    "photoId": "936514488775",
-    "images": [
-      "products/936514488775"
-    ]
-  },
-  {
-    "id": "ok-936469703111",
-    "category": "coleus",
-    "name": "вербейник монетчатый",
-    "sku": "158",
-    "price": 150,
-    "size": "Укоренённый черенок",
-    "image": "products/936469703111",
-    "description": "158 вербейник монетчатый, укорененные черенки 150р",
-    "source": "https://ok.ru/profile/211714658759/album/965733811399/936469703111",
-    "photoId": "936469703111",
-    "images": [
-      "products/936469703111"
-    ]
-  },
-  {
-    "id": "ok-954766126023",
-    "category": "coleus",
-    "name": "Вербейник Persian Chocolate",
-    "sku": "158/1",
-    "price": 150,
-    "size": "Укоренённый черенок",
-    "image": "products/954766126023",
-    "description": "158/1Вербейник Persian Chocolate, укорененные черенки 150р",
-    "source": "https://ok.ru/profile/211714658759/album/965733811399/954766126023",
-    "photoId": "954766126023",
-    "images": [
-      "products/954766126023"
-    ]
-  },
-  {
-    "id": "ok-936467813063",
-    "category": "coleus",
-    "name": "пилея мелколистная Вариегата",
-    "sku": "160",
-    "price": 150,
-    "size": "Укоренённый черенок",
-    "image": "products/936467813063",
-    "description": "160 пилея мелколистная Вариегата, укорененные черенки 150 р.",
-    "source": "https://ok.ru/profile/211714658759/album/965733811399/936467813063",
-    "photoId": "936467813063",
-    "images": [
-      "products/936467813063"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "920486567111",
+        "image": "products/920486567111",
+        "description": "203 бегония Грифон,укорененные черенки в 200гр стаканчике 150р.",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/920486567111"
+      }
     ]
   },
   {
@@ -8853,63 +9782,27 @@ window.FLOWER_PRODUCTS = [
     ]
   },
   {
-    "id": "ok-954663995335",
+    "id": "ok-966511184327",
     "category": "coleus",
-    "name": "Ипомея",
-    "sku": "206",
+    "name": "Традесканция Пинк Хилл( розовый холм)",
+    "sku": "230",
     "price": null,
     "size": "",
-    "image": "products/954663995335",
-    "description": "206 Ипомея",
-    "source": "https://ok.ru/profile/211714658759/album/965733811399/954663995335",
-    "photoId": "954663995335",
+    "image": "products/966511184327",
+    "description": "230  Традесканция Пинк Хилл( розовый холм)",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/966511184327",
+    "photoId": "966511184327",
     "images": [
-      "products/954663995335"
-    ]
-  },
-  {
-    "id": "ok-936622327495",
-    "category": "coleus",
-    "name": "Седум букет еллоу",
-    "sku": "212",
-    "price": 100,
-    "size": "Укоренённый черенок",
-    "image": "products/936622327495",
-    "description": "212 Седум букет еллоу, укорененные черенки 100р",
-    "source": "https://ok.ru/profile/211714658759/album/965733811399/936622327495",
-    "photoId": "936622327495",
-    "images": [
-      "products/936622327495"
-    ]
-  },
-  {
-    "id": "ok-965759069639",
-    "category": "coleus",
-    "name": "Чабер Дугласа Индиан минт",
-    "sku": "225",
-    "price": null,
-    "size": "",
-    "image": "products/965759069639",
-    "description": "225 Чабер Дугласа Индиан минт",
-    "source": "https://ok.ru/profile/211714658759/album/965733811399/965759069639",
-    "photoId": "965759069639",
-    "images": [
-      "products/965759069639"
-    ]
-  },
-  {
-    "id": "ok-965808690119",
-    "category": "coleus",
-    "name": "Каллизия Бьянка",
-    "sku": "226",
-    "price": 100,
-    "size": "в 200гр стаканчике",
-    "image": "products/965808690119",
-    "description": "226 Каллизия Бьянка ( укорененные черенки в 200гр стаканчике 100р)",
-    "source": "https://ok.ru/profile/211714658759/album/965733811399/965808690119",
-    "photoId": "965808690119",
-    "images": [
-      "products/965808690119"
+      "products/966511184327"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "966511184327",
+        "image": "products/966511184327",
+        "description": "230  Традесканция Пинк Хилл( розовый холм)",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/966511184327"
+      }
     ]
   },
   {
@@ -8920,7 +9813,7 @@ window.FLOWER_PRODUCTS = [
     "price": null,
     "size": "",
     "image": "products/966511362247",
-    "description": "231 Традесканция чёрная ",
+    "description": "231 Традесканция чёрная",
     "source": "https://ok.ru/profile/211714658759/album/965733811399/966511362247",
     "photoId": "966511362247",
     "images": [
@@ -8931,7 +9824,7 @@ window.FLOWER_PRODUCTS = [
       {
         "photoId": "966511362247",
         "image": "products/966511362247",
-        "description": "231 Традесканция чёрная ",
+        "description": "231 Традесканция чёрная",
         "source": "https://ok.ru/profile/211714658759/album/965733811399/966511362247"
       },
       {
@@ -8940,36 +9833,175 @@ window.FLOWER_PRODUCTS = [
         "description": "231 Традесканция чёрная (gibasis Jose puing)",
         "source": "https://ok.ru/profile/211714658759/album/965733811399/966511320263"
       }
+    ],
+    "preserveSourceDescription": true
+  },
+  {
+    "id": "ok-920485740231",
+    "category": "coleus",
+    "name": "Традесканция Приречная (миртолистная)",
+    "sku": "232",
+    "price": 120.0,
+    "size": "в 200гр стаканчике",
+    "image": "products/920485740231",
+    "description": "232 Традесканция Приречная (миртолистная),укорененные черенки в 200гр стаканчике 120р",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/920485740231",
+    "photoId": "920485740231",
+    "images": [
+      "products/920485740231"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "920485740231",
+        "image": "products/920485740231",
+        "description": "232 Традесканция Приречная (миртолистная),укорененные черенки в 200гр стаканчике 120р",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/920485740231"
+      }
     ]
   },
   {
-    "id": "ok-966286646727",
+    "id": "ok-954663995335",
     "category": "coleus",
-    "name": "Альтернатера Purple Prince",
-    "sku": "238",
+    "name": "Ипомея",
+    "sku": "233",
     "price": null,
     "size": "",
-    "image": "products/966286646727",
-    "description": "238 Альтернатера Purple Prince",
-    "source": "https://ok.ru/profile/211714658759/album/965733811399/966286646727",
-    "photoId": "966286646727",
+    "image": "products/954663995335",
+    "description": "233 Ипомея",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/954663995335",
+    "photoId": "954663995335",
     "images": [
-      "products/966286646727"
+      "products/954663995335"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "954663995335",
+        "image": "products/954663995335",
+        "description": "233 Ипомея",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/954663995335"
+      }
     ]
   },
   {
-    "id": "ok-966286874567",
+    "id": "ok-920486560711",
     "category": "coleus",
-    "name": "Альтернатера Беттцика",
-    "sku": "240",
-    "price": null,
-    "size": "",
-    "image": "products/966286874567",
-    "description": "240 Альтернатера Беттцика",
-    "source": "https://ok.ru/profile/211714658759/album/965733811399/966286874567",
-    "photoId": "966286874567",
+    "name": "Ипомея",
+    "sku": "234",
+    "price": 150.0,
+    "size": "в 200гр стаканчике",
+    "image": "products/920486560711",
+    "description": "234 Ипомея,укорененные черенки в 200гр стаканчике 150р",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/920486560711",
+    "photoId": "920486560711",
     "images": [
-      "products/966286874567"
+      "products/920486560711"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "920486560711",
+        "image": "products/920486560711",
+        "description": "234 Ипомея,укорененные черенки в 200гр стаканчике 150р",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/920486560711"
+      }
+    ]
+  },
+  {
+    "id": "ok-920486561479",
+    "category": "coleus",
+    "name": "Ипомея",
+    "sku": "235",
+    "price": 150.0,
+    "size": "в 200гр стаканчике",
+    "image": "products/920486561479",
+    "description": "235  Ипомея,укорененные черенки в 200гр стаканчике 150р",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/920486561479",
+    "photoId": "920486561479",
+    "images": [
+      "products/920486561479"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "920486561479",
+        "image": "products/920486561479",
+        "description": "235  Ипомея,укорененные черенки в 200гр стаканчике 150р",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/920486561479"
+      }
+    ]
+  },
+  {
+    "id": "ok-920486562759",
+    "category": "coleus",
+    "name": "Ипомея",
+    "sku": "236",
+    "price": 150.0,
+    "size": "в 200гр стаканчике",
+    "image": "products/920486562759",
+    "description": "236 Ипомея,укорененные черенки в 200гр стаканчике 150р",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/920486562759",
+    "photoId": "920486562759",
+    "images": [
+      "products/920486562759"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "920486562759",
+        "image": "products/920486562759",
+        "description": "236 Ипомея,укорененные черенки в 200гр стаканчике 150р",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/920486562759"
+      }
+    ]
+  },
+  {
+    "id": "ok-936467813063",
+    "category": "coleus",
+    "name": "пилея мелколистная Вариегата",
+    "sku": "244",
+    "price": 150.0,
+    "size": "Укоренённый черенок",
+    "image": "products/936467813063",
+    "description": "244  пилея мелколистная Вариегата, укорененные черенки 150 р.",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/936467813063",
+    "photoId": "936467813063",
+    "images": [
+      "products/936467813063"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "936467813063",
+        "image": "products/936467813063",
+        "description": "244  пилея мелколистная Вариегата, укорененные черенки 150 р.",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/936467813063"
+      }
+    ]
+  },
+  {
+    "id": "ok-920485644231",
+    "category": "coleus",
+    "name": "Пилея гибридная мелколистная",
+    "sku": "245",
+    "price": 120.0,
+    "size": "в 100гр стаканчике",
+    "image": "products/920485644231",
+    "description": "245  Пилея гибридная мелколистная,укорененные черенки в 100гр стаканчике 120р",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/920485644231",
+    "photoId": "920485644231",
+    "images": [
+      "products/920485644231"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "920485644231",
+        "image": "products/920485644231",
+        "description": "245  Пилея гибридная мелколистная,укорененные черенки в 100гр стаканчике 120р",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/920485644231"
+      }
     ]
   },
   {
@@ -8980,7 +10012,7 @@ window.FLOWER_PRODUCTS = [
     "price": null,
     "size": "",
     "image": "products/954664011463",
-    "description": "245 Пилеи очень хорошо смотрятся в миксах с плектрантусами, колеусами, пеларгониями. ",
+    "description": "245 Пилеи очень хорошо смотрятся в миксах с плектрантусами, колеусами, пеларгониями.",
     "source": "https://ok.ru/profile/211714658759/album/965733811399/954664011463",
     "photoId": "954664011463",
     "images": [
@@ -8990,191 +10022,611 @@ window.FLOWER_PRODUCTS = [
       {
         "photoId": "954664011463",
         "image": "products/954664011463",
-        "description": "245 Пилеи очень хорошо смотрятся в миксах с плектрантусами, колеусами, пеларгониями. ",
+        "description": "245 Пилеи очень хорошо смотрятся в миксах с плектрантусами, колеусами, пеларгониями.",
         "source": "https://ok.ru/profile/211714658759/album/965733811399/954664011463"
       }
     ],
     "preserveSourceDescription": true
   },
   {
-    "id": "ok-920486566599",
-    "category": "other",
-    "name": "Санвиталия",
-    "sku": "111",
-    "price": 150,
-    "size": "в 200гр стаканчике",
-    "image": "products/920486566599",
-    "description": "111 Санвиталия,укорененные черенки в 200гр стаканчике 150 руб.",
-    "source": "https://ok.ru/profile/211714658759/album/965733811399/920486566599",
-    "photoId": "920486566599",
+    "id": "ok-936467008455",
+    "category": "coleus",
+    "name": "Крестовник Радиканс",
+    "sku": "246",
+    "price": 120.0,
+    "size": "",
+    "image": "products/936467008455",
+    "description": "246  Крестовник Радиканс, 120р",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/936467008455",
+    "photoId": "936467008455",
     "images": [
-      "products/920486566599",
-      "products/954663045063"
+      "products/936467008455"
     ],
+    "preserveSourceDescription": true,
     "sourcePhotos": [
       {
-        "photoId": "920486566599",
-        "image": "products/920486566599",
-        "description": "111 Санвиталия,укорененные черенки в 200гр стаканчике 150 руб.",
-        "source": "https://ok.ru/profile/211714658759/album/965733811399/920486566599"
-      },
-      {
-        "photoId": "954663045063",
-        "image": "products/954663045063",
-        "description": "Санвиталия на солнце хорошо себя чувствует, но полив регулярный нужен. ",
-        "source": "https://ok.ru/profile/211714658759/album/965733811399/954663045063"
+        "photoId": "936467008455",
+        "image": "products/936467008455",
+        "description": "246  Крестовник Радиканс, 120р",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/936467008455"
       }
     ]
   },
   {
-    "id": "ok-920485739719",
-    "category": "other",
-    "name": "Брахикома Brasco Violet",
-    "sku": "118",
-    "price": 150,
+    "id": "ok-920485645511",
+    "category": "coleus",
+    "name": "Крестовник Роули",
+    "sku": "247",
+    "price": 100.0,
+    "size": "в 100гр стаканчике",
+    "image": "products/920485645511",
+    "description": "247 Крестовник Роули, укорененные черенки в 100гр стаканчике 100р.",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/920485645511",
+    "photoId": "920485645511",
+    "images": [
+      "products/920485645511"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "920485645511",
+        "image": "products/920485645511",
+        "description": "247 Крестовник Роули, укорененные черенки в 100гр стаканчике 100р.",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/920485645511"
+      }
+    ]
+  },
+  {
+    "id": "ok-936565094599",
+    "category": "coleus",
+    "name": "Крестовник Геррейна",
+    "sku": "248",
+    "price": 150.0,
+    "size": "Укоренённый черенок",
+    "image": "products/936565094599",
+    "description": "248 Крестовник Геррейна, укорененные черенки 150р",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/936565094599",
+    "photoId": "936565094599",
+    "images": [
+      "products/936565094599"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "936565094599",
+        "image": "products/936565094599",
+        "description": "248 Крестовник Геррейна, укорененные черенки 150р",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/936565094599"
+      }
+    ]
+  },
+  {
+    "id": "ok-954390984647",
+    "category": "coleus",
+    "name": "Плектрантус ампельный южный",
+    "sku": "249",
+    "price": null,
+    "size": "",
+    "image": "products/954390984647",
+    "description": "249 Плектрантус ампельный южный",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/954390984647",
+    "photoId": "954390984647",
+    "images": [
+      "products/954390984647"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "954390984647",
+        "image": "products/954390984647",
+        "description": "249 Плектрантус ампельный южный",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/954390984647"
+      }
+    ]
+  },
+  {
+    "id": "ok-936564858311",
+    "category": "coleus",
+    "name": "Плектрантус fruticosus Nikki",
+    "sku": "250",
+    "price": 150.0,
+    "size": "Укоренённый черенок",
+    "image": "products/936564858311",
+    "description": "250 Плектрантус fruticosus Nikki ,. Укорененные черенки 150р",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/936564858311",
+    "photoId": "936564858311",
+    "images": [
+      "products/936564858311"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "936564858311",
+        "image": "products/936564858311",
+        "description": "250 Плектрантус fruticosus Nikki ,. Укорененные черенки 150р",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/936564858311"
+      }
+    ]
+  },
+  {
+    "id": "ok-936515411399",
+    "category": "coleus",
+    "name": "Плектрантус Golden Ruffles",
+    "sku": "251",
+    "price": 150.0,
+    "size": "Укоренённый черенок",
+    "image": "products/936515411399",
+    "description": "251  Плектрантус Golden Ruffles, укорененные черенки 150р",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/936515411399",
+    "photoId": "936515411399",
+    "images": [
+      "products/936515411399"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "936515411399",
+        "image": "products/936515411399",
+        "description": "251  Плектрантус Golden Ruffles, укорененные черенки 150р",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/936515411399"
+      }
+    ]
+  },
+  {
+    "id": "ok-936514874055",
+    "category": "coleus",
+    "name": "Плектрантус колеусовидный вариегатный",
+    "sku": "252",
+    "price": 150.0,
+    "size": "Укоренённый черенок",
+    "image": "products/936514874055",
+    "description": "252 Плектрантус колеусовидный вариегатный, укорененные черенки 150р",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/936514874055",
+    "photoId": "936514874055",
+    "images": [
+      "products/936514874055"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "936514874055",
+        "image": "products/936514874055",
+        "description": "252 Плектрантус колеусовидный вариегатный, укорененные черенки 150р",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/936514874055"
+      }
+    ]
+  },
+  {
+    "id": "ok-965757879495",
+    "category": "coleus",
+    "name": "Плектрантус Золото трои",
+    "sku": "253",
+    "price": null,
+    "size": "",
+    "image": "products/965757879495",
+    "description": "253 Плектрантус Золото трои",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/965757879495",
+    "photoId": "965757879495",
+    "images": [
+      "products/965757879495"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "965757879495",
+        "image": "products/965757879495",
+        "description": "253 Плектрантус Золото трои",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/965757879495"
+      }
+    ]
+  },
+  {
+    "id": "ok-966917319623",
+    "category": "coleus",
+    "name": "Плектрантус Маргинатус",
+    "sku": "254",
+    "price": null,
+    "size": "",
+    "image": "products/966917319623",
+    "description": "254 Плектрантус Маргинатус",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/966917319623",
+    "photoId": "966917319623",
+    "images": [
+      "products/966917319623"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "966917319623",
+        "image": "products/966917319623",
+        "description": "254 Плектрантус Маргинатус",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/966917319623"
+      }
+    ]
+  },
+  {
+    "id": "ok-966917388231",
+    "category": "coleus",
+    "name": "Плектрантус Эртендаля ( арбузный)",
+    "sku": "255",
+    "price": null,
+    "size": "",
+    "image": "products/966917388231",
+    "description": "255 Плектрантус Эртендаля ( арбузный)",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/966917388231",
+    "photoId": "966917388231",
+    "images": [
+      "products/966917388231"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "966917388231",
+        "image": "products/966917388231",
+        "description": "255 Плектрантус Эртендаля ( арбузный)",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/966917388231"
+      }
+    ]
+  },
+  {
+    "id": "ok-966917503175",
+    "category": "coleus",
+    "name": "Плектрантус Мона Лавандер, домашняя сирень",
+    "sku": "256",
+    "price": null,
+    "size": "",
+    "image": "products/966917503175",
+    "description": "256 Плектрантус Мона Лавандер, домашняя сирень.",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/966917503175",
+    "photoId": "966917503175",
+    "images": [
+      "products/966917503175"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "966917503175",
+        "image": "products/966917503175",
+        "description": "256 Плектрантус Мона Лавандер, домашняя сирень.",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/966917503175"
+      }
+    ]
+  },
+  {
+    "id": "ok-966917728199",
+    "category": "coleus",
+    "name": "Плектрантус Silver",
+    "sku": "257",
+    "price": null,
+    "size": "",
+    "image": "products/966917728199",
+    "description": "257 Плектрантус Silver",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/966917728199",
+    "photoId": "966917728199",
+    "images": [
+      "products/966917728199"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "966917728199",
+        "image": "products/966917728199",
+        "description": "257 Плектрантус Silver",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/966917728199"
+      }
+    ]
+  },
+  {
+    "id": "ok-936622327495",
+    "category": "coleus",
+    "name": "Седум букет еллоу",
+    "sku": "270",
+    "price": 100.0,
+    "size": "Укоренённый черенок",
+    "image": "products/936622327495",
+    "description": "270 Седум букет еллоу, укорененные черенки 100р",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/936622327495",
+    "photoId": "936622327495",
+    "images": [
+      "products/936622327495"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "936622327495",
+        "image": "products/936622327495",
+        "description": "270 Седум букет еллоу, укорененные черенки 100р",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/936622327495"
+      }
+    ]
+  },
+  {
+    "id": "ok-936469703111",
+    "category": "coleus",
+    "name": "вербейник монетчатый",
+    "sku": "271",
+    "price": 150.0,
+    "size": "Укоренённый черенок",
+    "image": "products/936469703111",
+    "description": "271 вербейник монетчатый, укорененные черенки 150р",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/936469703111",
+    "photoId": "936469703111",
+    "images": [
+      "products/936469703111"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "936469703111",
+        "image": "products/936469703111",
+        "description": "271 вербейник монетчатый, укорененные черенки 150р",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/936469703111"
+      }
+    ]
+  },
+  {
+    "id": "ok-954766126023",
+    "category": "coleus",
+    "name": "Вербейник Persian Chocolate",
+    "sku": "272",
+    "price": 150.0,
+    "size": "Укоренённый черенок",
+    "image": "products/954766126023",
+    "description": "272 Вербейник Persian Chocolate, укорененные черенки 150р",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/954766126023",
+    "photoId": "954766126023",
+    "images": [
+      "products/954766126023"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "954766126023",
+        "image": "products/954766126023",
+        "description": "272 Вербейник Persian Chocolate, укорененные черенки 150р",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/954766126023"
+      }
+    ]
+  },
+  {
+    "id": "ok-954765047239",
+    "category": "coleus",
+    "name": "Будра Depplet Light",
+    "sku": "273",
+    "price": null,
+    "size": "",
+    "image": "products/954765047239",
+    "description": "273  Будра Depplet Light",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/954765047239",
+    "photoId": "954765047239",
+    "images": [
+      "products/954765047239"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "954765047239",
+        "image": "products/954765047239",
+        "description": "273  Будра Depplet Light",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/954765047239"
+      }
+    ]
+  },
+  {
+    "id": "ok-923898581191",
+    "category": "coleus",
+    "name": "Будра вариегатная, в 200гр стаканчике",
+    "sku": "274",
+    "price": 120.0,
     "size": "в 200гр стаканчике",
-    "image": "products/920485739719",
-    "description": "118 Брахикома Brasco Violet,укорененные черенки в 200гр стаканчике 150р.",
-    "source": "https://ok.ru/profile/211714658759/album/965733811399/920485739719",
-    "photoId": "920485739719",
+    "image": "products/923898581191",
+    "description": "274 Будра вариегатная, в 200гр стаканчике 120р рублей",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/923898581191",
+    "photoId": "923898581191",
     "images": [
-      "products/920485739719"
+      "products/923898581191"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "923898581191",
+        "image": "products/923898581191",
+        "description": "274 Будра вариегатная, в 200гр стаканчике 120р рублей",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/923898581191"
+      }
     ]
   },
   {
-    "id": "ok-954662962375",
-    "category": "other",
-    "name": "Брахикома белая",
-    "sku": "118/1",
+    "id": "ok-936514488775",
+    "category": "coleus",
+    "name": "Агростис, ампельный бамбук",
+    "sku": "275",
+    "price": 120.0,
+    "size": "Укоренённый черенок",
+    "image": "products/936514488775",
+    "description": "275 Агростис, ампельный бамбук, укорененные черенки 120р",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/936514488775",
+    "photoId": "936514488775",
+    "images": [
+      "products/936514488775"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "936514488775",
+        "image": "products/936514488775",
+        "description": "275 Агростис, ампельный бамбук, укорененные черенки 120р",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/936514488775"
+      }
+    ]
+  },
+  {
+    "id": "ok-965759069639",
+    "category": "coleus",
+    "name": "Чабер Дугласа Индиан минт",
+    "sku": "279",
     "price": null,
     "size": "",
-    "image": "products/954662962375",
-    "description": "118/1 Брахикома белая",
-    "source": "https://ok.ru/profile/211714658759/album/965733811399/954662962375",
-    "photoId": "954662962375",
+    "image": "products/965759069639",
+    "description": "279  Чабер Дугласа Индиан минт",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/965759069639",
+    "photoId": "965759069639",
     "images": [
-      "products/954662962375"
+      "products/965759069639"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "965759069639",
+        "image": "products/965759069639",
+        "description": "279  Чабер Дугласа Индиан минт",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/965759069639"
+      }
     ]
   },
   {
-    "id": "ok-936571133127",
-    "category": "other",
-    "name": "Брахикома розовая",
-    "sku": "118/2",
-    "price": null,
-    "size": "",
-    "image": "products/936571133127",
-    "description": "118/2 Брахикома розовая",
-    "source": "https://ok.ru/profile/211714658759/album/965733811399/936571133127",
-    "photoId": "936571133127",
-    "images": [
-      "products/936571133127"
-    ]
-  },
-  {
-    "id": "ok-936622131143",
-    "category": "other",
-    "name": "Диасция ампельная",
-    "sku": "123/1",
-    "price": null,
-    "size": "",
-    "image": "products/936622131143",
-    "description": "123/1 Диасция ампельная",
-    "source": "https://ok.ru/profile/211714658759/album/965733811399/936622131143",
-    "photoId": "936622131143",
-    "images": [
-      "products/936622131143"
-    ]
-  },
-  {
-    "id": "ok-920738649799",
-    "category": "other",
-    "name": "Euphorbia hypericifolia Diamond Frost",
-    "sku": "143",
-    "price": 150,
-    "size": "в 200гр стаканчики",
-    "image": "products/920738649799",
-    "description": "143 Euphorbia hypericifolia Diamond Frost ( укорененный черенок в 200гр стаканчики 150р)",
-    "source": "https://ok.ru/profile/211714658759/album/965733811399/920738649799",
-    "photoId": "920738649799",
-    "images": [
-      "products/920738649799"
-    ]
-  },
-  {
-    "id": "ok-920752721607",
-    "category": "other",
-    "name": "Лофос компакт белый",
-    "sku": "144",
-    "price": 150,
+    "id": "ok-965808690119",
+    "category": "coleus",
+    "name": "Каллизия Бьянка",
+    "sku": "280",
+    "price": 100.0,
     "size": "в 200гр стаканчике",
-    "image": "products/920752721607",
-    "description": "144 Лофос компакт белый ( укорененные черенки в 200гр стаканчике -150 рублей)",
-    "source": "https://ok.ru/profile/211714658759/album/965733811399/920752721607",
-    "photoId": "920752721607",
+    "image": "products/965808690119",
+    "description": "280  Каллизия Бьянка ( укорененные черенки в 200гр стаканчике 100р)",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/965808690119",
+    "photoId": "965808690119",
     "images": [
-      "products/920752721607"
+      "products/965808690119"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "965808690119",
+        "image": "products/965808690119",
+        "description": "280  Каллизия Бьянка ( укорененные черенки в 200гр стаканчике 100р)",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/965808690119"
+      }
     ]
   },
   {
-    "id": "ok-954776177863",
-    "category": "other",
-    "name": "Лофос компакт пинк",
-    "sku": "145",
+    "id": "ok-966286646727",
+    "category": "coleus",
+    "name": "Альтернатера Purple Prince",
+    "sku": "281",
     "price": null,
     "size": "",
-    "image": "products/954776177863",
-    "description": "145 Лофос компакт пинк",
-    "source": "https://ok.ru/profile/211714658759/album/965733811399/954776177863",
-    "photoId": "954776177863",
+    "image": "products/966286646727",
+    "description": "281 Альтернатера Purple Prince",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/966286646727",
+    "photoId": "966286646727",
     "images": [
-      "products/954776177863"
+      "products/966286646727"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "966286646727",
+        "image": "products/966286646727",
+        "description": "281 Альтернатера Purple Prince",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/966286646727"
+      }
     ]
   },
   {
-    "id": "ok-923899820743",
-    "category": "other",
-    "name": "Биденс",
-    "sku": "149",
+    "id": "ok-966286874567",
+    "category": "coleus",
+    "name": "Альтернатера Беттцика",
+    "sku": "282",
     "price": null,
     "size": "",
-    "image": "products/923899820743",
-    "description": "149 Биденс",
-    "source": "https://ok.ru/profile/211714658759/album/965733811399/923899820743",
-    "photoId": "923899820743",
+    "image": "products/966286874567",
+    "description": "282  Альтернатера Беттцика",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/966286874567",
+    "photoId": "966286874567",
     "images": [
-      "products/923899820743"
+      "products/966286874567"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "966286874567",
+        "image": "products/966286874567",
+        "description": "282  Альтернатера Беттцика",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/966286874567"
+      }
     ]
   },
   {
-    "id": "ok-936621993159",
-    "category": "other",
-    "name": "Биденс",
-    "sku": "149/1",
+    "id": "ok-978726876359",
+    "category": "coleus",
+    "images": [
+      "products/978726876359"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "978726876359",
+        "image": "products/978726876359",
+        "description": "284 Гелехризум ампельный ",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/978726876359"
+      }
+    ],
+    "name": "Гелехризум ампельный",
+    "photoId": "978726876359",
+    "image": "products/978726876359",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/978726876359",
+    "description": "284 Гелехризум ампельный ",
+    "sku": "284",
     "price": null,
     "size": "",
-    "image": "products/936621993159",
-    "description": "149/1 Биденс",
-    "source": "https://ok.ru/profile/211714658759/album/965733811399/936621993159",
-    "photoId": "936621993159",
-    "images": [
-      "products/936621993159"
-    ]
+    "preserveSourceDescription": true
   },
   {
-    "id": "ok-939996355527",
-    "category": "other",
-    "name": "Биденс вегетативный, Frato Backet Lemon",
-    "sku": "149/2",
+    "id": "ok-978726932935",
+    "category": "coleus",
+    "images": [
+      "products/978726932935"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "978726932935",
+        "image": "products/978726932935",
+        "description": "285 Вербейник монетчатый Aurea",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/978726932935"
+      }
+    ],
+    "name": "Вербейник монетчатый Aurea",
+    "photoId": "978726932935",
+    "image": "products/978726932935",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/978726932935",
+    "description": "285 Вербейник монетчатый Aurea",
+    "sku": "285",
     "price": null,
     "size": "",
-    "image": "products/939996355527",
-    "description": "149/2 Биденс вегетативный, Frato Backet Lemon",
-    "source": "https://ok.ru/profile/211714658759/album/965733811399/939996355527",
-    "photoId": "939996355527",
+    "preserveSourceDescription": true
+  },
+  {
+    "id": "ok-978727006151",
+    "category": "coleus",
     "images": [
-      "products/939996355527"
-    ]
+      "products/978727006151"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "978727006151",
+        "image": "products/978727006151",
+        "description": "287 Дихондра серебристая ",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/978727006151"
+      }
+    ],
+    "name": "Дихондра серебристая",
+    "photoId": "978727006151",
+    "image": "products/978727006151",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/978727006151",
+    "description": "287 Дихондра серебристая ",
+    "sku": "287",
+    "price": null,
+    "size": "",
+    "preserveSourceDescription": true
   },
   {
     "id": "ok-940001973959",
@@ -9192,348 +10644,418 @@ window.FLOWER_PRODUCTS = [
     ]
   },
   {
-    "id": "ok-941863173831",
+    "id": "ok-920486566599",
     "category": "other",
-    "name": "Биденс Taka Tuka double yellow and red center",
-    "sku": "149/4",
-    "price": null,
-    "size": "",
-    "image": "products/941863173831",
-    "description": "149/4 Биденс Taka Tuka double yellow and red center",
-    "source": "https://ok.ru/profile/211714658759/album/965733811399/941863173831",
-    "photoId": "941863173831",
+    "name": "Санвиталия",
+    "sku": "200",
+    "price": 150.0,
+    "size": "в 200гр стаканчике",
+    "image": "products/920486566599",
+    "description": "200 Санвиталия,укорененные черенки в 200гр стаканчике 150 руб.",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/920486566599",
+    "photoId": "920486566599",
     "images": [
-      "products/941863173831"
-    ]
-  },
-  {
-    "id": "ok-955490577863",
-    "category": "other",
-    "name": "Биденс махровый жёлтый",
-    "sku": "149/5",
-    "price": null,
-    "size": "",
-    "image": "products/955490577863",
-    "description": "149/5 Биденс махровый жёлтый",
-    "source": "https://ok.ru/profile/211714658759/album/965733811399/955490577863",
-    "photoId": "955490577863",
-    "images": [
-      "products/955490577863"
-    ]
-  },
-  {
-    "id": "ok-974142659527",
-    "category": "other",
-    "name": "Биденс Crimson Corsar",
-    "sku": "149/6",
-    "price": null,
-    "size": "",
-    "image": "products/974142659527",
-    "description": "149/6 Биденс Crimson Corsar",
-    "source": "https://ok.ru/profile/211714658759/album/965733811399/974142659527",
-    "photoId": "974142659527",
-    "images": [
-      "products/974142659527"
-    ]
+      "products/920486566599",
+      "products/954663045063"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "920486566599",
+        "image": "products/920486566599",
+        "description": "200 Санвиталия,укорененные черенки в 200гр стаканчике 150 руб.",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/920486566599"
+      },
+      {
+        "photoId": "954663045063",
+        "image": "products/954663045063",
+        "description": "Санвиталия на солнце хорошо себя чувствует, но полив регулярный нужен. ",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/954663045063"
+      }
+    ],
+    "preserveSourceDescription": true
   },
   {
     "id": "ok-936622083015",
     "category": "other",
     "name": "Бакопа Гуливер белая",
-    "sku": "191/1",
-    "price": 100,
+    "sku": "204",
+    "price": 100.0,
     "size": "Укоренённый черенок",
     "image": "products/936622083015",
-    "description": "191/1 Бакопа Гуливер белая, укорененные черенки 100р",
+    "description": "204 Бакопа Гуливер белая, укорененные черенки 100р",
     "source": "https://ok.ru/profile/211714658759/album/965733811399/936622083015",
     "photoId": "936622083015",
     "images": [
       "products/936622083015"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "936622083015",
+        "image": "products/936622083015",
+        "description": "204 Бакопа Гуливер белая, укорененные черенки 100р",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/936622083015"
+      }
     ]
   },
   {
     "id": "ok-966474326983",
     "category": "other",
     "name": "Бакопа Гулливер Компакт Роз",
-    "sku": "191/2",
+    "sku": "205",
     "price": null,
     "size": "",
     "image": "products/966474326983",
-    "description": "191/2 Бакопа Гулливер Компакт Роз",
+    "description": "205 Бакопа Гулливер Компакт Роз",
     "source": "https://ok.ru/profile/211714658759/album/965733811399/966474326983",
     "photoId": "966474326983",
     "images": [
       "products/966474326983"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "966474326983",
+        "image": "products/966474326983",
+        "description": "205 Бакопа Гулливер Компакт Роз",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/966474326983"
+      }
     ]
   },
   {
     "id": "ok-966474458055",
     "category": "other",
     "name": "Бакопа Гулливер компакт Blush",
-    "sku": "191/3",
+    "sku": "206",
     "price": null,
     "size": "",
     "image": "products/966474458055",
-    "description": "191/3 Бакопа Гулливер компакт Blush",
+    "description": "206 Бакопа Гулливер компакт Blush",
     "source": "https://ok.ru/profile/211714658759/album/965733811399/966474458055",
     "photoId": "966474458055",
     "images": [
       "products/966474458055"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "966474458055",
+        "image": "products/966474458055",
+        "description": "206 Бакопа Гулливер компакт Blush",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/966474458055"
+      }
     ]
   },
   {
     "id": "ok-966474519495",
     "category": "other",
     "name": "Бакопа Гулливер блю",
-    "sku": "191/4",
+    "sku": "207",
     "price": null,
     "size": "",
     "image": "products/966474519495",
-    "description": "191/4 Бакопа Гулливер блю",
+    "description": "207 Бакопа Гулливер блю",
     "source": "https://ok.ru/profile/211714658759/album/965733811399/966474519495",
     "photoId": "966474519495",
     "images": [
       "products/966474519495"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "966474519495",
+        "image": "products/966474519495",
+        "description": "207 Бакопа Гулливер блю",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/966474519495"
+      }
     ]
   },
   {
     "id": "ok-966474615239",
     "category": "other",
     "name": "Бакопа Baristo Double Pink",
-    "sku": "191/5",
+    "sku": "208",
     "price": null,
     "size": "",
     "image": "products/966474615239",
-    "description": "191/5 Бакопа Baristo Double Pink",
+    "description": "208 Бакопа Baristo Double Pink",
     "source": "https://ok.ru/profile/211714658759/album/965733811399/966474615239",
     "photoId": "966474615239",
     "images": [
       "products/966474615239"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "966474615239",
+        "image": "products/966474615239",
+        "description": "208 Бакопа Baristo Double Pink",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/966474615239"
+      }
     ]
   },
   {
     "id": "ok-966474685895",
     "category": "other",
     "name": "Бакопа Baristo Double Lavander",
-    "sku": "191/6",
+    "sku": "209",
     "price": null,
     "size": "",
     "image": "products/966474685895",
-    "description": "191/6 Бакопа Baristo Double Lavander",
+    "description": "209 Бакопа Baristo Double Lavander",
     "source": "https://ok.ru/profile/211714658759/album/965733811399/966474685895",
     "photoId": "966474685895",
     "images": [
       "products/966474685895"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "966474685895",
+        "image": "products/966474685895",
+        "description": "209 Бакопа Baristo Double Lavander",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/966474685895"
+      }
     ]
   },
   {
     "id": "ok-966474740679",
     "category": "other",
     "name": "Бакопа вариегатная",
-    "sku": "191/7",
+    "sku": "210",
     "price": null,
     "size": "",
     "image": "products/966474740679",
-    "description": "191/7 Бакопа вариегатная",
+    "description": "210  Бакопа вариегатная",
     "source": "https://ok.ru/profile/211714658759/album/965733811399/966474740679",
     "photoId": "966474740679",
     "images": [
       "products/966474740679"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "966474740679",
+        "image": "products/966474740679",
+        "description": "210  Бакопа вариегатная",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/966474740679"
+      }
     ]
   },
   {
     "id": "ok-973743329223",
     "category": "other",
     "name": "Бакопа гулливер Dymanic White",
-    "sku": "191/8",
+    "sku": "211",
     "price": null,
     "size": "",
     "image": "products/973743329223",
-    "description": "191/8 Бакопа гулливер Dymanic White",
+    "description": "211  Бакопа гулливер Dymanic White",
     "source": "https://ok.ru/profile/211714658759/album/965733811399/973743329223",
     "photoId": "973743329223",
     "images": [
       "products/973743329223"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "973743329223",
+        "image": "products/973743329223",
+        "description": "211  Бакопа гулливер Dymanic White",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/973743329223"
+      }
     ]
   },
   {
     "id": "ok-973743448775",
     "category": "other",
     "name": "Scopia double snowbel",
-    "sku": "191/9",
+    "sku": "212",
     "price": null,
     "size": "",
     "image": "products/973743448775",
-    "description": "191/9 Scopia double snowbel",
+    "description": "212  Бакопа Scopia double snowbel",
     "source": "https://ok.ru/profile/211714658759/album/965733811399/973743448775",
     "photoId": "973743448775",
     "images": [
       "products/973743448775"
-    ]
-  },
-  {
-    "id": "ok-939097349063",
-    "category": "other",
-    "name": "Лобелия вегетативная, белая",
-    "sku": "200",
-    "price": null,
-    "size": "",
-    "image": "products/939097349063",
-    "description": "200 Лобелия вегетативная, белая.",
-    "source": "https://ok.ru/profile/211714658759/album/965733811399/939097349063",
-    "photoId": "939097349063",
-    "images": [
-      "products/939097349063"
-    ]
-  },
-  {
-    "id": "ok-974142718663",
-    "category": "other",
-    "name": "Лобелия Blue Delft",
-    "sku": "201",
-    "price": null,
-    "size": "",
-    "image": "products/974142718663",
-    "description": "201 Лобелия Blue Delft",
-    "source": "https://ok.ru/profile/211714658759/album/965733811399/974142718663",
-    "photoId": "974142718663",
-    "images": [
-      "products/974142718663"
-    ]
-  },
-  {
-    "id": "ok-955787006919",
-    "category": "other",
-    "name": "Вегетативная лобелия Star Deep Blue Star",
-    "sku": "202",
-    "price": null,
-    "size": "",
-    "image": "products/955787006919",
-    "description": "202 Вегетативная лобелия Star Deep Blue Star",
-    "source": "https://ok.ru/profile/211714658759/album/965733811399/955787006919",
-    "photoId": "955787006919",
-    "images": [
-      "products/955787006919"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "973743448775",
+        "image": "products/973743448775",
+        "description": "212  Бакопа Scopia double snowbel",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/973743448775"
+      }
     ]
   },
   {
     "id": "ok-973742658503",
     "category": "other",
     "name": "Лобелия Firefly Pink",
-    "sku": "203",
+    "sku": "213",
     "price": null,
     "size": "",
     "image": "products/973742658503",
-    "description": "203 Лобелия Firefly Pink ( новинка 2026 г)",
+    "description": "213  Лобелия Firefly Pink ( новинка 2026 г)",
     "source": "https://ok.ru/profile/211714658759/album/965733811399/973742658503",
     "photoId": "973742658503",
     "images": [
       "products/973742658503"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "973742658503",
+        "image": "products/973742658503",
+        "description": "213  Лобелия Firefly Pink ( новинка 2026 г)",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/973742658503"
+      }
     ]
   },
   {
-    "id": "ok-965808397767",
+    "id": "ok-955787006919",
     "category": "other",
-    "name": "Сцевола Indigo touch",
-    "sku": "213/1",
-    "price": null,
-    "size": "",
-    "image": "products/965808397767",
-    "description": "213/1 Сцевола Indigo touch",
-    "source": "https://ok.ru/profile/211714658759/album/965733811399/965808397767",
-    "photoId": "965808397767",
-    "images": [
-      "products/965808397767"
-    ]
-  },
-  {
-    "id": "ok-965808497607",
-    "category": "other",
-    "name": "Сцевола White touch",
-    "sku": "213/2",
-    "price": null,
-    "size": "",
-    "image": "products/965808497607",
-    "description": "213/2 Сцевола White touch",
-    "source": "https://ok.ru/profile/211714658759/album/965733811399/965808497607",
-    "photoId": "965808497607",
-    "images": [
-      "products/965808497607"
-    ]
-  },
-  {
-    "id": "ok-973745149127",
-    "category": "other",
-    "name": "Сцевола Blessing bicolor Lavander",
-    "sku": "213/3",
-    "price": null,
-    "size": "",
-    "image": "products/973745149127",
-    "description": "213/3 Сцевола Blessing bicolor Lavander",
-    "source": "https://ok.ru/profile/211714658759/album/965733811399/973745149127",
-    "photoId": "973745149127",
-    "images": [
-      "products/973745149127"
-    ]
-  },
-  {
-    "id": "ok-936622099143",
-    "category": "other",
-    "name": "Сцевола Scala pink",
+    "name": "Вегетативная лобелия Star Deep Blue Star",
     "sku": "214",
-    "price": 150,
-    "size": "Укоренённый черенок",
-    "image": "products/936622099143",
-    "description": "214 Сцевола Scala pink. Укорененные черенки 150р",
-    "source": "https://ok.ru/profile/211714658759/album/965733811399/936622099143",
-    "photoId": "936622099143",
+    "price": null,
+    "size": "",
+    "image": "products/955787006919",
+    "description": "214  Вегетативная лобелия Star Deep Blue Star",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/955787006919",
+    "photoId": "955787006919",
     "images": [
-      "products/936622099143"
+      "products/955787006919"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "955787006919",
+        "image": "products/955787006919",
+        "description": "214  Вегетативная лобелия Star Deep Blue Star",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/955787006919"
+      }
     ]
   },
   {
-    "id": "ok-954765238727",
+    "id": "ok-974142718663",
     "category": "other",
-    "name": "Центрадения каскад",
+    "name": "Лобелия Blue Delft",
     "sku": "215",
     "price": null,
     "size": "",
-    "image": "products/954765238727",
-    "description": "215 Центрадения каскад",
-    "source": "https://ok.ru/profile/211714658759/album/965733811399/954765238727",
-    "photoId": "954765238727",
+    "image": "products/974142718663",
+    "description": "215 Лобелия Blue Delft",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/974142718663",
+    "photoId": "974142718663",
     "images": [
-      "products/954765238727"
+      "products/974142718663"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "974142718663",
+        "image": "products/974142718663",
+        "description": "215 Лобелия Blue Delft",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/974142718663"
+      }
     ]
   },
   {
-    "id": "ok-954765291207",
+    "id": "ok-939097349063",
     "category": "other",
-    "name": "Агератум Aguilera Sky Blue",
+    "name": "Лобелия вегетативная, белая",
     "sku": "216",
     "price": null,
     "size": "",
-    "image": "products/954765291207",
-    "description": "216 Агератум Aguilera Sky Blue",
-    "source": "https://ok.ru/profile/211714658759/album/965733811399/954765291207",
-    "photoId": "954765291207",
+    "image": "products/939097349063",
+    "description": "216 Лобелия вегетативная, белая.",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/939097349063",
+    "photoId": "939097349063",
     "images": [
-      "products/954765291207"
+      "products/939097349063"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "939097349063",
+        "image": "products/939097349063",
+        "description": "216 Лобелия вегетативная, белая.",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/939097349063"
+      }
     ]
   },
   {
-    "id": "ok-956004940743",
+    "id": "ok-974142659527",
     "category": "other",
-    "name": "Джеймсбритения White-Fusion",
+    "name": "Биденс Crimson Corsar",
     "sku": "217",
     "price": null,
     "size": "",
-    "image": "products/956004940743",
-    "description": "217 Джеймсбритения White-Fusion",
-    "source": "https://ok.ru/profile/211714658759/album/965733811399/956004940743",
-    "photoId": "956004940743",
+    "image": "products/974142659527",
+    "description": "217 Биденс Crimson Corsar",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/974142659527",
+    "photoId": "974142659527",
     "images": [
-      "products/956004940743"
+      "products/974142659527"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "974142659527",
+        "image": "products/974142659527",
+        "description": "217 Биденс Crimson Corsar",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/974142659527"
+      }
+    ]
+  },
+  {
+    "id": "ok-955490577863",
+    "category": "other",
+    "name": "Биденс махровый жёлтый",
+    "sku": "218",
+    "price": null,
+    "size": "",
+    "image": "products/955490577863",
+    "description": "218 Биденс махровый жёлтый",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/955490577863",
+    "photoId": "955490577863",
+    "images": [
+      "products/955490577863"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "955490577863",
+        "image": "products/955490577863",
+        "description": "218 Биденс махровый жёлтый",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/955490577863"
+      }
+    ]
+  },
+  {
+    "id": "ok-941863173831",
+    "category": "other",
+    "name": "Биденс Taka Tuka double yellow and red center",
+    "sku": "219",
+    "price": null,
+    "size": "",
+    "image": "products/941863173831",
+    "description": "219  Биденс Taka Tuka double yellow and red center",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/941863173831",
+    "photoId": "941863173831",
+    "images": [
+      "products/941863173831"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "941863173831",
+        "image": "products/941863173831",
+        "description": "219  Биденс Taka Tuka double yellow and red center",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/941863173831"
+      }
     ]
   },
   {
@@ -9552,48 +11074,219 @@ window.FLOWER_PRODUCTS = [
     ]
   },
   {
-    "id": "ok-956005376199",
+    "id": "ok-939996355527",
     "category": "other",
-    "name": "Гелиотроп Marine",
+    "name": "Биденс вегетативный, Frato Backet Lemon",
     "sku": "220",
     "price": null,
     "size": "",
-    "image": "products/956005376199",
-    "description": "220 Гелиотроп Marine",
-    "source": "https://ok.ru/profile/211714658759/album/965733811399/956005376199",
-    "photoId": "956005376199",
+    "image": "products/939996355527",
+    "description": "220 Биденс вегетативный, Frato Backet Lemon",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/939996355527",
+    "photoId": "939996355527",
     "images": [
-      "products/956005376199"
+      "products/939996355527"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "939996355527",
+        "image": "products/939996355527",
+        "description": "220 Биденс вегетативный, Frato Backet Lemon",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/939996355527"
+      }
     ]
   },
   {
-    "id": "ok-965758975431",
+    "id": "ok-978701122247",
     "category": "other",
-    "name": "Гелиотроп белый",
-    "sku": "220/1",
+    "images": [
+      "products/978701122247"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "978701122247",
+        "image": "products/978701122247",
+        "description": "221Биденс Pretty Pink Princess ",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/978701122247"
+      }
+    ],
+    "name": "Биденс Pretty Pink Princess",
+    "photoId": "978701122247",
+    "image": "products/978701122247",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/978701122247",
+    "description": "221Биденс Pretty Pink Princess ",
+    "sku": "221",
     "price": null,
     "size": "",
-    "image": "products/965758975431",
-    "description": "220/1 Гелиотроп белый",
-    "source": "https://ok.ru/profile/211714658759/album/965733811399/965758975431",
-    "photoId": "965758975431",
+    "preserveSourceDescription": true
+  },
+  {
+    "id": "ok-978701101255",
+    "category": "other",
     "images": [
-      "products/965758975431"
+      "products/978701101255"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "978701101255",
+        "image": "products/978701101255",
+        "description": "222 Биденс белый ",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/978701101255"
+      }
+    ],
+    "name": "Биденс белый",
+    "photoId": "978701101255",
+    "image": "products/978701101255",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/978701101255",
+    "description": "222 Биденс белый ",
+    "sku": "222",
+    "price": null,
+    "size": "",
+    "preserveSourceDescription": true
+  },
+  {
+    "id": "ok-936621993159",
+    "category": "other",
+    "name": "Биденс",
+    "sku": "223",
+    "price": null,
+    "size": "",
+    "image": "products/936621993159",
+    "description": "223  Биденс",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/936621993159",
+    "photoId": "936621993159",
+    "images": [
+      "products/936621993159"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "936621993159",
+        "image": "products/936621993159",
+        "description": "223  Биденс",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/936621993159"
+      }
     ]
   },
   {
-    "id": "ok-973745199559",
+    "id": "ok-923899820743",
     "category": "other",
-    "name": "Гелиотроп Helios blue",
-    "sku": "220/2",
+    "name": "Биденс",
+    "sku": "224",
     "price": null,
     "size": "",
-    "image": "products/973745199559",
-    "description": "220/2 Гелиотроп Helios blue",
-    "source": "https://ok.ru/profile/211714658759/album/965733811399/973745199559",
-    "photoId": "973745199559",
+    "image": "products/923899820743",
+    "description": "224 Биденс",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/923899820743",
+    "photoId": "923899820743",
     "images": [
-      "products/973745199559"
+      "products/923899820743"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "923899820743",
+        "image": "products/923899820743",
+        "description": "224 Биденс",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/923899820743"
+      }
+    ]
+  },
+  {
+    "id": "ok-978726747591",
+    "category": "other",
+    "images": [
+      "products/978726747591"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "978726747591",
+        "image": "products/978726747591",
+        "description": "225 Биденс Ring of Fire",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/978726747591"
+      }
+    ],
+    "name": "Биденс Ring of Fire",
+    "photoId": "978726747591",
+    "image": "products/978726747591",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/978726747591",
+    "description": "225 Биденс Ring of Fire",
+    "sku": "225",
+    "price": null,
+    "size": "",
+    "preserveSourceDescription": true
+  },
+  {
+    "id": "ok-978726791879",
+    "category": "other",
+    "images": [
+      "products/978726791879"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "978726791879",
+        "image": "products/978726791879",
+        "description": "226  Биденс Bee Happy Double Orange ",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/978726791879"
+      }
+    ],
+    "name": "Биденс Bee Happy Double Orange",
+    "photoId": "978726791879",
+    "image": "products/978726791879",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/978726791879",
+    "description": "226  Биденс Bee Happy Double Orange ",
+    "sku": "226",
+    "price": null,
+    "size": "",
+    "preserveSourceDescription": true
+  },
+  {
+    "id": "ok-936571133127",
+    "category": "other",
+    "name": "Брахикома розовая",
+    "sku": "227",
+    "price": null,
+    "size": "",
+    "image": "products/936571133127",
+    "description": "227  Брахикома розовая",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/936571133127",
+    "photoId": "936571133127",
+    "images": [
+      "products/936571133127"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "936571133127",
+        "image": "products/936571133127",
+        "description": "227  Брахикома розовая",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/936571133127"
+      }
+    ]
+  },
+  {
+    "id": "ok-954662962375",
+    "category": "other",
+    "name": "Брахикома белая",
+    "sku": "228",
+    "price": null,
+    "size": "",
+    "image": "products/954662962375",
+    "description": "228  Брахикома белая",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/954662962375",
+    "photoId": "954662962375",
+    "images": [
+      "products/954662962375"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "954662962375",
+        "image": "products/954662962375",
+        "description": "228  Брахикома белая",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/954662962375"
+      }
     ]
   },
   {
@@ -9612,33 +11305,531 @@ window.FLOWER_PRODUCTS = [
     ]
   },
   {
+    "id": "ok-920485739719",
+    "category": "other",
+    "name": "Брахикома Brasco Violet",
+    "sku": "229",
+    "price": 150.0,
+    "size": "в 200гр стаканчике",
+    "image": "products/920485739719",
+    "description": "229  Брахикома Brasco Violet,укорененные черенки в 200гр стаканчике 150р.",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/920485739719",
+    "photoId": "920485739719",
+    "images": [
+      "products/920485739719"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "920485739719",
+        "image": "products/920485739719",
+        "description": "229  Брахикома Brasco Violet,укорененные черенки в 200гр стаканчике 150р.",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/920485739719"
+      }
+    ]
+  },
+  {
+    "id": "ok-920738649799",
+    "category": "other",
+    "name": "Euphorbia hypericifolia Diamond Frost",
+    "sku": "237",
+    "price": 150.0,
+    "size": "в 200гр стаканчики",
+    "image": "products/920738649799",
+    "description": "237 Euphorbia hypericifolia Diamond Frost ( укорененный черенок в 200гр стаканчики 150р)",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/920738649799",
+    "photoId": "920738649799",
+    "images": [
+      "products/920738649799"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "920738649799",
+        "image": "products/920738649799",
+        "description": "237 Euphorbia hypericifolia Diamond Frost ( укорененный черенок в 200гр стаканчики 150р)",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/920738649799"
+      }
+    ]
+  },
+  {
+    "id": "ok-978701087431",
+    "category": "other",
+    "images": [
+      "products/978701087431"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "978701087431",
+        "image": "products/978701087431",
+        "description": "238 Диасция Plum Apricot",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/978701087431"
+      }
+    ],
+    "name": "Диасция Plum Apricot",
+    "photoId": "978701087431",
+    "image": "products/978701087431",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/978701087431",
+    "description": "238 Диасция Plum Apricot",
+    "sku": "238",
+    "price": null,
+    "size": "",
+    "preserveSourceDescription": true
+  },
+  {
+    "id": "ok-936622131143",
+    "category": "other",
+    "name": "Диасция ампельная",
+    "sku": "239",
+    "price": null,
+    "size": "",
+    "image": "products/936622131143",
+    "description": "239  Диасция ампельная",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/936622131143",
+    "photoId": "936622131143",
+    "images": [
+      "products/936622131143"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "936622131143",
+        "image": "products/936622131143",
+        "description": "239  Диасция ампельная",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/936622131143"
+      }
+    ]
+  },
+  {
+    "id": "ok-978701048519",
+    "category": "other",
+    "images": [
+      "products/978701048519"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "978701048519",
+        "image": "products/978701048519",
+        "description": "240 Диасция Breeze Plus Orange ",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/978701048519"
+      }
+    ],
+    "name": "Диасция Breeze Plus Orange",
+    "photoId": "978701048519",
+    "image": "products/978701048519",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/978701048519",
+    "description": "240 Диасция Breeze Plus Orange ",
+    "sku": "240",
+    "price": null,
+    "size": "",
+    "preserveSourceDescription": true
+  },
+  {
+    "id": "ok-973394929351",
+    "category": "other",
+    "name": "Диасция Divara White",
+    "sku": "241",
+    "price": null,
+    "size": "",
+    "image": "products/973394929351",
+    "description": "241 Диасция Divara White",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/973394929351",
+    "photoId": "973394929351",
+    "images": [
+      "products/973394929351"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "973394929351",
+        "image": "products/973394929351",
+        "description": "241 Диасция Divara White",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/973394929351"
+      }
+    ]
+  },
+  {
+    "id": "ok-973394959303",
+    "category": "other",
+    "name": "Диасция Divara Deep red",
+    "sku": "242",
+    "price": null,
+    "size": "",
+    "image": "products/973394959303",
+    "description": "242 Диасция Divara Deep red",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/973394959303",
+    "photoId": "973394959303",
+    "images": [
+      "products/973394959303"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "973394959303",
+        "image": "products/973394959303",
+        "description": "242 Диасция Divara Deep red",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/973394959303"
+      }
+    ]
+  },
+  {
+    "id": "ok-973394880967",
+    "category": "other",
+    "name": "Диасция Тринити сансет",
+    "sku": "243",
+    "price": null,
+    "size": "",
+    "image": "products/973394880967",
+    "description": "243 Диасция Тринити сансет",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/973394880967",
+    "photoId": "973394880967",
+    "images": [
+      "products/973394880967"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "973394880967",
+        "image": "products/973394880967",
+        "description": "243 Диасция Тринити сансет",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/973394880967"
+      }
+    ]
+  },
+  {
+    "id": "ok-956005376199",
+    "category": "other",
+    "name": "Гелиотроп Marine",
+    "sku": "258",
+    "price": null,
+    "size": "",
+    "image": "products/956005376199",
+    "description": "258 Гелиотроп Marine",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/956005376199",
+    "photoId": "956005376199",
+    "images": [
+      "products/956005376199"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "956005376199",
+        "image": "products/956005376199",
+        "description": "258 Гелиотроп Marine",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/956005376199"
+      }
+    ]
+  },
+  {
+    "id": "ok-965758975431",
+    "category": "other",
+    "name": "Гелиотроп белый",
+    "sku": "259",
+    "price": null,
+    "size": "",
+    "image": "products/965758975431",
+    "description": "259 Гелиотроп белый",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/965758975431",
+    "photoId": "965758975431",
+    "images": [
+      "products/965758975431"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "965758975431",
+        "image": "products/965758975431",
+        "description": "259 Гелиотроп белый",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/965758975431"
+      }
+    ]
+  },
+  {
+    "id": "ok-973745199559",
+    "category": "other",
+    "name": "Гелиотроп Helios blue",
+    "sku": "260",
+    "price": null,
+    "size": "",
+    "image": "products/973745199559",
+    "description": "260  Гелиотроп Helios blue",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/973745199559",
+    "photoId": "973745199559",
+    "images": [
+      "products/973745199559"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "973745199559",
+        "image": "products/973745199559",
+        "description": "260  Гелиотроп Helios blue",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/973745199559"
+      }
+    ]
+  },
+  {
     "id": "ok-965809002951",
     "category": "other",
     "name": "Джеймсбритения Stardom Pink",
-    "sku": "229",
+    "sku": "261",
     "price": null,
     "size": "",
     "image": "products/965809002951",
-    "description": "229 Джеймсбритения Stardom Pink",
+    "description": "261 Джеймсбритения Stardom Pink",
     "source": "https://ok.ru/profile/211714658759/album/965733811399/965809002951",
     "photoId": "965809002951",
     "images": [
       "products/965809002951"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "965809002951",
+        "image": "products/965809002951",
+        "description": "261 Джеймсбритения Stardom Pink",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/965809002951"
+      }
     ]
   },
   {
-    "id": "ok-966474196423",
+    "id": "ok-956004940743",
     "category": "other",
-    "name": "Мекардония",
-    "sku": "241",
+    "name": "Джеймсбритения White-Fusion",
+    "sku": "262",
     "price": null,
     "size": "",
-    "image": "products/966474196423",
-    "description": "241 Мекардония",
-    "source": "https://ok.ru/profile/211714658759/album/965733811399/966474196423",
-    "photoId": "966474196423",
+    "image": "products/956004940743",
+    "description": "262 Джеймсбритения White-Fusion",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/956004940743",
+    "photoId": "956004940743",
     "images": [
-      "products/966474196423"
+      "products/956004940743"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "956004940743",
+        "image": "products/956004940743",
+        "description": "262 Джеймсбритения White-Fusion",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/956004940743"
+      }
+    ]
+  },
+  {
+    "id": "ok-978700592583",
+    "category": "other",
+    "images": [
+      "products/978700592583"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "978700592583",
+        "image": "products/978700592583",
+        "description": "263 Агератум Ariella blue ",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/978700592583"
+      }
+    ],
+    "name": "Агератум Ariella blue",
+    "photoId": "978700592583",
+    "image": "products/978700592583",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/978700592583",
+    "description": "263 Агератум Ariella blue ",
+    "sku": "263",
+    "price": null,
+    "size": "",
+    "preserveSourceDescription": true
+  },
+  {
+    "id": "ok-978700611271",
+    "category": "other",
+    "images": [
+      "products/978700611271"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "978700611271",
+        "image": "products/978700611271",
+        "description": "264 Агератум Ariella Violet ",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/978700611271"
+      }
+    ],
+    "name": "Агератум Ariella Violet",
+    "photoId": "978700611271",
+    "image": "products/978700611271",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/978700611271",
+    "description": "264 Агератум Ariella Violet ",
+    "sku": "264",
+    "price": null,
+    "size": "",
+    "preserveSourceDescription": true
+  },
+  {
+    "id": "ok-954765291207",
+    "category": "other",
+    "name": "Агератум Aguilera Sky Blue",
+    "sku": "265",
+    "price": null,
+    "size": "",
+    "image": "products/954765291207",
+    "description": "265  Агератум Aguilera Sky  Blue",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/954765291207",
+    "photoId": "954765291207",
+    "images": [
+      "products/954765291207"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "954765291207",
+        "image": "products/954765291207",
+        "description": "265  Агератум Aguilera Sky  Blue",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/954765291207"
+      }
+    ]
+  },
+  {
+    "id": "ok-936622099143",
+    "category": "other",
+    "name": "Сцевола Scala pink",
+    "sku": "266",
+    "price": 150.0,
+    "size": "Укоренённый черенок",
+    "image": "products/936622099143",
+    "description": "266  Сцевола Scala pink. Укорененные черенки 150р",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/936622099143",
+    "photoId": "936622099143",
+    "images": [
+      "products/936622099143"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "936622099143",
+        "image": "products/936622099143",
+        "description": "266  Сцевола Scala pink. Укорененные черенки 150р",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/936622099143"
+      }
+    ]
+  },
+  {
+    "id": "ok-954765238727",
+    "category": "other",
+    "name": "Центрадения каскад",
+    "sku": "266",
+    "price": null,
+    "size": "",
+    "image": "products/954765238727",
+    "description": "266  Центрадения  каскад",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/954765238727",
+    "photoId": "954765238727",
+    "images": [
+      "products/954765238727"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "954765238727",
+        "image": "products/954765238727",
+        "description": "266  Центрадения  каскад",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/954765238727"
+      }
+    ]
+  },
+  {
+    "id": "ok-965808397767",
+    "category": "other",
+    "name": "Сцевола Indigo touch",
+    "sku": "267",
+    "price": null,
+    "size": "",
+    "image": "products/965808397767",
+    "description": "267  Сцевола Indigo touch",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/965808397767",
+    "photoId": "965808397767",
+    "images": [
+      "products/965808397767"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "965808397767",
+        "image": "products/965808397767",
+        "description": "267  Сцевола Indigo touch",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/965808397767"
+      }
+    ]
+  },
+  {
+    "id": "ok-965808497607",
+    "category": "other",
+    "name": "Сцевола White touch",
+    "sku": "268",
+    "price": null,
+    "size": "",
+    "image": "products/965808497607",
+    "description": "268  Сцевола White touch",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/965808497607",
+    "photoId": "965808497607",
+    "images": [
+      "products/965808497607"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "965808497607",
+        "image": "products/965808497607",
+        "description": "268  Сцевола White touch",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/965808497607"
+      }
+    ]
+  },
+  {
+    "id": "ok-973745149127",
+    "category": "other",
+    "name": "Сцевола Blessing bicolor Lavander",
+    "sku": "269",
+    "price": null,
+    "size": "",
+    "image": "products/973745149127",
+    "description": "269 Сцевола Blessing bicolor Lavander",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/973745149127",
+    "photoId": "973745149127",
+    "images": [
+      "products/973745149127"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "973745149127",
+        "image": "products/973745149127",
+        "description": "269 Сцевола Blessing bicolor Lavander",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/973745149127"
+      }
+    ]
+  },
+  {
+    "id": "ok-920752721607",
+    "category": "other",
+    "name": "Лофос компакт белый",
+    "sku": "276",
+    "price": 150.0,
+    "size": "в 200гр стаканчике",
+    "image": "products/920752721607",
+    "description": "276 Лофос компакт белый ( укорененные черенки в 200гр стаканчике -150 рублей)",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/920752721607",
+    "photoId": "920752721607",
+    "images": [
+      "products/920752721607"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "920752721607",
+        "image": "products/920752721607",
+        "description": "276 Лофос компакт белый ( укорененные черенки в 200гр стаканчике -150 рублей)",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/920752721607"
+      }
     ]
   },
   {
@@ -9646,10 +11837,10 @@ window.FLOWER_PRODUCTS = [
     "category": "other",
     "name": "Лофос Wine-Red",
     "sku": "277",
-    "price": 150,
+    "price": 150.0,
     "size": "Укоренённый черенок",
     "image": "products/936515156679",
-    "description": "277 Лофос Wine-Red, новинка 2022г, укорененные черенки 150 р ",
+    "description": "277 Лофос Wine-Red, новинка 2022г, укорененные черенки 150 р",
     "source": "https://ok.ru/profile/211714658759/album/965733811399/936515156679",
     "photoId": "936515156679",
     "images": [
@@ -9660,30 +11851,160 @@ window.FLOWER_PRODUCTS = [
       {
         "photoId": "936515156679",
         "image": "products/936515156679",
-        "description": "277 Лофос Wine-Red, новинка 2022г, укорененные черенки 150 р ",
+        "description": "277 Лофос Wine-Red, новинка 2022г, укорененные черенки 150 р",
         "source": "https://ok.ru/profile/211714658759/album/965733811399/936515156679"
       },
       {
         "photoId": "936595850183",
         "image": "products/936595850183",
-        "description": "277 Лофос, новинка 2022г, листья и цветы крупнее. ",
+        "description": "277 Лофос, новинка 2022г, листья и цветы крупнее.",
         "source": "https://ok.ru/profile/211714658759/album/965733811399/936595850183"
       }
+    ],
+    "preserveSourceDescription": true
+  },
+  {
+    "id": "ok-954776177863",
+    "category": "other",
+    "name": "Лофос компакт пинк",
+    "sku": "278",
+    "price": null,
+    "size": "",
+    "image": "products/954776177863",
+    "description": "278  Лофос компакт пинк",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/954776177863",
+    "photoId": "954776177863",
+    "images": [
+      "products/954776177863"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "954776177863",
+        "image": "products/954776177863",
+        "description": "278  Лофос компакт пинк",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/954776177863"
+      }
     ]
+  },
+  {
+    "id": "ok-966474196423",
+    "category": "other",
+    "name": "Мекардония",
+    "sku": "283",
+    "price": null,
+    "size": "",
+    "image": "products/966474196423",
+    "description": "283 Мекардония",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/966474196423",
+    "photoId": "966474196423",
+    "images": [
+      "products/966474196423"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "966474196423",
+        "image": "products/966474196423",
+        "description": "283 Мекардония",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/966474196423"
+      }
+    ]
+  },
+  {
+    "id": "ok-978713384391",
+    "category": "other",
+    "images": [
+      "products/978713384391"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "978713384391",
+        "image": "products/978713384391",
+        "description": "284  Диасция синяя ",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/978713384391"
+      }
+    ],
+    "name": "Диасция синяя",
+    "photoId": "978713384391",
+    "image": "products/978713384391",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/978713384391",
+    "description": "284  Диасция синяя ",
+    "sku": "284",
+    "price": null,
+    "size": "",
+    "preserveSourceDescription": true
+  },
+  {
+    "id": "ok-978726961607",
+    "category": "other",
+    "images": [
+      "products/978726961607"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "978726961607",
+        "image": "products/978726961607",
+        "description": "286 Тунбергия ",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/978726961607"
+      }
+    ],
+    "name": "Тунбергия",
+    "photoId": "978726961607",
+    "image": "products/978726961607",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/978726961607",
+    "description": "286 Тунбергия ",
+    "sku": "286",
+    "price": null,
+    "size": "",
+    "preserveSourceDescription": true
+  },
+  {
+    "id": "ok-978727081159",
+    "category": "other",
+    "images": [
+      "products/978727081159"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "978727081159",
+        "image": "products/978727081159",
+        "description": "288 Гвоздика ампельная Divine Neon Purple ",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/978727081159"
+      }
+    ],
+    "name": "Гвоздика ампельная Divine Neon Purple",
+    "photoId": "978727081159",
+    "image": "products/978727081159",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/978727081159",
+    "description": "288 Гвоздика ампельная Divine Neon Purple ",
+    "sku": "288",
+    "price": null,
+    "size": "",
+    "preserveSourceDescription": true
   },
   {
     "id": "ok-973460838087",
     "category": "other",
     "name": "Дипладения красная, 200гр стаканчике",
     "sku": "300",
-    "price": 200,
+    "price": 250.0,
     "size": "200гр стаканчике",
     "image": "products/973460838087",
-    "description": "300 Дипладения красная, 200гр стаканчике 200 р.",
+    "description": "300 Дипладения красная, 200гр стаканчике 250 р.",
     "source": "https://ok.ru/profile/211714658759/album/965733811399/973460838087",
     "photoId": "973460838087",
     "images": [
       "products/973460838087"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "973460838087",
+        "image": "products/973460838087",
+        "description": "300 Дипладения красная, 200гр стаканчике 250 р.",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/973460838087"
+      }
     ]
   },
   {
@@ -9691,14 +12012,23 @@ window.FLOWER_PRODUCTS = [
     "category": "other",
     "name": "Дипладения розовая, в 200гр стаканчике",
     "sku": "301",
-    "price": 200,
+    "price": 250.0,
     "size": "в 200гр стаканчике",
     "image": "products/973460856263",
-    "description": "301 Дипладения розовая, в 200гр стаканчике 200 рублей",
+    "description": "301 Дипладения розовая, в 200гр стаканчике 250 рублей",
     "source": "https://ok.ru/profile/211714658759/album/965733811399/973460856263",
     "photoId": "973460856263",
     "images": [
       "products/973460856263"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "973460856263",
+        "image": "products/973460856263",
+        "description": "301 Дипладения розовая, в 200гр стаканчике 250 рублей",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/973460856263"
+      }
     ]
   },
   {
@@ -9706,14 +12036,23 @@ window.FLOWER_PRODUCTS = [
     "category": "other",
     "name": "Дипладения белая, в 200гр стаканчике",
     "sku": "302",
-    "price": 200,
+    "price": 250.0,
     "size": "в 200гр стаканчике",
     "image": "products/973460867015",
-    "description": "302 Дипладения белая, в 200гр стаканчике 200 р.",
+    "description": "302 Дипладения белая, в 200гр стаканчике 250р",
     "source": "https://ok.ru/profile/211714658759/album/965733811399/973460867015",
     "photoId": "973460867015",
     "images": [
       "products/973460867015"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "973460867015",
+        "image": "products/973460867015",
+        "description": "302 Дипладения белая, в 200гр стаканчике 250р",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/973460867015"
+      }
     ]
   },
   {
@@ -9724,11 +12063,20 @@ window.FLOWER_PRODUCTS = [
     "price": null,
     "size": "",
     "image": "products/973748348103",
-    "description": "304 Гвоздика ампельная",
+    "description": "304 Гвоздика ампельная ",
     "source": "https://ok.ru/profile/211714658759/album/965733811399/973748348103",
     "photoId": "973748348103",
     "images": [
       "products/973748348103"
+    ],
+    "preserveSourceDescription": true,
+    "sourcePhotos": [
+      {
+        "photoId": "973748348103",
+        "image": "products/973748348103",
+        "description": "304 Гвоздика ампельная ",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/973748348103"
+      }
     ]
   },
   {
@@ -9826,51 +12174,6 @@ window.FLOWER_PRODUCTS = [
       }
     ],
     "preserveSourceDescription": true
-  },
-  {
-    "id": "ok-973394880967",
-    "category": "other",
-    "name": "Диасция Тринити сансет",
-    "sku": null,
-    "price": null,
-    "size": "",
-    "image": "products/973394880967",
-    "description": "Диасция Тринити сансет",
-    "source": "https://ok.ru/profile/211714658759/album/965733811399/973394880967",
-    "photoId": "973394880967",
-    "images": [
-      "products/973394880967"
-    ]
-  },
-  {
-    "id": "ok-973394959303",
-    "category": "other",
-    "name": "Диасция Divara Deep red",
-    "sku": null,
-    "price": null,
-    "size": "",
-    "image": "products/973394959303",
-    "description": "Диасция Divara Deep red",
-    "source": "https://ok.ru/profile/211714658759/album/965733811399/973394959303",
-    "photoId": "973394959303",
-    "images": [
-      "products/973394959303"
-    ]
-  },
-  {
-    "id": "ok-973394929351",
-    "category": "other",
-    "name": "Диасция Divara White",
-    "sku": null,
-    "price": null,
-    "size": "",
-    "image": "products/973394929351",
-    "description": "Диасция Divara White",
-    "source": "https://ok.ru/profile/211714658759/album/965733811399/973394929351",
-    "photoId": "973394929351",
-    "images": [
-      "products/973394929351"
-    ]
   },
   {
     "id": "ok-936595885767",
