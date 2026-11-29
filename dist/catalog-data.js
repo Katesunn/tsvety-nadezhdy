@@ -2707,7 +2707,22 @@ window.FLOWER_PRODUCTS = [
     "source": "https://ok.ru/profile/211714658759/album/965733811399/954664337863",
     "photoId": "954664337863",
     "images": [
-      "products/954664337863"
+      "products/954664337863",
+      "products/954663920583"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "954664337863",
+        "image": "products/954664337863",
+        "description": "26 Фанфара белая ( в начале лета)Одна из самых популярных серия среди крупноцветковой петунии. Яркие и привлекательные цветки диаметром 7-8 см. Высота 25-30 см. Растения полуампельное.",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/954664337863"
+      },
+      {
+        "photoId": "954663920583",
+        "image": "products/954663920583",
+        "description": "Фанфара белая ( в конце июля)",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/954663920583"
+      }
     ]
   },
   {
@@ -3744,6 +3759,30 @@ window.FLOWER_PRODUCTS = [
     "images": [
       "products/974144052423"
     ]
+  },
+  {
+    "id": "ok-936595348679",
+    "category": "petunia",
+    "name": "Микс — мини виста Hot pink, мини виста Pink Star",
+    "sku": null,
+    "price": null,
+    "size": "",
+    "image": "products/936595348679",
+    "description": " Микс - мини виста Hot pink, мини виста Pink Star в 20 литрах, в большем объёме ей было бы комфортнее. ",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/936595348679",
+    "photoId": "936595348679",
+    "images": [
+      "products/936595348679"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "936595348679",
+        "image": "products/936595348679",
+        "description": " Микс - мини виста Hot pink, мини виста Pink Star в 20 литрах, в большем объёме ей было бы комфортнее. ",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/936595348679"
+      }
+    ],
+    "preserveSourceDescription": true
   },
   {
     "id": "ok-952973142471",
@@ -5256,6 +5295,366 @@ window.FLOWER_PRODUCTS = [
         "source": "https://ok.ru/profile/211714658759/album/952972831943/973519318727"
       }
     ]
+  },
+  {
+    "id": "ok-978909717959",
+    "category": "osteospermum",
+    "name": "3D Orange",
+    "sku": "1",
+    "price": null,
+    "size": "",
+    "image": "products/978909717959",
+    "description": "1 3D Orange ",
+    "source": "https://ok.ru/profile/211714658759/album/939579002311/978909717959",
+    "photoId": "978909717959",
+    "images": [
+      "products/978909717959"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "978909717959",
+        "image": "products/978909717959",
+        "description": "1 3D Orange ",
+        "source": "https://ok.ru/profile/211714658759/album/939579002311/978909717959"
+      }
+    ],
+    "preserveSourceDescription": true
+  },
+  {
+    "id": "ok-978909712327",
+    "category": "osteospermum",
+    "name": "3D Yellow",
+    "sku": "2",
+    "price": null,
+    "size": "",
+    "image": "products/978909712327",
+    "description": "2  3D Yellow ",
+    "source": "https://ok.ru/profile/211714658759/album/939579002311/978909712327",
+    "photoId": "978909712327",
+    "images": [
+      "products/978909712327"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "978909712327",
+        "image": "products/978909712327",
+        "description": "2  3D Yellow ",
+        "source": "https://ok.ru/profile/211714658759/album/939579002311/978909712327"
+      }
+    ],
+    "preserveSourceDescription": true
+  },
+  {
+    "id": "ok-978909711303",
+    "category": "osteospermum",
+    "name": "Sunny Gaia",
+    "sku": "3",
+    "price": null,
+    "size": "",
+    "image": "products/978909711303",
+    "description": "3 Sunny Gaia",
+    "source": "https://ok.ru/profile/211714658759/album/939579002311/978909711303",
+    "photoId": "978909711303",
+    "images": [
+      "products/978909711303"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "978909711303",
+        "image": "products/978909711303",
+        "description": "3 Sunny Gaia",
+        "source": "https://ok.ru/profile/211714658759/album/939579002311/978909711303"
+      }
+    ],
+    "preserveSourceDescription": true
+  },
+  {
+    "id": "ok-978909618375",
+    "category": "osteospermum",
+    "name": "Margarita Purple Spoon",
+    "sku": "4",
+    "price": null,
+    "size": "",
+    "image": "products/978909618375",
+    "description": "4 Margarita Purple Spoon ",
+    "source": "https://ok.ru/profile/211714658759/album/939579002311/978909618375",
+    "photoId": "978909618375",
+    "images": [
+      "products/978909618375"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "978909618375",
+        "image": "products/978909618375",
+        "description": "4 Margarita Purple Spoon ",
+        "source": "https://ok.ru/profile/211714658759/album/939579002311/978909618375"
+      }
+    ],
+    "preserveSourceDescription": true
+  },
+  {
+    "id": "osteospermum-5",
+    "category": "osteospermum",
+    "name": "Sunny Felix",
+    "sku": "5",
+    "price": 140,
+    "size": "",
+    "image": "products/osteospermum-5",
+    "description": "Укорененные черенки вегетативного остеоспермума в 200гр стаканчике, 140 рублей",
+    "source": "https://ok.ru/profile/211714658759/album/939579002311",
+    "photoId": "attachment-5",
+    "images": [
+      "products/osteospermum-5"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "attachment-5",
+        "image": "products/osteospermum-5",
+        "description": "Укорененные черенки вегетативного остеоспермума в 200гр стаканчике, 140 рублей",
+        "source": "https://ok.ru/profile/211714658759/album/939579002311"
+      }
+    ],
+    "preserveSourceDescription": true
+  },
+  {
+    "id": "osteospermum-6",
+    "category": "osteospermum",
+    "name": "Summer Magic Yellow",
+    "sku": "6",
+    "price": null,
+    "size": "",
+    "image": "products/osteospermum-6",
+    "description": "Summer Magic Yellow",
+    "source": "https://ok.ru/profile/211714658759/album/939579002311",
+    "photoId": "attachment-6",
+    "images": [
+      "products/osteospermum-6"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "attachment-6",
+        "image": "products/osteospermum-6",
+        "description": "Summer Magic Yellow",
+        "source": "https://ok.ru/profile/211714658759/album/939579002311"
+      }
+    ],
+    "preserveSourceDescription": true
+  },
+  {
+    "id": "osteospermum-7",
+    "category": "osteospermum",
+    "name": "3d Violet ice",
+    "sku": "7",
+    "price": null,
+    "size": "",
+    "image": "products/osteospermum-7",
+    "description": "3d Violet ice",
+    "source": "https://ok.ru/profile/211714658759/album/939579002311",
+    "photoId": "attachment-7",
+    "images": [
+      "products/osteospermum-7"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "attachment-7",
+        "image": "products/osteospermum-7",
+        "description": "3d Violet ice",
+        "source": "https://ok.ru/profile/211714658759/album/939579002311"
+      }
+    ],
+    "preserveSourceDescription": true
+  },
+  {
+    "id": "osteospermum-8",
+    "category": "osteospermum",
+    "name": "Sunny Hot Pink Halo",
+    "sku": "8",
+    "price": null,
+    "size": "",
+    "image": "products/osteospermum-8",
+    "description": "Sunny Hot Pink Halo",
+    "source": "https://ok.ru/profile/211714658759/album/939579002311",
+    "photoId": "attachment-8",
+    "images": [
+      "products/osteospermum-8"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "attachment-8",
+        "image": "products/osteospermum-8",
+        "description": "Sunny Hot Pink Halo",
+        "source": "https://ok.ru/profile/211714658759/album/939579002311"
+      }
+    ],
+    "preserveSourceDescription": true
+  },
+  {
+    "id": "osteospermum-9",
+    "category": "osteospermum",
+    "name": "Frato Basket Purple",
+    "sku": "9",
+    "price": null,
+    "size": "",
+    "image": "products/osteospermum-9",
+    "description": "Frato Basket Purple",
+    "source": "https://ok.ru/profile/211714658759/album/939579002311",
+    "photoId": "attachment-9",
+    "images": [
+      "products/osteospermum-9"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "attachment-9",
+        "image": "products/osteospermum-9",
+        "description": "Frato Basket Purple",
+        "source": "https://ok.ru/profile/211714658759/album/939579002311"
+      }
+    ],
+    "preserveSourceDescription": true
+  },
+  {
+    "id": "osteospermum-10",
+    "category": "osteospermum",
+    "name": "Frato basket Pure White",
+    "sku": "10",
+    "price": null,
+    "size": "",
+    "image": "products/osteospermum-10",
+    "description": "Frato basket Pure White",
+    "source": "https://ok.ru/profile/211714658759/album/939579002311",
+    "photoId": "attachment-10",
+    "images": [
+      "products/osteospermum-10"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "attachment-10",
+        "image": "products/osteospermum-10",
+        "description": "Frato basket Pure White",
+        "source": "https://ok.ru/profile/211714658759/album/939579002311"
+      }
+    ],
+    "preserveSourceDescription": true
+  },
+  {
+    "id": "osteospermum-11",
+    "category": "osteospermum",
+    "name": "Frato Backet Lemon",
+    "sku": "11",
+    "price": null,
+    "size": "",
+    "image": "products/osteospermum-11",
+    "description": "Frato Backet Lemon",
+    "source": "https://ok.ru/profile/211714658759/album/939579002311",
+    "photoId": "attachment-11",
+    "images": [
+      "products/osteospermum-11"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "attachment-11",
+        "image": "products/osteospermum-11",
+        "description": "Frato Backet Lemon",
+        "source": "https://ok.ru/profile/211714658759/album/939579002311"
+      }
+    ],
+    "preserveSourceDescription": true
+  },
+  {
+    "id": "osteospermum-12",
+    "category": "osteospermum",
+    "name": "Frato Backet Sunrise",
+    "sku": "12",
+    "price": null,
+    "size": "",
+    "image": "products/osteospermum-12",
+    "description": "Frato Backet Sunrise",
+    "source": "https://ok.ru/profile/211714658759/album/939579002311",
+    "photoId": "attachment-12",
+    "images": [
+      "products/osteospermum-12"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "attachment-12",
+        "image": "products/osteospermum-12",
+        "description": "Frato Backet Sunrise",
+        "source": "https://ok.ru/profile/211714658759/album/939579002311"
+      }
+    ],
+    "preserveSourceDescription": true
+  },
+  {
+    "id": "ok-939579234503",
+    "category": "osteospermum",
+    "name": "Flower Power 3D Purple",
+    "sku": "13",
+    "price": null,
+    "size": "",
+    "image": "products/939579234503",
+    "description": "13 Flower Power 3D Purple ",
+    "source": "https://ok.ru/profile/211714658759/album/939579002311/939579234503",
+    "photoId": "939579234503",
+    "images": [
+      "products/939579234503"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "939579234503",
+        "image": "products/939579234503",
+        "description": "13 Flower Power 3D Purple ",
+        "source": "https://ok.ru/profile/211714658759/album/939579002311/939579234503"
+      }
+    ],
+    "preserveSourceDescription": true
+  },
+  {
+    "id": "osteospermum-14",
+    "category": "osteospermum",
+    "name": "Compact Rose",
+    "sku": "14",
+    "price": null,
+    "size": "",
+    "image": "products/osteospermum-14",
+    "description": "Compact Rose",
+    "source": "https://ok.ru/profile/211714658759/album/939579002311",
+    "photoId": "attachment-14",
+    "images": [
+      "products/osteospermum-14"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "attachment-14",
+        "image": "products/osteospermum-14",
+        "description": "Compact Rose",
+        "source": "https://ok.ru/profile/211714658759/album/939579002311"
+      }
+    ],
+    "preserveSourceDescription": true
+  },
+  {
+    "id": "osteospermum-15",
+    "category": "osteospermum",
+    "name": "Остеоспермум",
+    "sku": "15",
+    "price": null,
+    "size": "",
+    "image": "products/osteospermum-15",
+    "description": "Остеоспермум",
+    "source": "https://ok.ru/profile/211714658759/album/939579002311",
+    "photoId": "attachment-15",
+    "images": [
+      "products/osteospermum-15"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "attachment-15",
+        "image": "products/osteospermum-15",
+        "description": "Остеоспермум",
+        "source": "https://ok.ru/profile/211714658759/album/939579002311"
+      }
+    ],
+    "preserveSourceDescription": true
   },
   {
     "id": "ok-972770072775",
@@ -8109,22 +8508,6 @@ window.FLOWER_PRODUCTS = [
     ]
   },
   {
-    "id": "ok-966511362247",
-    "category": "coleus",
-    "name": "Традесканция чёрная",
-    "sku": "104/2",
-    "price": null,
-    "size": "",
-    "image": "products/966511362247",
-    "description": "104/2 Традесканция чёрная",
-    "source": "https://ok.ru/profile/211714658759/album/965733811399/966511362247",
-    "photoId": "966511362247",
-    "images": [
-      "products/966511362247",
-      "products/966511320263"
-    ]
-  },
-  {
     "id": "ok-936514874055",
     "category": "coleus",
     "name": "Плектрантус колеусовидный вариегатный",
@@ -8530,6 +8913,36 @@ window.FLOWER_PRODUCTS = [
     ]
   },
   {
+    "id": "ok-966511362247",
+    "category": "coleus",
+    "name": "Традесканция чёрная",
+    "sku": "231",
+    "price": null,
+    "size": "",
+    "image": "products/966511362247",
+    "description": "231 Традесканция чёрная ",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/966511362247",
+    "photoId": "966511362247",
+    "images": [
+      "products/966511362247",
+      "products/966511320263"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "966511362247",
+        "image": "products/966511362247",
+        "description": "231 Традесканция чёрная ",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/966511362247"
+      },
+      {
+        "photoId": "966511320263",
+        "image": "products/966511320263",
+        "description": "231 Традесканция чёрная (gibasis Jose puing)",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/966511320263"
+      }
+    ]
+  },
+  {
     "id": "ok-966286646727",
     "category": "coleus",
     "name": "Альтернатера Purple Prince",
@@ -8560,6 +8973,30 @@ window.FLOWER_PRODUCTS = [
     ]
   },
   {
+    "id": "ok-954664011463",
+    "category": "coleus",
+    "name": "Пилеи",
+    "sku": "245",
+    "price": null,
+    "size": "",
+    "image": "products/954664011463",
+    "description": "245 Пилеи очень хорошо смотрятся в миксах с плектрантусами, колеусами, пеларгониями. ",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/954664011463",
+    "photoId": "954664011463",
+    "images": [
+      "products/954664011463"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "954664011463",
+        "image": "products/954664011463",
+        "description": "245 Пилеи очень хорошо смотрятся в миксах с плектрантусами, колеусами, пеларгониями. ",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/954664011463"
+      }
+    ],
+    "preserveSourceDescription": true
+  },
+  {
     "id": "ok-920486566599",
     "category": "other",
     "name": "Санвиталия",
@@ -8571,7 +9008,22 @@ window.FLOWER_PRODUCTS = [
     "source": "https://ok.ru/profile/211714658759/album/965733811399/920486566599",
     "photoId": "920486566599",
     "images": [
-      "products/920486566599"
+      "products/920486566599",
+      "products/954663045063"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "920486566599",
+        "image": "products/920486566599",
+        "description": "111 Санвиталия,укорененные черенки в 200гр стаканчике 150 руб.",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/920486566599"
+      },
+      {
+        "photoId": "954663045063",
+        "image": "products/954663045063",
+        "description": "Санвиталия на солнце хорошо себя чувствует, но полив регулярный нужен. ",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/954663045063"
+      }
     ]
   },
   {
@@ -8782,22 +9234,6 @@ window.FLOWER_PRODUCTS = [
     "photoId": "974142659527",
     "images": [
       "products/974142659527"
-    ]
-  },
-  {
-    "id": "ok-936515156679",
-    "category": "other",
-    "name": "Лофос Wine-Red",
-    "sku": "157",
-    "price": 150,
-    "size": "Укоренённый черенок",
-    "image": "products/936515156679",
-    "description": "157 Лофос Wine-Red, новинка 2022г, укорененные черенки 150 р",
-    "source": "https://ok.ru/profile/211714658759/album/965733811399/936515156679",
-    "photoId": "936515156679",
-    "images": [
-      "products/936515156679",
-      "products/936595850183"
     ]
   },
   {
@@ -9206,6 +9642,36 @@ window.FLOWER_PRODUCTS = [
     ]
   },
   {
+    "id": "ok-936515156679",
+    "category": "other",
+    "name": "Лофос Wine-Red",
+    "sku": "277",
+    "price": 150,
+    "size": "Укоренённый черенок",
+    "image": "products/936515156679",
+    "description": "277 Лофос Wine-Red, новинка 2022г, укорененные черенки 150 р ",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/936515156679",
+    "photoId": "936515156679",
+    "images": [
+      "products/936515156679",
+      "products/936595850183"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "936515156679",
+        "image": "products/936515156679",
+        "description": "277 Лофос Wine-Red, новинка 2022г, укорененные черенки 150 р ",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/936515156679"
+      },
+      {
+        "photoId": "936595850183",
+        "image": "products/936595850183",
+        "description": "277 Лофос, новинка 2022г, листья и цветы крупнее. ",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/936595850183"
+      }
+    ]
+  },
+  {
     "id": "ok-973460838087",
     "category": "other",
     "name": "Дипладения красная, 200гр стаканчике",
@@ -9266,6 +9732,102 @@ window.FLOWER_PRODUCTS = [
     ]
   },
   {
+    "id": "ok-978700653767",
+    "category": "other",
+    "name": "Календула Cheers Tangerine",
+    "sku": "305",
+    "price": null,
+    "size": "",
+    "image": "products/978700653767",
+    "description": " 305 Календула Cheers Tangerine ",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/978700653767",
+    "photoId": "978700653767",
+    "images": [
+      "products/978700653767"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "978700653767",
+        "image": "products/978700653767",
+        "description": " 305 Календула Cheers Tangerine ",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/978700653767"
+      }
+    ],
+    "preserveSourceDescription": true
+  },
+  {
+    "id": "ok-978700756679",
+    "category": "other",
+    "name": "Подсолнечник Sol Seeker Bronze Burst",
+    "sku": "306",
+    "price": null,
+    "size": "",
+    "image": "products/978700756679",
+    "description": "306 Подсолнечник Sol Seeker Bronze Burst ",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/978700756679",
+    "photoId": "978700756679",
+    "images": [
+      "products/978700756679"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "978700756679",
+        "image": "products/978700756679",
+        "description": "306 Подсолнечник Sol Seeker Bronze Burst ",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/978700756679"
+      }
+    ],
+    "preserveSourceDescription": true
+  },
+  {
+    "id": "ok-978700940487",
+    "category": "other",
+    "name": "Перекалис Mandala blue bicolor",
+    "sku": "307",
+    "price": null,
+    "size": "",
+    "image": "products/978700940487",
+    "description": "307 Перекалис Mandala blue bicolor ",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/978700940487",
+    "photoId": "978700940487",
+    "images": [
+      "products/978700940487"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "978700940487",
+        "image": "products/978700940487",
+        "description": "307 Перекалис Mandala blue bicolor ",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/978700940487"
+      }
+    ],
+    "preserveSourceDescription": true
+  },
+  {
+    "id": "ok-978700992455",
+    "category": "other",
+    "name": "Перекалис Mandala Blue Chame",
+    "sku": "308",
+    "price": null,
+    "size": "",
+    "image": "products/978700992455",
+    "description": "308 Перекалис Mandala Blue Chame ",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/978700992455",
+    "photoId": "978700992455",
+    "images": [
+      "products/978700992455"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "978700992455",
+        "image": "products/978700992455",
+        "description": "308 Перекалис Mandala Blue Chame ",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/978700992455"
+      }
+    ],
+    "preserveSourceDescription": true
+  },
+  {
     "id": "ok-973394880967",
     "category": "other",
     "name": "Диасция Тринити сансет",
@@ -9309,5 +9871,53 @@ window.FLOWER_PRODUCTS = [
     "images": [
       "products/973394929351"
     ]
+  },
+  {
+    "id": "ok-936595885767",
+    "category": "other",
+    "name": "Брахикома",
+    "sku": null,
+    "price": null,
+    "size": "",
+    "image": "products/936595885767",
+    "description": "Брахикома, посажена миксом, белая более плотный кустик и листочки отличаются от розовой и голубой. ",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/936595885767",
+    "photoId": "936595885767",
+    "images": [
+      "products/936595885767"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "936595885767",
+        "image": "products/936595885767",
+        "description": "Брахикома, посажена миксом, белая более плотный кустик и листочки отличаются от розовой и голубой. ",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/936595885767"
+      }
+    ],
+    "preserveSourceDescription": true
+  },
+  {
+    "id": "ok-954664302279",
+    "category": "other",
+    "name": "Лобелия в миксе с гелиотропом",
+    "sku": null,
+    "price": null,
+    "size": "",
+    "image": "products/954664302279",
+    "description": "Лобелия в миксе с гелиотропом. ",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/954664302279",
+    "photoId": "954664302279",
+    "images": [
+      "products/954664302279"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "954664302279",
+        "image": "products/954664302279",
+        "description": "Лобелия в миксе с гелиотропом. ",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/954664302279"
+      }
+    ],
+    "preserveSourceDescription": true
   }
 ];

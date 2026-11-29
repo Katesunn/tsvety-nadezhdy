@@ -5,7 +5,8 @@ import assert from 'node:assert/strict';
 const dir=path.resolve('dist');
 const ctx={window:{}};vm.runInNewContext(fs.readFileSync(path.join(dir,'catalog-data.js'),'utf8'),ctx);
 const products=ctx.window.FLOWER_PRODUCTS,categories=ctx.window.FLOWER_CATEGORIES;
-assert.equal(products.length,452);assert.equal(new Set(products.map(p=>p.id)).size,452);
+assert.equal(products.length,475);assert.equal(new Set(products.map(p=>p.id)).size,products.length);
+const osteospermumAlbum='https://ok.ru/profile/211714658759/album/939579002311';
 function articleParts(value){const match=String(value||'').trim().match(/^(\d+)(?:\/(\d+))?/);return match?[Number(match[1]),Number(match[2]||0)]:[Infinity,Infinity];}
 for(const category of categories){
  const items=products.filter(product=>product.category===category.id);
@@ -17,7 +18,8 @@ for(const category of categories){
 for(const p of products){
  assert(categories.some(c=>c.id===p.category));assert(p.name&&p.description);
  assert(p.price===null||(typeof p.price==='number'&&p.price>0));
- assert(/^https:\/\/ok.ru\/profile\/211714658759\/album\/\d+\/\d+$/.test(p.source));
+ assert(/^https:\/\/ok.ru\/profile\/211714658759\/album\/\d+\/\d+$/.test(p.source)
+   || (p.category==='osteospermum' && p.source===osteospermumAlbum));
  assert(fs.existsSync(path.join(dir,'assets',p.image+'.webp')));
  for(const image of p.images)assert(fs.existsSync(path.join(dir,'assets',image+'.webp')));
  if(p.price!==null){const body=p.description;const prices=[...body.matchAll(/(\d+(?:[.,]\d+)?)\s*(?:руб(?:лей|ля|ль)?\.?|р\.?)(?=\s|[),.;]|$)/gi)].map(m=>Number(m[1].replace(',','.')));assert(prices.includes(p.price),`Price not in source for ${p.id}`);}
@@ -41,7 +43,15 @@ if(fs.existsSync(calibrachoaAlbum)){
 }
 const dahlias=products.filter(p=>p.category==='dahlia');
 assert.equal(dahlias.length,83);
-assert.equal(products.filter(p=>p.category==='osteospermum').length,0);
+const osteospermums=products.filter(p=>p.category==='osteospermum');
+assert.deepEqual(Array.from(osteospermums,p=>p.sku),Array.from({length:15},(_,i)=>String(i+1)));
+assert.equal(new Set(osteospermums.map(p=>p.image)).size,15);
+for(const p of osteospermums){
+ assert.equal(p.source,/^\d+$/.test(p.photoId)?`${osteospermumAlbum}/${p.photoId}`:osteospermumAlbum);
+ assert.equal(p.price,p.sku==='5'?140:null);
+ assert.equal(p.images.length,1);
+ assert.equal(p.sourcePhotos[0].description,p.description);
+}
 assert.equal(dahlias.reduce((n,p)=>n+p.images.length,0),84);
 assert.equal(new Set(dahlias.flatMap(p=>p.sourcePhotos.map(photo=>photo.photoId))).size,84);
 assert.equal(dahlias.find(p=>p.sku==='51').images.length,2);
