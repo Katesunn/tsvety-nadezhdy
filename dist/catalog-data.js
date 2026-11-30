@@ -56,6 +56,13 @@ window.FLOWER_CATEGORIES = [
     "desc": "Фактурная листва и красивые оттенки, которые украшают сад и без цветения."
   },
   {
+    "id": "pelargonium",
+    "name": "Пеларгонии",
+    "short": "Пеларгонии",
+    "plant": "пеларгония",
+    "desc": "Пеларгонии из коллекции Надежды."
+  },
+  {
     "id": "other",
     "name": "Другие цветы",
     "short": "Другие цветы",
@@ -10626,6 +10633,342 @@ window.FLOWER_PRODUCTS = [
     "sku": "287",
     "price": null,
     "size": "",
+    "preserveSourceDescription": true
+  },
+  {
+    "id": "ok-978927676615",
+    "category": "pelargonium",
+    "name": "Пеларгония плющелистная Атлантик ред",
+    "sku": "1",
+    "price": null,
+    "size": "",
+    "image": "products/978927676615",
+    "description": "1 Пеларгония плющелистная Атлантик ред ",
+    "source": "https://ok.ru/profile/211714658759/album/978927676359/978927676615",
+    "photoId": "978927676615",
+    "images": [
+      "products/978927676615"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "978927676615",
+        "image": "products/978927676615",
+        "description": "1 Пеларгония плющелистная Атлантик ред ",
+        "source": "https://ok.ru/profile/211714658759/album/978927676359/978927676615"
+      }
+    ],
+    "preserveSourceDescription": true
+  },
+  {
+    "id": "ok-978928107975",
+    "category": "pelargonium",
+    "name": "Пеларгония плющелистная Great bals of Fire Merlot",
+    "sku": "2",
+    "price": null,
+    "size": "",
+    "image": "products/978928107975",
+    "description": "2",
+    "source": "https://ok.ru/profile/211714658759/album/978927676359/978928107975",
+    "photoId": "978928107975",
+    "images": [
+      "products/978928107975"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "978928107975",
+        "image": "products/978928107975",
+        "description": "2",
+        "source": "https://ok.ru/profile/211714658759/album/978927676359/978928107975"
+      }
+    ],
+    "preserveSourceDescription": true
+  },
+  {
+    "id": "ok-978927707591",
+    "category": "pelargonium",
+    "name": "Пеларгония плющелистная Great bals of Fire Merlot",
+    "sku": "2",
+    "price": null,
+    "size": "",
+    "image": "products/978927707591",
+    "description": "2 Пеларгония плющелистная Great bals of Fire Merlot ",
+    "source": "https://ok.ru/profile/211714658759/album/978927676359/978927707591",
+    "photoId": "978927707591",
+    "images": [
+      "products/978927707591"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "978927707591",
+        "image": "products/978927707591",
+        "description": "2 Пеларгония плющелистная Great bals of Fire Merlot ",
+        "source": "https://ok.ru/profile/211714658759/album/978927676359/978927707591"
+      }
+    ],
+    "preserveSourceDescription": true
+  },
+  {
+    "id": "ok-978928100039",
+    "category": "pelargonium",
+    "name": "Атлантик белая",
+    "sku": "3",
+    "price": null,
+    "size": "",
+    "image": "products/978928100039",
+    "description": "3",
+    "source": "https://ok.ru/profile/211714658759/album/978927676359/978928100039",
+    "photoId": "978928100039",
+    "images": [
+      "products/978928100039"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "978928100039",
+        "image": "products/978928100039",
+        "description": "3",
+        "source": "https://ok.ru/profile/211714658759/album/978927676359/978928100039"
+      }
+    ],
+    "preserveSourceDescription": true
+  },
+  {
+    "id": "ok-978927718599",
+    "category": "pelargonium",
+    "name": "Атлантик белая",
+    "sku": "3",
+    "price": null,
+    "size": "",
+    "image": "products/978927718599",
+    "description": "3 Атлантик белая ",
+    "source": "https://ok.ru/profile/211714658759/album/978927676359/978927718599",
+    "photoId": "978927718599",
+    "images": [
+      "products/978927718599"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "978927718599",
+        "image": "products/978927718599",
+        "description": "3 Атлантик белая ",
+        "source": "https://ok.ru/profile/211714658759/album/978927676359/978927718599"
+      }
+    ],
+    "preserveSourceDescription": true
+  },
+  {
+    "id": "ok-978928088775",
+    "category": "pelargonium",
+    "name": "Great bals of Fire Pink",
+    "sku": "4",
+    "price": null,
+    "size": "",
+    "image": "products/978928088775",
+    "description": "4 ",
+    "source": "https://ok.ru/profile/211714658759/album/978927676359/978928088775",
+    "photoId": "978928088775",
+    "images": [
+      "products/978928088775"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "978928088775",
+        "image": "products/978928088775",
+        "description": "4 ",
+        "source": "https://ok.ru/profile/211714658759/album/978927676359/978928088775"
+      }
+    ],
+    "preserveSourceDescription": true
+  },
+  {
+    "id": "ok-978927742663",
+    "category": "pelargonium",
+    "name": "Great bals of Fire Pink",
+    "sku": "4",
+    "price": null,
+    "size": "",
+    "image": "products/978927742663",
+    "description": "4 Great bals of Fire Pink ",
+    "source": "https://ok.ru/profile/211714658759/album/978927676359/978927742663",
+    "photoId": "978927742663",
+    "images": [
+      "products/978927742663"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "978927742663",
+        "image": "products/978927742663",
+        "description": "4 Great bals of Fire Pink ",
+        "source": "https://ok.ru/profile/211714658759/album/978927676359/978927742663"
+      }
+    ],
+    "preserveSourceDescription": true
+  },
+  {
+    "id": "ok-978928095175",
+    "category": "pelargonium",
+    "name": "Атлантик ред стар",
+    "sku": "5",
+    "price": null,
+    "size": "",
+    "image": "products/978928095175",
+    "description": "5",
+    "source": "https://ok.ru/profile/211714658759/album/978927676359/978928095175",
+    "photoId": "978928095175",
+    "images": [
+      "products/978928095175"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "978928095175",
+        "image": "products/978928095175",
+        "description": "5",
+        "source": "https://ok.ru/profile/211714658759/album/978927676359/978928095175"
+      }
+    ],
+    "preserveSourceDescription": true
+  },
+  {
+    "id": "ok-978927974855",
+    "category": "pelargonium",
+    "name": "Атлантик ред стар",
+    "sku": "5",
+    "price": null,
+    "size": "",
+    "image": "products/978927974855",
+    "description": "5 Атлантик ред стар ",
+    "source": "https://ok.ru/profile/211714658759/album/978927676359/978927974855",
+    "photoId": "978927974855",
+    "images": [
+      "products/978927974855"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "978927974855",
+        "image": "products/978927974855",
+        "description": "5 Атлантик ред стар ",
+        "source": "https://ok.ru/profile/211714658759/album/978927676359/978927974855"
+      }
+    ],
+    "preserveSourceDescription": true
+  },
+  {
+    "id": "ok-978928056775",
+    "category": "pelargonium",
+    "name": "Пеларгония",
+    "sku": "6",
+    "price": null,
+    "size": "",
+    "image": "products/978928056775",
+    "description": "6",
+    "source": "https://ok.ru/profile/211714658759/album/978927676359/978928056775",
+    "photoId": "978928056775",
+    "images": [
+      "products/978928056775"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "978928056775",
+        "image": "products/978928056775",
+        "description": "6",
+        "source": "https://ok.ru/profile/211714658759/album/978927676359/978928056775"
+      }
+    ],
+    "preserveSourceDescription": true
+  },
+  {
+    "id": "ok-978928020423",
+    "category": "pelargonium",
+    "name": "Ville de paris Lilac",
+    "sku": "7",
+    "price": null,
+    "size": "",
+    "image": "products/978928020423",
+    "description": "7 Ville de paris Lilac ",
+    "source": "https://ok.ru/profile/211714658759/album/978927676359/978928020423",
+    "photoId": "978928020423",
+    "images": [
+      "products/978928020423"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "978928020423",
+        "image": "products/978928020423",
+        "description": "7 Ville de paris Lilac ",
+        "source": "https://ok.ru/profile/211714658759/album/978927676359/978928020423"
+      }
+    ],
+    "preserveSourceDescription": true
+  },
+  {
+    "id": "ok-978928080327",
+    "category": "pelargonium",
+    "name": "Ville de paris Lilac",
+    "sku": "7",
+    "price": null,
+    "size": "",
+    "image": "products/978928080327",
+    "description": "7",
+    "source": "https://ok.ru/profile/211714658759/album/978927676359/978928080327",
+    "photoId": "978928080327",
+    "images": [
+      "products/978928080327"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "978928080327",
+        "image": "products/978928080327",
+        "description": "7",
+        "source": "https://ok.ru/profile/211714658759/album/978927676359/978928080327"
+      }
+    ],
+    "preserveSourceDescription": true
+  },
+  {
+    "id": "ok-978928041159",
+    "category": "pelargonium",
+    "name": "Ville de paris red",
+    "sku": "8",
+    "price": null,
+    "size": "",
+    "image": "products/978928041159",
+    "description": "8 Ville de paris red",
+    "source": "https://ok.ru/profile/211714658759/album/978927676359/978928041159",
+    "photoId": "978928041159",
+    "images": [
+      "products/978928041159"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "978928041159",
+        "image": "products/978928041159",
+        "description": "8 Ville de paris red",
+        "source": "https://ok.ru/profile/211714658759/album/978927676359/978928041159"
+      }
+    ],
+    "preserveSourceDescription": true
+  },
+  {
+    "id": "ok-978928113607",
+    "category": "pelargonium",
+    "name": "Пеларгония",
+    "sku": null,
+    "price": null,
+    "size": "",
+    "image": "products/978928113607",
+    "description": "Пеларгония",
+    "source": "https://ok.ru/profile/211714658759/album/978927676359/978928113607",
+    "photoId": "978928113607",
+    "images": [
+      "products/978928113607"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "978928113607",
+        "image": "products/978928113607",
+        "description": "",
+        "source": "https://ok.ru/profile/211714658759/album/978927676359/978928113607"
+      }
+    ],
     "preserveSourceDescription": true
   },
   {

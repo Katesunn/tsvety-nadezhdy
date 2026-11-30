@@ -5,7 +5,16 @@ import assert from 'node:assert/strict';
 const dir=path.resolve('dist');
 const ctx={window:{}};vm.runInNewContext(fs.readFileSync(path.join(dir,'catalog-data.js'),'utf8'),ctx);
 const products=ctx.window.FLOWER_PRODUCTS,categories=ctx.window.FLOWER_CATEGORIES;
-assert.equal(products.length,517);assert.equal(new Set(products.map(p=>p.id)).size,products.length);
+assert.equal(products.length,531);assert.equal(new Set(products.map(p=>p.id)).size,products.length);
+const pelargoniums=products.filter(p=>p.category==='pelargonium');
+assert.equal(pelargoniums.length,14);
+assert(fs.existsSync(path.join(dir,'assets','category-covers','pelargonium.webp')));
+for(const p of pelargoniums){
+ assert.equal(p.source,'https://ok.ru/profile/211714658759/album/978927676359/'+p.photoId);
+ assert.equal(p.images.length,1);
+ assert.equal(p.sourcePhotos[0].photoId,p.photoId);
+ assert.equal(p.description,p.sourcePhotos[0].description||p.name);
+}
 const osteospermumAlbum='https://ok.ru/profile/211714658759/album/939579002311';
 function articleParts(value){const match=String(value||'').trim().match(/^(\d+)(?:\/(\d+))?/);return match?[Number(match[1]),Number(match[2]||0)]:[Infinity,Infinity];}
 for(const category of categories){
