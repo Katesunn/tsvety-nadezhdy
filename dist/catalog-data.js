@@ -10647,7 +10647,8 @@ window.FLOWER_PRODUCTS = [
     "source": "https://ok.ru/profile/211714658759/album/978927676359/978927676615",
     "photoId": "978927676615",
     "images": [
-      "products/978927676615"
+      "products/978927676615",
+      "products/978928113607"
     ],
     "sourcePhotos": [
       {
@@ -10655,9 +10656,18 @@ window.FLOWER_PRODUCTS = [
         "image": "products/978927676615",
         "description": "1 Пеларгония плющелистная Атлантик ред ",
         "source": "https://ok.ru/profile/211714658759/album/978927676359/978927676615"
+      },
+      {
+        "photoId": "978928113607",
+        "image": "products/978928113607",
+        "description": "",
+        "source": "https://ok.ru/profile/211714658759/album/978927676359/978928113607"
       }
     ],
-    "preserveSourceDescription": true
+    "preserveSourceDescription": true,
+    "previousIds": [
+      "ok-978928113607"
+    ]
   },
   {
     "id": "ok-978927707591",
@@ -10873,30 +10883,6 @@ window.FLOWER_PRODUCTS = [
         "image": "products/978928041159",
         "description": "8 Ville de paris red",
         "source": "https://ok.ru/profile/211714658759/album/978927676359/978928041159"
-      }
-    ],
-    "preserveSourceDescription": true
-  },
-  {
-    "id": "ok-978928113607",
-    "category": "pelargonium",
-    "name": "Пеларгония",
-    "sku": null,
-    "price": null,
-    "size": "",
-    "image": "products/978928113607",
-    "description": "Пеларгония",
-    "source": "https://ok.ru/profile/211714658759/album/978927676359/978928113607",
-    "photoId": "978928113607",
-    "images": [
-      "products/978928113607"
-    ],
-    "sourcePhotos": [
-      {
-        "photoId": "978928113607",
-        "image": "products/978928113607",
-        "description": "",
-        "source": "https://ok.ru/profile/211714658759/album/978927676359/978928113607"
       }
     ],
     "preserveSourceDescription": true
