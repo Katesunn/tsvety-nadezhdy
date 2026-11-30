@@ -5,13 +5,20 @@ import assert from 'node:assert/strict';
 const dir=path.resolve('dist');
 const ctx={window:{}};vm.runInNewContext(fs.readFileSync(path.join(dir,'catalog-data.js'),'utf8'),ctx);
 const products=ctx.window.FLOWER_PRODUCTS,categories=ctx.window.FLOWER_CATEGORIES;
-assert.equal(products.length,531);assert.equal(new Set(products.map(p=>p.id)).size,products.length);
+assert.equal(products.length,526);assert.equal(new Set(products.map(p=>p.id)).size,products.length);
 const pelargoniums=products.filter(p=>p.category==='pelargonium');
-assert.equal(pelargoniums.length,14);
+assert.equal(pelargoniums.length,9);
+assert.deepEqual(Array.from(pelargoniums,p=>p.sku),['1','2','3','4','5','6','7','8',null]);
+assert.equal(new Set(pelargoniums.flatMap(p=>p.sourcePhotos.map(photo=>photo.photoId))).size,14);
 assert(fs.existsSync(path.join(dir,'assets','category-covers','pelargonium.webp')));
 for(const p of pelargoniums){
- assert.equal(p.source,'https://ok.ru/profile/211714658759/album/978927676359/'+p.photoId);
- assert.equal(p.images.length,1);
+ assert.equal(p.source,`https://ok.ru/profile/211714658759/album/978927676359/${p.photoId}`);
+ const hasGallery=['2','3','4','5','7'].includes(p.sku);
+ assert.equal(p.images.length,hasGallery?2:1);
+ assert.equal(p.sourcePhotos.length,p.images.length);
+ assert.equal(p.image,p.images[0]);
+ assert.deepEqual(Array.from(p.sourcePhotos,photo=>photo.image),Array.from(p.images));
+ if(hasGallery)assert.deepEqual(Array.from(p.previousIds),['ok-'+p.sourcePhotos[1].photoId]);
  assert.equal(p.sourcePhotos[0].photoId,p.photoId);
  assert.equal(p.description,p.sourcePhotos[0].description||p.name);
 }

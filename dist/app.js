@@ -33,7 +33,13 @@
   }
   const key='nadezhda-favorites-v1';
   let saved;
-  try { const raw=JSON.parse(localStorage.getItem(key)||'[]'); saved=new Set(Array.isArray(raw)?raw.filter(id=>products.some(p=>p.id===id)):[]); } catch { saved=new Set(); }
+  const favoriteIds = new Map();
+  for (const product of products) {
+    favoriteIds.set(product.id, product.id);
+    for (const previousId of product.previousIds || []) favoriteIds.set(previousId, product.id);
+  }
+  const readFavoriteIds = raw => new Set(Array.isArray(raw) ? raw.map(id => favoriteIds.get(id)).filter(Boolean) : []);
+  try { const raw=JSON.parse(localStorage.getItem(key)||'[]'); saved=readFavoriteIds(raw); } catch { saved=new Set(); }
   const icon=(name)=>`<img class="icon" src="./assets/${name}.svg?v=b1399a3d11d3" alt="" width="22" height="22">`;
   const bannerSocialIcons={"max":"<svg xmlns=\"http://www.w3.org/2000/svg\" class=\"banner-social-icon max-mark\" viewBox=\"0 0 720 720\" width=\"21\" height=\"21\" fill=\"currentColor\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M350.4,9.6C141.8,20.5,4.1,184.1,12.8,390.4c3.8,90.3,40.1,168,48.7,253.7,2.2,22.2-4.2,49.6,21.4,59.3,31.5,11.9,79.8-8.1,106.2-26.4,9-6.1,17.6-13.2,24.2-22,27.3,18.1,53.2,35.6,85.7,43.4,143.1,34.3,299.9-44.2,369.6-170.3C799.6,291.2,622.5-4.6,350.4,9.6h0ZM269.4,504c-11.3,8.8-22.2,20.8-34.7,27.7-18.1,9.7-23.7-.4-30.5-16.4-21.4-50.9-24-137.6-11.5-190.9,16.8-72.5,72.9-136.3,150-143.1,78-6.9,150.4,32.7,183.1,104.2,72.4,159.1-112.9,316.2-256.4,218.6h0Z\"/></svg>","ok":"<svg xmlns=\"http://www.w3.org/2000/svg\" class=\"banner-social-icon ok-mark\" viewBox=\"0 0 1258.2 2174.7\" width=\"21\" height=\"21\" fill=\"currentColor\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M629.9,1122.4c310-0.1,561.1-251.5,561-561.4c-0.1-310-251.5-561.1-561.4-561S68.4,251.5,68.5,561.4  C68.9,871.2,320.1,1122.2,629.9,1122.4 M629.9,329c128.4,0,232.5,104.1,232.5,232.5S758.3,793.9,629.9,793.9  S397.4,689.8,397.4,561.4C397.6,433.1,501.6,329.1,629.9,329L629.9,329z M856.8,1580.3c115.5-26.2,225.7-71.9,326-135  c76.4-49.3,98.4-151.1,49.1-227.5c-48.5-75.2-148.3-97.9-224.5-51c-231.1,144.5-524.5,144.5-755.6,0c-76.7-48.1-178-25.1-226.3,51.5  c-48.5,76.7-25.7,178.3,51.1,226.8c0.1,0,0.2,0.1,0.2,0.1c100.2,63,210.4,108.7,325.8,135L88.8,1894c-62.5,66-59.6,170.2,6.5,232.7  c63.5,60,162.7,60,226.2,0l308.2-308.4l308.4,308.4c64.2,64.1,168.1,64.1,232.3,0c64.1-64.2,64.1-168.1,0-232.3L856.8,1580.3z\"/></svg>"};
   const socialButtons=(onBanner=false)=>`<div class="social-buttons"><a class="button primary max-trigger" href="https://max.ru/u/f9LHodD0cOKaOMjvuTLBEVfH1lGb5cDNrkHvBByFGdCg5YCWQJgUBWmQQRM" target="_blank" rel="noopener noreferrer">${onBanner?bannerSocialIcons.max:"<img class=\"max-logo\" src=\"./assets/max-logo-green.svg?v=b1399a3d11d3\" alt=\"\">"}Написать в MAX</a><a class="button secondary" href="https://ok.ru/profile/211714658759" target="_blank" rel="noopener noreferrer">${onBanner?bannerSocialIcons.ok:icon('odnoklassniki-green')}Одноклассники</a></div>`;
@@ -107,7 +113,7 @@
   setTheme(choice||'light');
   $('.theme-toggle').addEventListener('click',()=>{choice=document.documentElement.dataset.theme==='dark'?'light':'dark';setTheme(choice);try{localStorage.setItem('nadezhda-theme',choice);}catch{}});
 
-  window.addEventListener('storage',e=>{if(e.key===key){try{const raw=JSON.parse(e.newValue||'[]');saved=new Set(Array.isArray(raw)?raw.filter(id=>products.some(p=>p.id===id)):[]);updateCount();if(page==='favorites.html')favorites();else document.querySelectorAll('[data-favorite]').forEach(b=>{b.classList.toggle('is-saved',saved.has(b.dataset.favorite));b.setAttribute('aria-pressed',saved.has(b.dataset.favorite));$('img.icon',b).src=`./assets/ph-heart${saved.has(b.dataset.favorite)?'-fill':''}.svg?v=b1399a3d11d3`;const label=$('span',b);if(label)label.textContent=saved.has(b.dataset.favorite)?'В избранном':'В избранное';});}catch{}}});
+  window.addEventListener('storage',e=>{if(e.key===key){try{const raw=JSON.parse(e.newValue||'[]');saved=readFavoriteIds(raw);updateCount();if(page==='favorites.html')favorites();else document.querySelectorAll('[data-favorite]').forEach(b=>{b.classList.toggle('is-saved',saved.has(b.dataset.favorite));b.setAttribute('aria-pressed',saved.has(b.dataset.favorite));$('img.icon',b).src=`./assets/ph-heart${saved.has(b.dataset.favorite)?'-fill':''}.svg?v=b1399a3d11d3`;const label=$('span',b);if(label)label.textContent=saved.has(b.dataset.favorite)?'В избранном':'В избранное';});}catch{}}});
   updateCount();
   if(location.hash)requestAnimationFrame(()=>$(location.hash)?.scrollIntoView());
 })();
