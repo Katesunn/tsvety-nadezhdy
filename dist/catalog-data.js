@@ -5274,7 +5274,7 @@ window.FLOWER_PRODUCTS = [
     "id": "ok-936595348679",
     "category": "petunia",
     "name": "Микс — мини виста Hot pink, мини виста Pink Star",
-    "sku": null,
+    "sku": "126",
     "price": null,
     "size": "",
     "image": "products/936595348679",
