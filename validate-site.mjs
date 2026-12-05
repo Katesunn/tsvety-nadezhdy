@@ -6,6 +6,8 @@ const dir=path.resolve('dist');
 const ctx={window:{}};vm.runInNewContext(fs.readFileSync(path.join(dir,'catalog-data.js'),'utf8'),ctx);
 const products=ctx.window.FLOWER_PRODUCTS,categories=ctx.window.FLOWER_CATEGORIES;
 assert.equal(products.length,525);assert.equal(new Set(products.map(p=>p.id)).size,products.length);
+const petuniaArticles=products.filter(p=>p.category==='petunia'&&p.sku).map(p=>p.sku);
+assert.equal(new Set(petuniaArticles).size,petuniaArticles.length,'Petunia articles must be unique');
 const pelargoniums=products.filter(p=>p.category==='pelargonium');
 assert.equal(pelargoniums.length,8);
 assert.deepEqual(Array.from(pelargoniums,p=>p.sku),['1','2','3','4','5','6','7','8']);

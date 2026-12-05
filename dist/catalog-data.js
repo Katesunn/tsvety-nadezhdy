@@ -2544,21 +2544,6 @@ window.FLOWER_PRODUCTS = [
     ]
   },
   {
-    "id": "ok-954668199367",
-    "category": "petunia",
-    "name": "Петуния Сплэш Дэнс Болеро блю",
-    "sku": "10",
-    "price": null,
-    "size": "",
-    "image": "products/954668199367",
-    "description": "10 Сплэш Дэнс Болеро блю- это пятнистая серия полуампельной гибридной петунии (Petunia hybrida). Рост очень мощный – формирует огромные густые кусты с плотным цветением. Цветки крупные, очень оригинальной окраски.",
-    "source": "https://ok.ru/profile/211714658759/album/965733811399/954668199367",
-    "photoId": "954668199367",
-    "images": [
-      "products/954668199367"
-    ]
-  },
-  {
     "id": "ok-978700494791",
     "category": "petunia",
     "images": [
@@ -2604,21 +2589,6 @@ window.FLOWER_PRODUCTS = [
         "description": "11  Splash Dance Moonwalk ",
         "source": "https://ok.ru/profile/211714658759/album/965733811399/972811026119"
       }
-    ]
-  },
-  {
-    "id": "ok-972811159751",
-    "category": "petunia",
-    "name": "Петуния Splash Dance Rumba",
-    "sku": "12",
-    "price": null,
-    "size": "",
-    "image": "products/972811159751",
-    "description": "12 Splash Dance Rumba",
-    "source": "https://ok.ru/profile/211714658759/album/965733811399/972811159751",
-    "photoId": "972811159751",
-    "images": [
-      "products/972811159751"
     ]
   },
   {
@@ -2670,21 +2640,6 @@ window.FLOWER_PRODUCTS = [
     ]
   },
   {
-    "id": "ok-967116761799",
-    "category": "petunia",
-    "name": "Петуния Каскадиас Аризона скай",
-    "sku": "14",
-    "price": null,
-    "size": "",
-    "image": "products/967116761799",
-    "description": "14 Каскадиас Аризона скай",
-    "source": "https://ok.ru/profile/211714658759/album/965733811399/967116761799",
-    "photoId": "967116761799",
-    "images": [
-      "products/967116761799"
-    ]
-  },
-  {
     "id": "ok-978700539335",
     "category": "petunia",
     "images": [
@@ -2707,21 +2662,6 @@ window.FLOWER_PRODUCTS = [
     "price": null,
     "size": "",
     "preserveSourceDescription": true
-  },
-  {
-    "id": "ok-972811342535",
-    "category": "petunia",
-    "name": "Петуния Каскадиас Indian Summer",
-    "sku": "15",
-    "price": null,
-    "size": "",
-    "image": "products/972811342535",
-    "description": "15 Каскадиас Indian Summer",
-    "source": "https://ok.ru/profile/211714658759/album/965733811399/972811342535",
-    "photoId": "972811342535",
-    "images": [
-      "products/972811342535"
-    ]
   },
   {
     "id": "ok-978700539847",
@@ -2769,21 +2709,6 @@ window.FLOWER_PRODUCTS = [
         "description": "16 Каскадиас Lavander Ice",
         "source": "https://ok.ru/profile/211714658759/album/965733811399/972811411399"
       }
-    ]
-  },
-  {
-    "id": "ok-972811519943",
-    "category": "petunia",
-    "name": "Петуния Каскадиас Rim Violet",
-    "sku": "17",
-    "price": null,
-    "size": "",
-    "image": "products/972811519943",
-    "description": "17 Каскадиас Rim Violet",
-    "source": "https://ok.ru/profile/211714658759/album/965733811399/972811519943",
-    "photoId": "972811519943",
-    "images": [
-      "products/972811519943"
     ]
   },
   {
@@ -2907,21 +2832,6 @@ window.FLOWER_PRODUCTS = [
     ]
   },
   {
-    "id": "ok-972921641927",
-    "category": "petunia",
-    "name": "Петуния Bonnie Lavander Fase",
-    "sku": "22",
-    "price": null,
-    "size": "",
-    "image": "products/972921641927",
-    "description": "22 Bonnie Lavander Fase",
-    "source": "https://ok.ru/profile/211714658759/album/965733811399/972921641927",
-    "photoId": "972921641927",
-    "images": [
-      "products/972921641927"
-    ]
-  },
-  {
     "id": "ok-978700538823",
     "category": "petunia",
     "images": [
@@ -2946,21 +2856,6 @@ window.FLOWER_PRODUCTS = [
     "preserveSourceDescription": true
   },
   {
-    "id": "ok-972921740743",
-    "category": "petunia",
-    "name": "Петуния Famous Lavander Blush",
-    "sku": "23",
-    "price": null,
-    "size": "",
-    "image": "products/972921740743",
-    "description": "23 Famous Lavander Blush",
-    "source": "https://ok.ru/profile/211714658759/album/965733811399/972921740743",
-    "photoId": "972921740743",
-    "images": [
-      "products/972921740743"
-    ]
-  },
-  {
     "id": "ok-978700539079",
     "category": "petunia",
     "images": [
@@ -2983,21 +2878,6 @@ window.FLOWER_PRODUCTS = [
     "price": null,
     "size": "",
     "preserveSourceDescription": true
-  },
-  {
-    "id": "ok-972921791687",
-    "category": "petunia",
-    "name": "Петуния Baby Doll",
-    "sku": "24",
-    "price": null,
-    "size": "",
-    "image": "products/972921791687",
-    "description": "24 Baby Doll",
-    "source": "https://ok.ru/profile/211714658759/album/965733811399/972921791687",
-    "photoId": "972921791687",
-    "images": [
-      "products/972921791687"
-    ]
   },
   {
     "id": "ok-974143832007",
@@ -3029,21 +2909,6 @@ window.FLOWER_PRODUCTS = [
       }
     ],
     "preserveSourceDescription": true
-  },
-  {
-    "id": "ok-972922079431",
-    "category": "petunia",
-    "name": "Петуния Circus Sky",
-    "sku": "25",
-    "price": null,
-    "size": "",
-    "image": "products/972922079431",
-    "description": "25 Circus Sky",
-    "source": "https://ok.ru/profile/211714658759/album/965733811399/972922079431",
-    "photoId": "972922079431",
-    "images": [
-      "products/972922079431"
-    ]
   },
   {
     "id": "ok-978700540871",
@@ -3101,21 +2966,6 @@ window.FLOWER_PRODUCTS = [
     "preserveSourceDescription": true
   },
   {
-    "id": "ok-972922206663",
-    "category": "petunia",
-    "name": "Петуния Фанфара Blue",
-    "sku": "27",
-    "price": null,
-    "size": "",
-    "image": "products/972922206663",
-    "description": "27 Фанфара Blue",
-    "source": "https://ok.ru/profile/211714658759/album/965733811399/972922206663",
-    "photoId": "972922206663",
-    "images": [
-      "products/972922206663"
-    ]
-  },
-  {
     "id": "ok-978712282055",
     "category": "petunia",
     "images": [
@@ -3138,21 +2988,6 @@ window.FLOWER_PRODUCTS = [
     "price": null,
     "size": "",
     "preserveSourceDescription": true
-  },
-  {
-    "id": "ok-972922267335",
-    "category": "petunia",
-    "name": "Петуния Фанфара Hot Rose",
-    "sku": "28",
-    "price": null,
-    "size": "",
-    "image": "products/972922267335",
-    "description": "28 Фанфара Hot Rose",
-    "source": "https://ok.ru/profile/211714658759/album/965733811399/972922267335",
-    "photoId": "972922267335",
-    "images": [
-      "products/972922267335"
-    ]
   },
   {
     "id": "ok-973394334919",
@@ -3186,21 +3021,6 @@ window.FLOWER_PRODUCTS = [
     "preserveSourceDescription": true
   },
   {
-    "id": "ok-972922339527",
-    "category": "petunia",
-    "name": "Петуния Фанфара Rose Morn",
-    "sku": "29",
-    "price": null,
-    "size": "",
-    "image": "products/972922339527",
-    "description": "29 Фанфара Rose Morn",
-    "source": "https://ok.ru/profile/211714658759/album/965733811399/972922339527",
-    "photoId": "972922339527",
-    "images": [
-      "products/972922339527"
-    ]
-  },
-  {
     "id": "ok-978700541127",
     "category": "petunia",
     "images": [
@@ -3223,21 +3043,6 @@ window.FLOWER_PRODUCTS = [
     "price": null,
     "size": "",
     "preserveSourceDescription": true
-  },
-  {
-    "id": "ok-972922442439",
-    "category": "petunia",
-    "name": "Петуния Фанфара Sky Blue",
-    "sku": "30",
-    "price": null,
-    "size": "",
-    "image": "products/972922442439",
-    "description": "30 Фанфара Sky Blue",
-    "source": "https://ok.ru/profile/211714658759/album/965733811399/972922442439",
-    "photoId": "972922442439",
-    "images": [
-      "products/972922442439"
-    ]
   },
   {
     "id": "ok-978713419975",
@@ -3621,21 +3426,6 @@ window.FLOWER_PRODUCTS = [
     ]
   },
   {
-    "id": "ok-973394046663",
-    "category": "petunia",
-    "name": "Петуния Ray purple vein",
-    "sku": "48",
-    "price": null,
-    "size": "",
-    "image": "products/973394046663",
-    "description": "48 Ray purple vein",
-    "source": "https://ok.ru/profile/211714658759/album/965733811399/973394046663",
-    "photoId": "973394046663",
-    "images": [
-      "products/973394046663"
-    ]
-  },
-  {
     "id": "ok-978727122631",
     "category": "petunia",
     "images": [
@@ -3660,21 +3450,6 @@ window.FLOWER_PRODUCTS = [
     "preserveSourceDescription": true
   },
   {
-    "id": "ok-973394115783",
-    "category": "petunia",
-    "name": "Петуния Ray Shadow",
-    "sku": "49",
-    "price": null,
-    "size": "",
-    "image": "products/973394115783",
-    "description": "49 Ray Shadow",
-    "source": "https://ok.ru/profile/211714658759/album/965733811399/973394115783",
-    "photoId": "973394115783",
-    "images": [
-      "products/973394115783"
-    ]
-  },
-  {
     "id": "ok-978727324871",
     "category": "petunia",
     "images": [
@@ -3697,21 +3472,6 @@ window.FLOWER_PRODUCTS = [
     "price": null,
     "size": "",
     "preserveSourceDescription": true
-  },
-  {
-    "id": "ok-973394159303",
-    "category": "petunia",
-    "name": "Петуния Bonnie Velvet",
-    "sku": "50",
-    "price": null,
-    "size": "",
-    "image": "products/973394159303",
-    "description": "50 Bonnie Velvet",
-    "source": "https://ok.ru/profile/211714658759/album/965733811399/973394159303",
-    "photoId": "973394159303",
-    "images": [
-      "products/973394159303"
-    ]
   },
   {
     "id": "ok-978700495559",
@@ -3952,21 +3712,6 @@ window.FLOWER_PRODUCTS = [
     "preserveSourceDescription": true
   },
   {
-    "id": "ok-973459892167",
-    "category": "petunia",
-    "name": "Петуния Designer Cappuccino",
-    "sku": "60",
-    "price": null,
-    "size": "",
-    "image": "products/973459892167",
-    "description": "60 Designer Cappuccino",
-    "source": "https://ok.ru/profile/211714658759/album/965733811399/973459892167",
-    "photoId": "973459892167",
-    "images": [
-      "products/973459892167"
-    ]
-  },
-  {
     "id": "ok-972810778055",
     "category": "petunia",
     "name": "Петуния Amore Pink of Hearts",
@@ -4029,21 +3774,6 @@ window.FLOWER_PRODUCTS = [
     "preserveSourceDescription": true
   },
   {
-    "id": "ok-973512050375",
-    "category": "petunia",
-    "name": "Альпетуния еллоу дарк центр",
-    "sku": "62",
-    "price": null,
-    "size": "",
-    "image": "products/973512050375",
-    "description": "62 Альпетуния еллоу дарк центр",
-    "source": "https://ok.ru/profile/211714658759/album/965733811399/973512050375",
-    "photoId": "973512050375",
-    "images": [
-      "products/973512050375"
-    ]
-  },
-  {
     "id": "ok-965770135239",
     "category": "petunia",
     "name": "Петуния Amore Hearts and Soul",
@@ -4073,36 +3803,6 @@ window.FLOWER_PRODUCTS = [
       }
     ],
     "preserveSourceDescription": true
-  },
-  {
-    "id": "ok-973512097991",
-    "category": "petunia",
-    "name": "Альпетуния Purple white sky",
-    "sku": "63",
-    "price": null,
-    "size": "",
-    "image": "products/973512097991",
-    "description": "63 Альпетуния Purple white sky",
-    "source": "https://ok.ru/profile/211714658759/album/965733811399/973512097991",
-    "photoId": "973512097991",
-    "images": [
-      "products/973512097991"
-    ]
-  },
-  {
-    "id": "ok-973528986311",
-    "category": "petunia",
-    "name": "Петуния Constellation Superemova",
-    "sku": "64",
-    "price": null,
-    "size": "",
-    "image": "products/973528986311",
-    "description": "64 Constellation Superemova",
-    "source": "https://ok.ru/profile/211714658759/album/965733811399/973528986311",
-    "photoId": "973528986311",
-    "images": [
-      "products/973528986311"
-    ]
   },
   {
     "id": "ok-978712483015",
@@ -4513,21 +4213,6 @@ window.FLOWER_PRODUCTS = [
     ]
   },
   {
-    "id": "ok-973535412167",
-    "category": "petunia",
-    "name": "Петуния Крейзитуния Mandeville",
-    "sku": "81",
-    "price": null,
-    "size": "",
-    "image": "products/973535412167",
-    "description": "81 Крейзитуния Mandeville",
-    "source": "https://ok.ru/profile/211714658759/album/965733811399/973535412167",
-    "photoId": "973535412167",
-    "images": [
-      "products/973535412167"
-    ]
-  },
-  {
     "id": "ok-978700542919",
     "category": "petunia",
     "images": [
@@ -4550,21 +4235,6 @@ window.FLOWER_PRODUCTS = [
     "price": null,
     "size": "",
     "preserveSourceDescription": true
-  },
-  {
-    "id": "ok-973535445703",
-    "category": "petunia",
-    "name": "Петуния Сурфиния Burgundy Yellow Picotee",
-    "sku": "82",
-    "price": null,
-    "size": "",
-    "image": "products/973535445703",
-    "description": "82 Сурфиния Burgundy Yellow Picotee",
-    "source": "https://ok.ru/profile/211714658759/album/965733811399/973535445703",
-    "photoId": "973535445703",
-    "images": [
-      "products/973535445703"
-    ]
   },
   {
     "id": "ok-978700542663",
@@ -4622,36 +4292,6 @@ window.FLOWER_PRODUCTS = [
     "preserveSourceDescription": true
   },
   {
-    "id": "ok-973535474375",
-    "category": "petunia",
-    "name": "Петуния Сурфиния Double Red",
-    "sku": "83",
-    "price": null,
-    "size": "",
-    "image": "products/973535474375",
-    "description": "83 Сурфиния Double Red",
-    "source": "https://ok.ru/profile/211714658759/album/965733811399/973535474375",
-    "photoId": "973535474375",
-    "images": [
-      "products/973535474375"
-    ]
-  },
-  {
-    "id": "ok-973535502791",
-    "category": "petunia",
-    "name": "Петуния Сурфиния Table Dark Red",
-    "sku": "84",
-    "price": null,
-    "size": "",
-    "image": "products/973535502791",
-    "description": "84 Сурфиния Table Dark Red",
-    "source": "https://ok.ru/profile/211714658759/album/965733811399/973535502791",
-    "photoId": "973535502791",
-    "images": [
-      "products/973535502791"
-    ]
-  },
-  {
     "id": "ok-978712501191",
     "category": "petunia",
     "images": [
@@ -4697,21 +4337,6 @@ window.FLOWER_PRODUCTS = [
         "description": "85 Сурфиния Table White ",
         "source": "https://ok.ru/profile/211714658759/album/965733811399/973535532999"
       }
-    ]
-  },
-  {
-    "id": "ok-973535711687",
-    "category": "petunia",
-    "name": "Петуния Сурфиния Hot Pink",
-    "sku": "86",
-    "price": null,
-    "size": "",
-    "image": "products/973535711687",
-    "description": "86 Сурфиния Hot Pink",
-    "source": "https://ok.ru/profile/211714658759/album/965733811399/973535711687",
-    "photoId": "973535711687",
-    "images": [
-      "products/973535711687"
     ]
   },
   {
@@ -4787,21 +4412,6 @@ window.FLOWER_PRODUCTS = [
     ]
   },
   {
-    "id": "ok-973535953607",
-    "category": "petunia",
-    "name": "Петуния Тумбелина Rosy Ripple",
-    "sku": "89",
-    "price": null,
-    "size": "",
-    "image": "products/973535953607",
-    "description": "89 Тумбелина Rosy Ripple",
-    "source": "https://ok.ru/profile/211714658759/album/965733811399/973535953607",
-    "photoId": "973535953607",
-    "images": [
-      "products/973535953607"
-    ]
-  },
-  {
     "id": "ok-973536120775",
     "category": "petunia",
     "name": "Петуния Тумбелина Compact Chartreuse",
@@ -4826,21 +4436,6 @@ window.FLOWER_PRODUCTS = [
     ]
   },
   {
-    "id": "ok-973536001479",
-    "category": "petunia",
-    "name": "Петуния Тумбелина Compact Nikola",
-    "sku": "90",
-    "price": null,
-    "size": "",
-    "image": "products/973536001479",
-    "description": "90 Тумбелина Compact Nikola",
-    "source": "https://ok.ru/profile/211714658759/album/965733811399/973536001479",
-    "photoId": "973536001479",
-    "images": [
-      "products/973536001479"
-    ]
-  },
-  {
     "id": "ok-973536192711",
     "category": "petunia",
     "name": "Петуния Крейзетуния Moonstruck",
@@ -4862,21 +4457,6 @@ window.FLOWER_PRODUCTS = [
         "description": "90 Крейзетуния Moonstruck",
         "source": "https://ok.ru/profile/211714658759/album/965733811399/973536192711"
       }
-    ]
-  },
-  {
-    "id": "ok-973536080839",
-    "category": "petunia",
-    "name": "Петуния Тумбелина Saran",
-    "sku": "91",
-    "price": null,
-    "size": "",
-    "image": "products/973536080839",
-    "description": "91 Тумбелина Saran",
-    "source": "https://ok.ru/profile/211714658759/album/965733811399/973536080839",
-    "photoId": "973536080839",
-    "images": [
-      "products/973536080839"
     ]
   },
   {
@@ -4925,21 +4505,6 @@ window.FLOWER_PRODUCTS = [
         "description": "92  Каскадиас Rim Magenta",
         "source": "https://ok.ru/profile/211714658759/album/965733811399/974144052423"
       }
-    ]
-  },
-  {
-    "id": "ok-973536158663",
-    "category": "petunia",
-    "name": "Петуния Designer Spinwheel Scarlet",
-    "sku": "93",
-    "price": null,
-    "size": "",
-    "image": "products/973536158663",
-    "description": "93 Designer Spinwheel Scarlet (новинка 2026 г)",
-    "source": "https://ok.ru/profile/211714658759/album/965733811399/973536158663",
-    "photoId": "973536158663",
-    "images": [
-      "products/973536158663"
     ]
   },
   {
@@ -5037,6 +4602,673 @@ window.FLOWER_PRODUCTS = [
     "price": null,
     "size": "",
     "preserveSourceDescription": true
+  },
+  {
+    "id": "ok-954668199367",
+    "category": "petunia",
+    "name": "Петуния Сплэш Дэнс Болеро блю",
+    "sku": "97",
+    "price": null,
+    "size": "",
+    "image": "products/954668199367",
+    "description": "97 Сплэш Дэнс Болеро блю- это пятнистая серия полуампельной гибридной петунии (Petunia hybrida). Рост очень мощный – формирует огромные густые кусты с плотным цветением. Цветки крупные, очень оригинальной окраски.",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/954668199367",
+    "photoId": "954668199367",
+    "images": [
+      "products/954668199367"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "954668199367",
+        "image": "products/954668199367",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/954668199367",
+        "description": "10 Сплэш Дэнс Болеро блю- это пятнистая серия полуампельной гибридной петунии (Petunia hybrida). Рост очень мощный – формирует огромные густые кусты с плотным цветением. Цветки крупные, очень оригинальной окраски."
+      }
+    ]
+  },
+  {
+    "id": "ok-972811159751",
+    "category": "petunia",
+    "name": "Петуния Splash Dance Rumba",
+    "sku": "98",
+    "price": null,
+    "size": "",
+    "image": "products/972811159751",
+    "description": "98 Splash Dance Rumba",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/972811159751",
+    "photoId": "972811159751",
+    "images": [
+      "products/972811159751"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "972811159751",
+        "image": "products/972811159751",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/972811159751",
+        "description": "12 Splash Dance Rumba"
+      }
+    ]
+  },
+  {
+    "id": "ok-967116761799",
+    "category": "petunia",
+    "name": "Петуния Каскадиас Аризона скай",
+    "sku": "99",
+    "price": null,
+    "size": "",
+    "image": "products/967116761799",
+    "description": "99 Каскадиас Аризона скай",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/967116761799",
+    "photoId": "967116761799",
+    "images": [
+      "products/967116761799"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "967116761799",
+        "image": "products/967116761799",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/967116761799",
+        "description": "14 Каскадиас Аризона скай"
+      }
+    ]
+  },
+  {
+    "id": "ok-972811342535",
+    "category": "petunia",
+    "name": "Петуния Каскадиас Indian Summer",
+    "sku": "100",
+    "price": null,
+    "size": "",
+    "image": "products/972811342535",
+    "description": "100 Каскадиас Indian Summer",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/972811342535",
+    "photoId": "972811342535",
+    "images": [
+      "products/972811342535"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "972811342535",
+        "image": "products/972811342535",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/972811342535",
+        "description": "15 Каскадиас Indian Summer"
+      }
+    ]
+  },
+  {
+    "id": "ok-972811519943",
+    "category": "petunia",
+    "name": "Петуния Каскадиас Rim Violet",
+    "sku": "101",
+    "price": null,
+    "size": "",
+    "image": "products/972811519943",
+    "description": "101 Каскадиас Rim Violet",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/972811519943",
+    "photoId": "972811519943",
+    "images": [
+      "products/972811519943"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "972811519943",
+        "image": "products/972811519943",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/972811519943",
+        "description": "17 Каскадиас Rim Violet"
+      }
+    ]
+  },
+  {
+    "id": "ok-972921641927",
+    "category": "petunia",
+    "name": "Петуния Bonnie Lavander Fase",
+    "sku": "102",
+    "price": null,
+    "size": "",
+    "image": "products/972921641927",
+    "description": "102 Bonnie Lavander Fase",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/972921641927",
+    "photoId": "972921641927",
+    "images": [
+      "products/972921641927"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "972921641927",
+        "image": "products/972921641927",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/972921641927",
+        "description": "22 Bonnie Lavander Fase"
+      }
+    ]
+  },
+  {
+    "id": "ok-972921740743",
+    "category": "petunia",
+    "name": "Петуния Famous Lavander Blush",
+    "sku": "103",
+    "price": null,
+    "size": "",
+    "image": "products/972921740743",
+    "description": "103 Famous Lavander Blush",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/972921740743",
+    "photoId": "972921740743",
+    "images": [
+      "products/972921740743"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "972921740743",
+        "image": "products/972921740743",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/972921740743",
+        "description": "23 Famous Lavander Blush"
+      }
+    ]
+  },
+  {
+    "id": "ok-972921791687",
+    "category": "petunia",
+    "name": "Петуния Baby Doll",
+    "sku": "104",
+    "price": null,
+    "size": "",
+    "image": "products/972921791687",
+    "description": "104 Baby Doll",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/972921791687",
+    "photoId": "972921791687",
+    "images": [
+      "products/972921791687"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "972921791687",
+        "image": "products/972921791687",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/972921791687",
+        "description": "24 Baby Doll"
+      }
+    ]
+  },
+  {
+    "id": "ok-972922079431",
+    "category": "petunia",
+    "name": "Петуния Circus Sky",
+    "sku": "105",
+    "price": null,
+    "size": "",
+    "image": "products/972922079431",
+    "description": "105 Circus Sky",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/972922079431",
+    "photoId": "972922079431",
+    "images": [
+      "products/972922079431"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "972922079431",
+        "image": "products/972922079431",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/972922079431",
+        "description": "25 Circus Sky"
+      }
+    ]
+  },
+  {
+    "id": "ok-972922206663",
+    "category": "petunia",
+    "name": "Петуния Фанфара Blue",
+    "sku": "106",
+    "price": null,
+    "size": "",
+    "image": "products/972922206663",
+    "description": "106 Фанфара Blue",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/972922206663",
+    "photoId": "972922206663",
+    "images": [
+      "products/972922206663"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "972922206663",
+        "image": "products/972922206663",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/972922206663",
+        "description": "27 Фанфара Blue"
+      }
+    ]
+  },
+  {
+    "id": "ok-972922267335",
+    "category": "petunia",
+    "name": "Петуния Фанфара Hot Rose",
+    "sku": "107",
+    "price": null,
+    "size": "",
+    "image": "products/972922267335",
+    "description": "107 Фанфара Hot Rose",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/972922267335",
+    "photoId": "972922267335",
+    "images": [
+      "products/972922267335"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "972922267335",
+        "image": "products/972922267335",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/972922267335",
+        "description": "28 Фанфара Hot Rose"
+      }
+    ]
+  },
+  {
+    "id": "ok-972922339527",
+    "category": "petunia",
+    "name": "Петуния Фанфара Rose Morn",
+    "sku": "108",
+    "price": null,
+    "size": "",
+    "image": "products/972922339527",
+    "description": "108 Фанфара Rose Morn",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/972922339527",
+    "photoId": "972922339527",
+    "images": [
+      "products/972922339527"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "972922339527",
+        "image": "products/972922339527",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/972922339527",
+        "description": "29 Фанфара Rose Morn"
+      }
+    ]
+  },
+  {
+    "id": "ok-972922442439",
+    "category": "petunia",
+    "name": "Петуния Фанфара Sky Blue",
+    "sku": "109",
+    "price": null,
+    "size": "",
+    "image": "products/972922442439",
+    "description": "109 Фанфара Sky Blue",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/972922442439",
+    "photoId": "972922442439",
+    "images": [
+      "products/972922442439"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "972922442439",
+        "image": "products/972922442439",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/972922442439",
+        "description": "30 Фанфара Sky Blue"
+      }
+    ]
+  },
+  {
+    "id": "ok-973394046663",
+    "category": "petunia",
+    "name": "Петуния Ray purple vein",
+    "sku": "110",
+    "price": null,
+    "size": "",
+    "image": "products/973394046663",
+    "description": "110 Ray purple vein",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/973394046663",
+    "photoId": "973394046663",
+    "images": [
+      "products/973394046663"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "973394046663",
+        "image": "products/973394046663",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/973394046663",
+        "description": "48 Ray purple vein"
+      }
+    ]
+  },
+  {
+    "id": "ok-973394115783",
+    "category": "petunia",
+    "name": "Петуния Ray Shadow",
+    "sku": "111",
+    "price": null,
+    "size": "",
+    "image": "products/973394115783",
+    "description": "111 Ray Shadow",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/973394115783",
+    "photoId": "973394115783",
+    "images": [
+      "products/973394115783"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "973394115783",
+        "image": "products/973394115783",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/973394115783",
+        "description": "49 Ray Shadow"
+      }
+    ]
+  },
+  {
+    "id": "ok-973394159303",
+    "category": "petunia",
+    "name": "Петуния Bonnie Velvet",
+    "sku": "112",
+    "price": null,
+    "size": "",
+    "image": "products/973394159303",
+    "description": "112 Bonnie Velvet",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/973394159303",
+    "photoId": "973394159303",
+    "images": [
+      "products/973394159303"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "973394159303",
+        "image": "products/973394159303",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/973394159303",
+        "description": "50 Bonnie Velvet"
+      }
+    ]
+  },
+  {
+    "id": "ok-973459892167",
+    "category": "petunia",
+    "name": "Петуния Designer Cappuccino",
+    "sku": "113",
+    "price": null,
+    "size": "",
+    "image": "products/973459892167",
+    "description": "113 Designer Cappuccino",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/973459892167",
+    "photoId": "973459892167",
+    "images": [
+      "products/973459892167"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "973459892167",
+        "image": "products/973459892167",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/973459892167",
+        "description": "60 Designer Cappuccino"
+      }
+    ]
+  },
+  {
+    "id": "ok-973512050375",
+    "category": "petunia",
+    "name": "Альпетуния еллоу дарк центр",
+    "sku": "114",
+    "price": null,
+    "size": "",
+    "image": "products/973512050375",
+    "description": "114 Альпетуния еллоу дарк центр",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/973512050375",
+    "photoId": "973512050375",
+    "images": [
+      "products/973512050375"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "973512050375",
+        "image": "products/973512050375",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/973512050375",
+        "description": "62 Альпетуния еллоу дарк центр"
+      }
+    ]
+  },
+  {
+    "id": "ok-973512097991",
+    "category": "petunia",
+    "name": "Альпетуния Purple white sky",
+    "sku": "115",
+    "price": null,
+    "size": "",
+    "image": "products/973512097991",
+    "description": "115 Альпетуния Purple white sky",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/973512097991",
+    "photoId": "973512097991",
+    "images": [
+      "products/973512097991"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "973512097991",
+        "image": "products/973512097991",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/973512097991",
+        "description": "63 Альпетуния Purple white sky"
+      }
+    ]
+  },
+  {
+    "id": "ok-973528986311",
+    "category": "petunia",
+    "name": "Петуния Constellation Superemova",
+    "sku": "116",
+    "price": null,
+    "size": "",
+    "image": "products/973528986311",
+    "description": "116 Constellation Superemova",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/973528986311",
+    "photoId": "973528986311",
+    "images": [
+      "products/973528986311"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "973528986311",
+        "image": "products/973528986311",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/973528986311",
+        "description": "64 Constellation Superemova"
+      }
+    ]
+  },
+  {
+    "id": "ok-973535412167",
+    "category": "petunia",
+    "name": "Петуния Крейзитуния Mandeville",
+    "sku": "117",
+    "price": null,
+    "size": "",
+    "image": "products/973535412167",
+    "description": "117 Крейзитуния Mandeville",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/973535412167",
+    "photoId": "973535412167",
+    "images": [
+      "products/973535412167"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "973535412167",
+        "image": "products/973535412167",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/973535412167",
+        "description": "81 Крейзитуния Mandeville"
+      }
+    ]
+  },
+  {
+    "id": "ok-973535445703",
+    "category": "petunia",
+    "name": "Петуния Сурфиния Burgundy Yellow Picotee",
+    "sku": "118",
+    "price": null,
+    "size": "",
+    "image": "products/973535445703",
+    "description": "118 Сурфиния Burgundy Yellow Picotee",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/973535445703",
+    "photoId": "973535445703",
+    "images": [
+      "products/973535445703"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "973535445703",
+        "image": "products/973535445703",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/973535445703",
+        "description": "82 Сурфиния Burgundy Yellow Picotee"
+      }
+    ]
+  },
+  {
+    "id": "ok-973535474375",
+    "category": "petunia",
+    "name": "Петуния Сурфиния Double Red",
+    "sku": "119",
+    "price": null,
+    "size": "",
+    "image": "products/973535474375",
+    "description": "119 Сурфиния Double Red",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/973535474375",
+    "photoId": "973535474375",
+    "images": [
+      "products/973535474375"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "973535474375",
+        "image": "products/973535474375",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/973535474375",
+        "description": "83 Сурфиния Double Red"
+      }
+    ]
+  },
+  {
+    "id": "ok-973535502791",
+    "category": "petunia",
+    "name": "Петуния Сурфиния Table Dark Red",
+    "sku": "120",
+    "price": null,
+    "size": "",
+    "image": "products/973535502791",
+    "description": "120 Сурфиния Table Dark Red",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/973535502791",
+    "photoId": "973535502791",
+    "images": [
+      "products/973535502791"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "973535502791",
+        "image": "products/973535502791",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/973535502791",
+        "description": "84 Сурфиния Table Dark Red"
+      }
+    ]
+  },
+  {
+    "id": "ok-973535711687",
+    "category": "petunia",
+    "name": "Петуния Сурфиния Hot Pink",
+    "sku": "121",
+    "price": null,
+    "size": "",
+    "image": "products/973535711687",
+    "description": "121 Сурфиния Hot Pink",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/973535711687",
+    "photoId": "973535711687",
+    "images": [
+      "products/973535711687"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "973535711687",
+        "image": "products/973535711687",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/973535711687",
+        "description": "86 Сурфиния Hot Pink"
+      }
+    ]
+  },
+  {
+    "id": "ok-973535953607",
+    "category": "petunia",
+    "name": "Петуния Тумбелина Rosy Ripple",
+    "sku": "122",
+    "price": null,
+    "size": "",
+    "image": "products/973535953607",
+    "description": "122 Тумбелина Rosy Ripple",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/973535953607",
+    "photoId": "973535953607",
+    "images": [
+      "products/973535953607"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "973535953607",
+        "image": "products/973535953607",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/973535953607",
+        "description": "89 Тумбелина Rosy Ripple"
+      }
+    ]
+  },
+  {
+    "id": "ok-973536001479",
+    "category": "petunia",
+    "name": "Петуния Тумбелина Compact Nikola",
+    "sku": "123",
+    "price": null,
+    "size": "",
+    "image": "products/973536001479",
+    "description": "123 Тумбелина Compact Nikola",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/973536001479",
+    "photoId": "973536001479",
+    "images": [
+      "products/973536001479"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "973536001479",
+        "image": "products/973536001479",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/973536001479",
+        "description": "90 Тумбелина Compact Nikola"
+      }
+    ]
+  },
+  {
+    "id": "ok-973536080839",
+    "category": "petunia",
+    "name": "Петуния Тумбелина Saran",
+    "sku": "124",
+    "price": null,
+    "size": "",
+    "image": "products/973536080839",
+    "description": "124 Тумбелина Saran",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/973536080839",
+    "photoId": "973536080839",
+    "images": [
+      "products/973536080839"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "973536080839",
+        "image": "products/973536080839",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/973536080839",
+        "description": "91 Тумбелина Saran"
+      }
+    ]
+  },
+  {
+    "id": "ok-973536158663",
+    "category": "petunia",
+    "name": "Петуния Designer Spinwheel Scarlet",
+    "sku": "125",
+    "price": null,
+    "size": "",
+    "image": "products/973536158663",
+    "description": "125 Designer Spinwheel Scarlet (новинка 2026 г)",
+    "source": "https://ok.ru/profile/211714658759/album/965733811399/973536158663",
+    "photoId": "973536158663",
+    "images": [
+      "products/973536158663"
+    ],
+    "sourcePhotos": [
+      {
+        "photoId": "973536158663",
+        "image": "products/973536158663",
+        "source": "https://ok.ru/profile/211714658759/album/965733811399/973536158663",
+        "description": "93 Designer Spinwheel Scarlet (новинка 2026 г)"
+      }
+    ]
   },
   {
     "id": "ok-936595348679",
