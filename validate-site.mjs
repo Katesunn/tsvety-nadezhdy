@@ -5,7 +5,7 @@ import assert from 'node:assert/strict';
 const dir=path.resolve('dist');
 const ctx={window:{}};vm.runInNewContext(fs.readFileSync(path.join(dir,'catalog-data.js'),'utf8'),ctx);
 const products=ctx.window.FLOWER_PRODUCTS,categories=ctx.window.FLOWER_CATEGORIES;
-assert.equal(products.length,500);assert.equal(new Set(products.map(p=>p.id)).size,products.length);
+assert.equal(products.length,555);assert.equal(new Set(products.map(p=>p.id)).size,products.length);
 const petuniaArticles=products.filter(p=>p.category==='petunia').map(p=>p.sku);
 assert.equal(petuniaArticles.length,99);
 assert(petuniaArticles.every(Boolean),'Every petunia must have an article');
@@ -87,12 +87,12 @@ for(const p of dahlias){
  }
 }
 const euroCuttings=products.filter(p=>p.category==='euro-cuttings');
-assert.equal(euroCuttings.length,94);
+assert.equal(euroCuttings.length,149);
 assert.equal(categories[0].id,'euro-cuttings');
 const euroAlbum=path.resolve('source-data/albums/978580190919/photos.json');
 if(fs.existsSync(euroAlbum)){
  const source=JSON.parse(fs.readFileSync(euroAlbum,'utf8'));
- assert.equal(source.length,94);
+ assert.equal(source.length,149);
  assert.deepEqual([...euroCuttings.map(p=>p.photoId)].sort(),source.map(p=>p.id).sort());
  for(const photo of source){
   const product=euroCuttings.find(p=>p.photoId===photo.id);
